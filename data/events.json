@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:06:56.810Z",
+  "updated": "2026-11-30T12:02:17.408Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2308,12 +2308,12 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "0xV01D",
-      "description": "El nuevo enlace oficial publicado por el organizador en CTFtime lleva a voidteamjo.com y al portal ctf.voidteamjo.com. Se reemplaza la antigua portada mínima. Las reglas ya confirman un máximo de cinco integrantes, una cuenta por persona y prohibición de jugar en varios equipos o cambiar de plantilla. La división International admite equipos fuera de Jordania, por lo que desde Argentina podés participar por esa vía; las divisiones universitarias y escolares se reservan a estudiantes en Jordania, y la femenina jordana a mujeres de ese país. El sitio exige .edu.jo para universidades de Jordania y prevé verificar matrícula si clasifican. Se mantienen las 50 plazas de la final: 16 International Open, 4 International Women (equipo íntegramente femenino), 10 universidades de Jordania, 10 escuelas de Jordania y 10 mujeres de Jordania. La final será presencial en Amán; clasificar no queda garantizado por la elegibilidad para el clasificatorio. Los seleccionados pueden tener que presentar writeups, entrevistas y verificación de identidad o matrícula dentro de las 48 horas posteriores al clasificatorio. Se prohíben agentes autónomos de IA y herramientas que resuelvan o interactúen automáticamente con retos; solo se permiten chatbots interactivos para conceptos, sintaxis o ideas, con análisis y ejecución manuales. No se pueden publicar soluciones hasta el fin del clasificatorio y el levantamiento del embargo por los organizadores. Registro abierto y Argentina incluida en el formulario público; no se publica costo ni cierre de inscripción. Se conservan las fechas de data/events.json: 29–31/12/2026, 12:00 UTC (09:00 ART), coincidentes con el nuevo sitio oficial. CTFtime mantiene el peso futuro pendiente.",
+      "description": "Se corrige el campo end, que volvió a quedar igual a start. El sitio oficial confirma inicio el 29/12 a las 12:00 UTC y duración de 48 horas; CTFtime coincide con el cierre del 31/12 a las 12:00 UTC (09:00 ART). Clasificatorio internacional online con final presencial en Amán; registro en https://ctf.voidteamjo.com/, costo y cierre de inscripción no verificados.",
       "why": "Es especialmente relevante para practicar explotación binaria, reversing y análisis de malware con desafíos competitivos en equipo.",
       "eligibility": "International: equipos fuera de Jordania; Women solo mujeres. Universidades y escuelas: estudiantes en Jordania; Women Jordania: mujeres del país. Final por clasificación y verificación · para vos: sí",
       "career_value": "Valor estimado: clasificación y writeups para portfolio; no hay contratación ni networking garantizados.",
       "start": "2026-12-29T12:00:00.000Z",
-      "end": "2026-12-29T12:00:00.000Z",
+      "end": "2026-12-31T12:00:00.000Z",
       "weight": 0,
       "tags": [
         "web",
@@ -2334,16 +2334,14 @@
         "2026-11-15.md",
         "enriquecimiento-2026-11-26.md",
         "2026-11-28.md",
-        "enriquecimiento-2026-11-29.md"
+        "enriquecimiento-2026-11-29.md",
+        "2026-11-30.md"
       ],
       "added": "2026-11-15",
-      "last_seen": "2026-11-29",
-      "changed": "2026-11-29T15:06:56.805Z",
+      "last_seen": "2026-11-30",
+      "changed": "2026-11-30T12:02:17.403Z",
       "changed_fields": [
-        "end",
-        "url",
-        "eligibility",
-        "team_size"
+        "end"
       ],
       "team_size": "hasta 5 integrantes; una sola plantilla por persona"
     },
