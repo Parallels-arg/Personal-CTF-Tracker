@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:58:58.177Z",
+  "updated": "2026-12-02T11:58:59.406Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -1989,6 +1989,40 @@
       ],
       "added": "2026-10-24",
       "last_seen": "2026-10-30"
+    },
+    {
+      "name": "Human vs Machine 01",
+      "url": "https://ctftime.org/event/3519",
+      "ctftime_url": "https://ctftime.org/event/3519",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "Little Hot Peppers",
+      "description": "Primer evento público de OpenPandora Arena, con tres divisiones: humana, humana asistida por IA y completamente automatizada con IA. Se declara la división al registrarse; se admiten principiantes y las divisiones tienen premios equivalentes. Oficial sin confirmar por fallo de acceso a https://ctf.openpandora.tech/; costo, cierre y restricciones geográficas no verificados.",
+      "why": "Permite practicar reversing y comparar enfoques humanos y asistidos por IA en un entorno competitivo.",
+      "team_size": "hasta 6",
+      "career_value": "Valor estimado: experiencia y posibles writeups para portfolio; contratación no anunciada.",
+      "start": "2026-12-05T18:00:00.000Z",
+      "end": "2026-12-07T06:00:00.000Z",
+      "weight": 0,
+      "tags": [
+        "crypto",
+        "forensics",
+        "rev",
+        "web",
+        "misc",
+        "OSINT"
+      ],
+      "recommended": true,
+      "ctftime_rated": null,
+      "verified_by": [
+        "ctftime"
+      ],
+      "id": "human-vs-machine-01-2026",
+      "sources": [
+        "2026-12-02.md"
+      ],
+      "added": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "name": "niteCTF 2026",
