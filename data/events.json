@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:07:47.680Z",
+  "updated": "2026-12-03T12:04:47.662Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -1992,17 +1992,17 @@
     },
     {
       "name": "Human vs Machine 01",
-      "url": "https://ctf.openpandora.tech/",
+      "url": "https://ctftime.org/event/3519",
       "ctftime_url": "https://ctftime.org/event/3519",
       "format": "jeopardy",
       "location": "online",
       "organizer": "Little Hot Peppers",
-      "description": "El portal oficial ya es legible y confirma Human vs Machine 01, pese a que la cabecera de navegación conserva otro nombre. Se mantienen las fechas de data/events.json: del 5/12/2026 a las 18:00 UTC al 7/12 a las 06:00 UTC (5/12 15:00 ART a 7/12 03:00 ART), 36 horas online. Portada, reglas y formulario confirman tres niveles: Pure Human sin IA en retos; Cyborg con capitán humano que decide y ejecuta, con ayuda de IA; Pure Program completamente automatizado y declarado. El formulario advierte que el nivel es definitivo al registrarse y no se puede cambiar ni antes del evento. Cada nivel tiene registros propios y premios equivalentes; el equipo de la casa queda excluido de premios y récords. Cada equipo recibe archivos y flags propios, y se prohíbe la ayuda de terceros. El primer equipo que resuelve un reto debe presentar un informe breve; los equipos del podio, uno por cada reto resuelto. Registro abierto con usuario, correo, contraseña y nivel declarado; no se publican costo, cierre ni restricciones geográficas precisas. CTFtime mantiene el peso futuro pendiente.",
+      "description": "Se corrige end igual a start según el calendario actualizado de CTFtime: https://ctftime.org/event/list/upcoming. Oficial sin confirmar en esta ejecución: https://ctf.openpandora.tech/; se conservan las condiciones previamente registradas.",
       "why": "Permite practicar reversing y comparar enfoques humanos y asistidos por IA en un entorno competitivo.",
       "team_size": "hasta 6 integrantes",
       "career_value": "Valor estimado: experiencia y posibles writeups para portfolio; contratación no anunciada.",
       "start": "2026-12-05T18:00:00.000Z",
-      "end": "2026-12-05T18:00:00.000Z",
+      "end": "2026-12-07T06:00:00.000Z",
       "weight": 0,
       "tags": [
         "crypto",
@@ -2015,21 +2015,20 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "ctftime"
       ],
       "id": "human-vs-machine-01-2026",
       "sources": [
         "2026-12-02.md",
-        "enriquecimiento-2026-12-02.md"
+        "enriquecimiento-2026-12-02.md",
+        "2026-12-03.md"
       ],
       "added": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "changed": "2026-12-02T15:07:47.674Z",
+      "last_seen": "2026-12-03",
+      "changed": "2026-12-03T12:04:47.656Z",
       "changed_fields": [
         "end",
-        "url",
-        "team_size"
+        "url"
       ]
     },
     {
@@ -2235,20 +2234,20 @@
     },
     {
       "name": "idktheCTF 2026",
-      "url": "https://ctf.idktheflag.sh/",
+      "url": "https://ctftime.org/event/3429",
       "ctftime_url": "https://ctftime.org/event/3429",
       "format": "jeopardy",
       "location": "online",
       "organizer": "idktheflag",
       "prizes": "Bolsa monetaria por anunciar; puestos 1.º–5.º: 5, 4, 3, 2 y 1 dominios .xyz, respectivamente.",
-      "description": "Se restituyen la URL y verificación oficiales frente a la ficha de CTFtime de la carga actual. Portada y formulario público cargan y permiten un equipo de una persona para jugar solo. Las reglas siguen prohibiendo atacar infraestructura, forzar flags y compartir soluciones; no se publica costo, cierre ni elegibilidad precisa. La portada permanece en Starts: Not set / Ends: Not set y la etiqueta live no se interpreta como cambio de fechas. Se conservan las fechas de data/events.json y los premios ya registrados, coincidentes con CTFtime; su peso futuro sigue pendiente. No es un nuevo descubrimiento del sitio.",
+      "description": "Se corrige end igual a start según el calendario actualizado de CTFtime: https://ctftime.org/event/list/upcoming. Oficial sin confirmar en esta ejecución: https://ctf.idktheflag.sh/; se conservan las condiciones previamente registradas.",
       "why": "Su foco en reversing y pwn es especialmente pertinente para tu aprendizaje de bajo nivel y seguridad ofensiva.",
       "fee": "no verificado",
       "eligibility": "no verificado",
       "team_size": "sin límite",
       "career_value": "Valor estimado: competencia técnica y posibles writeups para portfolio; no hay contratación ni networking laboral verificados.",
       "start": "2026-12-26T01:00:00.000Z",
-      "end": "2026-12-26T01:00:00.000Z",
+      "end": "2026-12-28T04:59:00.000Z",
       "weight": 0,
       "tags": [
         "crypto",
@@ -2260,8 +2259,7 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "ctftime"
       ],
       "id": "idkthectf-2026",
       "sources": [
@@ -2276,11 +2274,12 @@
         "2026-11-29.md",
         "enriquecimiento-2026-11-30.md",
         "2026-12-01.md",
-        "enriquecimiento-2026-12-02.md"
+        "enriquecimiento-2026-12-02.md",
+        "2026-12-03.md"
       ],
       "added": "2026-11-18",
-      "last_seen": "2026-12-02",
-      "changed": "2026-12-02T15:07:47.674Z",
+      "last_seen": "2026-12-03",
+      "changed": "2026-12-03T12:04:47.656Z",
       "changed_fields": [
         "end",
         "url"
@@ -2318,22 +2317,21 @@
     },
     {
       "name": "pothloe CTF 2026",
-      "url": "https://pothloe.cc/",
+      "url": "https://ctftime.org/event/3516",
       "ctftime_url": "https://ctftime.org/event/3516",
       "format": "jeopardy",
       "location": "online",
       "organizer": "pothloe cft",
-      "description": "Se restituyen la URL y verificación oficiales frente a la ficha de CTFtime de la carga actual; las condiciones siguen iguales. El sitio mantiene participación online abierta a todos, equipos sin límite y prohibición de IA, con premios por anunciar solo para equipos presenciales en 40C3 y ubicación de la assembly pendiente. Se conservan las fechas del 27–29/12/2026 de 20:00 a 20:00 UTC (17:00 ART). Sin costo ni cierre de inscripción publicados; Discord requiere cuenta para leer anuncios. CTFtime mantiene el peso futuro pendiente.",
+      "description": "Se corrige end igual a start según el calendario actualizado de CTFtime: https://ctftime.org/event/list/upcoming. Oficial sin confirmar en esta ejecución: https://pothloe.cc/; se conservan las condiciones previamente registradas.",
       "why": "Puede aportar práctica general de CTF, aunque todavía no se conocen categorías que permitan priorizarlo para reversing o pentesting.",
       "career_value": "Valor estimado: práctica y posibles writeups; no hay networking ni contratación verificados.",
       "start": "2026-12-27T20:00:00.000Z",
-      "end": "2026-12-27T20:00:00.000Z",
+      "end": "2026-12-29T20:00:00.000Z",
       "weight": 0,
       "recommended": false,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "ctftime"
       ],
       "id": "pothloe-ctf-2026",
       "sources": [
@@ -2344,14 +2342,15 @@
         "2026-11-29.md",
         "enriquecimiento-2026-11-30.md",
         "2026-12-01.md",
-        "enriquecimiento-2026-12-02.md"
+        "enriquecimiento-2026-12-02.md",
+        "2026-12-03.md"
       ],
       "added": "2026-11-23",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "prizes": "Por anunciar; reservados a equipos que participen presencialmente en el congreso.",
       "eligibility": "Participación online abierta a todos",
       "team_size": "sin límite de integrantes",
-      "changed": "2026-12-02T15:07:47.674Z",
+      "changed": "2026-12-03T12:04:47.656Z",
       "changed_fields": [
         "end",
         "url"
@@ -2409,13 +2408,13 @@
       "location": "online",
       "difficulty": "intermedio",
       "organizer": "GaianSpace",
-      "description": "Los términos de uso oficiales ahora especifican, en Dispute Resolution, que las disputas no resueltas por negociación se rigen por las leyes de Hungría y la jurisdicción exclusiva de los tribunales de Budapest. Se registra esa condición publicada, sin inferir una nueva restricción de admisión. Portada, registro y reglas mantienen 2–3/01/2027 de 18:00 a 18:00 UTC (15:00 ART), cierre de inscripción del 30/12/2026 a las 18:00 UTC (15:00 ART), equipos de uno a tres y participación mundial sujeta a normativa local para mayores de 18 años o con consentimiento parental. Se conservan las fechas y la elegibilidad personal ya registradas. No se publica costo. Siguen el envío manual de flags, la espera de un minuto tras un fallo y el premio al writeup de categoría completa, a enviar tras el cierre y hasta el 10/01/2027 a las 18:00 UTC.",
+      "description": "La portada oficial confirma el cierre el 3/01 a las 18:00 UTC y la inscripción hasta el 30/12 a las 18:00 UTC. CTF de seguridad espacial con reversing, radio y sistemas embebidos; se corrige end igual a start. Se conservan las condiciones y datos CTFtime previamente registrados.",
       "why": "Buen encaje con la práctica de reversing y explotación y el interés en IoT, protocolos y hardware; permite participar solo.",
       "eligibility": "Internacional, sujeto a normativa local; 18 años o consentimiento parental. Argentina figura en el registro y cumplís el requisito de edad · para vos: sí",
       "team_size": "1–3",
       "career_value": "Valor estimado: writeups técnicos y exposición a seguridad de sistemas espaciales; contratación no verificada.",
       "start": "2027-01-02T18:00:00.000Z",
-      "end": "2027-01-02T18:00:00.000Z",
+      "end": "2027-01-03T18:00:00.000Z",
       "weight": 25,
       "tags": [
         "rev",
@@ -2440,13 +2439,14 @@
         "enriquecimiento-2026-10-30.md",
         "enriquecimiento-2026-11-26.md",
         "2026-11-28.md",
-        "enriquecimiento-2026-12-02.md"
+        "enriquecimiento-2026-12-02.md",
+        "2026-12-03.md"
       ],
       "added": "2026-10-25",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "ctftime_rated": null,
       "prizes": "1.º 10.000 SATS; 2.º 5.000; 3.º 2.500; mejor writeup de categoría 5.000 SATS. Mención de ganadores en web/redes; premios sujetos a cambios.",
-      "changed": "2026-12-02T15:07:47.674Z",
+      "changed": "2026-12-03T12:04:47.656Z",
       "changed_fields": [
         "end"
       ]
