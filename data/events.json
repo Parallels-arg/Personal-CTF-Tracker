@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:07:56.591Z",
+  "updated": "2026-12-04T12:00:46.458Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -1962,36 +1962,36 @@
     },
     {
       "name": "bi0sCTF 2026",
-      "url": "https://ctf.bi0s.in/",
+      "url": "https://ctftime.org/event/3480/",
       "ctftime_url": "https://ctftime.org/event/3480/",
       "format": "jeopardy",
       "location": "online",
       "organizer": "bi0s",
       "prizes": "Por anunciar.",
-      "description": "El portal oficial enlazado por el organizador en CTFtime vuelve a cargar, a diferencia del error DNS de las revisiones anteriores. Muestra la marca bi0sCTF, acceso mediante usuario o correo y una pestaña Register que solicita correo para continuar mediante Traboda. Esto confirma la disponibilidad del portal, pero no permite verificar públicamente las reglas ni las condiciones de inscripción del evento: no se publica cierre, costo, tamaño de equipo ni elegibilidad precisa. No se creó una cuenta ni se completó el registro. Se conservan las fechas de data/events.json, coincidentes con CTFtime: del 5/12/2026 a las 05:00 UTC al 6/12 a las 17:00 UTC (02:00 a 14:00 ART); no fueron reconfirmadas por un calendario oficial visible. CTFtime mantiene el peso futuro pendiente.",
+      "description": "Se corrige end según el calendario de CTFtime: 5/12 02:00 a 6/12 14:00 ART. Oficial sin confirmar en esta revisión: https://ctf.bi0s.in/; costo, elegibilidad y tamaño de equipo no verificados.",
       "why": "Valor estimado: práctica técnica complementaria a tu experiencia de desarrollo y análisis de sistemas.",
       "fee": "no verificado",
       "eligibility": "no verificado",
       "team_size": "no verificado",
       "career_value": "Valor estimado: resultados y writeups para el portfolio; reclutamiento no confirmado.",
       "start": "2026-12-05T05:00:00.000Z",
-      "end": "2026-12-05T05:00:00.000Z",
+      "end": "2026-12-06T17:00:00.000Z",
       "weight": 79.51,
       "recommended": false,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "ctftime"
       ],
       "id": "bi0sctf-2026",
       "sources": [
         "carga-complementaria.md",
         "enriquecimiento-2026-10-30.md",
-        "enriquecimiento-2026-12-03.md"
+        "enriquecimiento-2026-12-03.md",
+        "2026-12-04.md"
       ],
       "added": "2026-10-24",
-      "last_seen": "2026-12-03",
-      "changed": "2026-12-03T15:07:56.585Z",
+      "last_seen": "2026-12-04",
+      "changed": "2026-12-04T12:00:46.453Z",
       "changed_fields": [
         "end",
         "url"
@@ -1999,46 +1999,47 @@
     },
     {
       "name": "Human vs Machine 01",
-      "url": "https://ctf.openpandora.tech/",
+      "url": "https://ctftime.org/event/3519",
       "ctftime_url": "https://ctftime.org/event/3519",
       "format": "jeopardy",
       "location": "online",
       "organizer": "Little Hot Peppers",
-      "description": "Se restituyen la URL y verificación oficiales frente a la ficha de CTFtime de la carga actual. La portada y las reglas incorporan el Discord oficial OpenPandora Arena: https://discord.gg/Bw6W5kqCqC, para anuncios, búsqueda de equipo y ayuda durante el evento; la invitación pública identifica el servidor, pero sus canales requieren acceso. Portada, reglas y formulario mantienen registro abierto, equipos de hasta seis y los niveles Pure Human, Cyborg y Pure Program, elegidos de manera definitiva al registrarse. Siguen los archivos y flags propios por equipo y los informes de resolución para primeras resoluciones y podios. El oficial confirma el calendario ya cargado: 5/12/2026 a las 18:00 UTC hasta 7/12 a las 06:00 UTC (5/12 15:00 ART a 7/12 03:00 ART); no se cambian las fechas. No se publican cierre de inscripción, costo ni condiciones geográficas precisas. CTFtime mantiene el peso futuro pendiente.",
+      "description": "Se corrige end según CTFtime: 5/12 15:00 a 7/12 03:00 ART. Competencia con divisiones humana, asistida por IA y automatizada; hasta seis integrantes y principiantes bienvenidos. Oficial sin confirmar en esta revisión: https://ctf.openpandora.tech/; costo y cierre de inscripción no verificados. Discord: https://discord.gg/Bw6W5kqCqC.",
       "why": "Permite practicar reversing y comparar enfoques humanos y asistidos por IA en un entorno competitivo.",
       "team_size": "hasta 6 integrantes",
       "career_value": "Valor estimado: experiencia y posibles writeups para portfolio; contratación no anunciada.",
       "start": "2026-12-05T18:00:00.000Z",
-      "end": "2026-12-05T18:00:00.000Z",
+      "end": "2026-12-07T06:00:00.000Z",
       "weight": 0,
       "tags": [
         "crypto",
         "forensics",
         "rev",
         "web",
-        "misc",
-        "OSINT"
+        "pwn",
+        "misc"
       ],
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "ctftime"
       ],
       "id": "human-vs-machine-01-2026",
       "sources": [
         "2026-12-02.md",
         "enriquecimiento-2026-12-02.md",
         "2026-12-03.md",
-        "enriquecimiento-2026-12-03.md"
+        "enriquecimiento-2026-12-03.md",
+        "2026-12-04.md"
       ],
       "added": "2026-12-02",
-      "last_seen": "2026-12-03",
-      "changed": "2026-12-03T15:07:56.585Z",
+      "last_seen": "2026-12-04",
+      "changed": "2026-12-04T12:00:46.453Z",
       "changed_fields": [
         "end",
         "url"
-      ]
+      ],
+      "prizes": "Título de categoría, récord y certificado; sin premios en efectivo."
     },
     {
       "name": "niteCTF 2026",
