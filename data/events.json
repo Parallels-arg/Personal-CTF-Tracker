@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:55:44.594Z",
+  "updated": "2026-12-06T15:06:22.090Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -1924,7 +1924,7 @@
       "location": "online",
       "organizer": "x3CTF",
       "prizes": "Por anunciar; el envío de premios físicos puede limitarse por costo o dificultad logística.",
-      "description": "Se corrige end, nuevamente igual a start en main. Portada oficial y CTFtime coinciden. Finalización confirmada en https://ctftime.org/event/list/ y https://ctftime.org/event/list/upcoming/.",
+      "description": "El reglamento público incorpora Submit writeups: para aparecer en el leaderboard oficial hay que enviar los writeups por Discord dentro de los 30 minutos de cada resolución. La nueva interfaz permite leerlo en la aplicación x3CTF, sección About. Se conservan inicio y fin ya cargados, confirmados allí: del 4/12/2026 a las 18:00 UTC al 6/12 a las 18:00 UTC (15:00 ART). Siguen la cuenta única por equipo, la cuenta personal adicional sin enviar flags, los destinos autorizados de retos y la prohibición detallada de IA. El registro público de authentik carga, sin cierre, costo, elegibilidad precisa ni límite numérico de equipo publicados. No se inició sesión ni se creó cuenta.",
       "why": "Valor estimado: práctica de explotación y reversing y material para futuros writeups.",
       "fee": "no verificado",
       "eligibility": "no verificado",
@@ -1948,10 +1948,11 @@
         "enriquecimiento-2026-11-30.md",
         "2026-12-01.md",
         "enriquecimiento-2026-12-04.md",
-        "2026-12-05.md"
+        "2026-12-05.md",
+        "enriquecimiento-2026-12-06.md"
       ],
       "added": "2026-10-22",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "verified_by": [
         "oficial",
         "ctftime"
@@ -2134,12 +2135,12 @@
       "format": "otro",
       "location": "presencial, Fardo House, Buenos Aires, Argentina",
       "organizer": "Picante, Safe-U, Faraday, Fardo, Talo Pay y Build101",
-      "description": "El portal oficial ya carga y confirma el 12/12/2026 de 09:00 a 21:00 ART, presencial en Fardo House, Buenos Aires; se conservan las fechas existentes. Se corrige el tamaño de equipo: el acceso público de inscripción pide equipos de tres, no simplemente hasta tres. El formulario solicita los datos de los tres integrantes, disponibilidad presencial durante toda la jornada y una motivación conjunta; indica que las candidaturas se evalúan como equipo. Universidad, empresa y LinkedIn o web son opcionales, por lo que no se deduce exclusividad universitaria. La jornada comprende formación, construcción de una tienda con mentores, auditoría de Faraday, corrección y presentación final. No publica costo, cierre ni otras restricciones precisas de edad o nacionalidad; no se envió ninguna postulación.",
+      "description": "Se corrige end, que volvió a quedar igual a start en data/events.json. La portada y el formulario oficial confirman el sábado 12/12/2026 de 09:00 a 21:00 ART: inicio 2026-12-12T12:00:00Z y finalización 2026-12-13T00:00:00Z. El inicio se conserva. Siguen la postulación evaluada de equipos de tres integrantes, disponibilidad presencial toda la jornada en Fardo House, universidad y empresa opcionales y registro abierto. No se publican costo ni cierre de inscripción; el final de la jornada no se interpreta como límite de registro.",
       "why": "Combina desarrollo y seguridad ofensiva en Buenos Aires.",
       "team_size": "3 integrantes; postulación evaluada en conjunto",
       "career_value": "Potencial de networking local con organizadores de seguridad; contratación no anunciada.",
       "start": "2026-12-12T12:00:00.000Z",
-      "end": "2026-12-12T12:00:00.000Z",
+      "end": "2026-12-13T00:00:00.000Z",
       "recommended": true,
       "verified_by": [
         "oficial"
@@ -2147,17 +2148,15 @@
       "id": "picanthon-cyberseguridad-2026",
       "sources": [
         "2026-12-05.md",
-        "enriquecimiento-2026-12-05.md"
+        "enriquecimiento-2026-12-05.md",
+        "enriquecimiento-2026-12-06.md"
       ],
       "added": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "eligibility": "Equipos de tres, sujetos a evaluación y disponibilidad presencial toda la jornada; admisión de tu equipo no confirmada · para vos: dudoso",
-      "changed": "2026-12-05T15:04:47.695Z",
+      "changed": "2026-12-06T15:06:22.083Z",
       "changed_fields": [
-        "end",
-        "eligibility",
-        "location",
-        "team_size"
+        "end"
       ]
     },
     {
@@ -2284,13 +2283,13 @@
     },
     {
       "name": "idktheCTF 2026",
-      "url": "https://ctftime.org/event/3429",
+      "url": "https://ctf.idktheflag.sh/",
       "ctftime_url": "https://ctftime.org/event/3429",
       "format": "jeopardy",
       "location": "online",
       "organizer": "idktheflag",
       "prizes": "Bolsa monetaria por anunciar; puestos 1.º–5.º: 5, 4, 3, 2 y 1 dominios .xyz, respectivamente.",
-      "description": "Se corrige end, nuevamente igual a start en main. Oficial sin confirmar por fallo de acceso actual; se conserva información previa no reconfirmada y se usa CTFtime como URL. Finalización confirmada en https://ctftime.org/event/list/ y https://ctftime.org/event/list/upcoming/.",
+      "description": "Se restituyen URL y verificación oficiales frente a CTFtime en la carga actual. La portada ya no dice live ni Starts: Not set / Ends: Not set: muestra upcoming, calendario y cuenta regresiva. El texto visible indica inicio 12/25/2026 8:00:00 PM y fin 12/27/2026 11:59:59 PM, sin rotular zona horaria; por eso no se convierten esos textos a una nueva fecha ISO ni se ajustan segundos. Se conservan exactamente inicio y fin de data/events.json, coincidentes con la ficha de CTFtime a precisión de minutos. Portada y registro público mantienen equipo de una persona para jugar solo y reglas contra ataques a infraestructura, fuerza bruta de flags y compartir soluciones. No se publican costo, cierre de inscripción ni elegibilidad precisa. El peso futuro de CTFtime sigue pendiente.",
       "why": "Su foco en reversing y pwn es especialmente pertinente para tu aprendizaje de bajo nivel y seguridad ofensiva.",
       "fee": "no verificado",
       "eligibility": "no verificado",
@@ -2309,7 +2308,8 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "idkthectf-2026",
       "sources": [
@@ -2327,13 +2327,13 @@
         "enriquecimiento-2026-12-02.md",
         "2026-12-03.md",
         "enriquecimiento-2026-12-04.md",
-        "2026-12-05.md"
+        "2026-12-05.md",
+        "enriquecimiento-2026-12-06.md"
       ],
       "added": "2026-11-18",
-      "last_seen": "2026-12-05",
-      "changed": "2026-12-05T12:05:31.515Z",
+      "last_seen": "2026-12-06",
+      "changed": "2026-12-06T15:06:22.083Z",
       "changed_fields": [
-        "end",
         "url"
       ]
     },
@@ -2369,12 +2369,12 @@
     },
     {
       "name": "pothloe CTF 2026",
-      "url": "https://ctftime.org/event/3516",
+      "url": "https://pothloe.cc/",
       "ctftime_url": "https://ctftime.org/event/3516",
       "format": "jeopardy",
       "location": "online",
       "organizer": "pothloe cft",
-      "description": "Se corrige end, nuevamente igual a start en main. Oficial sin confirmar por fallo de acceso actual; se conserva información previa no reconfirmada y se usa CTFtime como URL. Finalización confirmada en https://ctftime.org/event/list/ y https://ctftime.org/event/list/upcoming/.",
+      "description": "Se restituyen URL y verificación oficiales frente a la ficha de CTFtime de la carga actual; no es un nuevo descubrimiento ni una modificación de condiciones. El sitio conserva 27–29/12/2026 de 20:00 a 20:00 UTC (17:00 ART), acceso online abierto a todos, equipos de cualquier tamaño y prohibición de IA. Premios por anunciar solo para equipos presenciales en 40C3 y ubicación de la assembly pendiente. Sin costo ni cierre de inscripción publicados; Discord requiere cuenta para leer anuncios. Se preservan inicio y fin de data/events.json, coincidentes con el oficial y CTFtime; el peso futuro sigue pendiente.",
       "why": "Puede aportar práctica general de CTF, aunque todavía no se conocen categorías que permitan priorizarlo para reversing o pentesting.",
       "career_value": "Valor estimado: práctica y posibles writeups; no hay networking ni contratación verificados.",
       "start": "2026-12-27T20:00:00.000Z",
@@ -2383,7 +2383,8 @@
       "recommended": false,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "pothloe-ctf-2026",
       "sources": [
@@ -2397,16 +2398,16 @@
         "enriquecimiento-2026-12-02.md",
         "2026-12-03.md",
         "enriquecimiento-2026-12-04.md",
-        "2026-12-05.md"
+        "2026-12-05.md",
+        "enriquecimiento-2026-12-06.md"
       ],
       "added": "2026-11-23",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "prizes": "Por anunciar; reservados a equipos que participen presencialmente en el congreso.",
       "eligibility": "Participación online abierta a todos",
       "team_size": "sin límite de integrantes",
-      "changed": "2026-12-05T12:05:31.515Z",
+      "changed": "2026-12-06T15:06:22.083Z",
       "changed_fields": [
-        "end",
         "url"
       ]
     },
