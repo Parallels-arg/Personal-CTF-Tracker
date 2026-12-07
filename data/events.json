@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:57:40.539Z",
+  "updated": "2026-12-07T15:11:59.014Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2137,9 +2137,9 @@
       "location": "online",
       "organizer": "Tudor Vianu National College of Computer Science y Vianu Cybersecurity Club",
       "prizes": "Más de 2.000 euros en premios para la competencia según el sitio oficial; distribución no verificada",
-      "description": "Clasificatorio individual online de 24 horas, con final presencial en Bucarest el 23 de enero para los 30 mejores de cada categoría. El sitio oficial establece Juniors menores de 19 y Seniors desde 19, mientras CTFtime indica categoría abierta para mayores de 18 y secundaria; prevalece el oficial. Inscripción en https://app.cyber-edu.co/competition/security-challenge-2026, plataforma no accesible durante la revisión; costo y cierre no verificados.",
+      "description": "CyberEDU ya pudo leerse con JavaScript: confirma modalidad individual, Seniors desde 19 años, Juniors menores de 19 y clasificatorio del 12 al 13/12/2026 de 12:00 a 12:00 de Rumania (UTC+2), coincidente con las fechas existentes. Los 30 mejores de cada categoría pasan a la final presencial en Bucarest el 23/01/2027, donde se prohíbe usar IA. La inscripción requiere autenticación; el texto público no aclara admisión internacional ni publica costo o cierre. Discord solo permite leer la invitación sin una cuenta. Se conserva la elegibilidad como dudosa.",
       "why": "Permite practicar reversing, pwn y web de manera individual, alineado con la transición hacia pentesting.",
-      "eligibility": "Competencia estudiantil; categoría Seniors desde 19 años según el sitio oficial; no se publica restricción geográfica, pero no se pudo verificar el reglamento de inscripción para estudiantes internacionales · para vos: dudoso",
+      "eligibility": "Competencia estudiantil; Juniors menores de 19 y Seniors desde 19; admisión de estudiantes universitarios desde Argentina sin confirmar explícitamente · para vos: dudoso",
       "team_size": "individual",
       "career_value": "Valor estimado: práctica competitiva y posibles writeups para portfolio; no se confirma contratación.",
       "start": "2026-12-12T10:00:00.000Z",
@@ -2162,10 +2162,15 @@
       ],
       "id": "vianuctf-2026-qualifiers",
       "sources": [
-        "2026-12-07.md"
+        "2026-12-07.md",
+        "enriquecimiento-2026-12-07.md"
       ],
       "added": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-07",
+      "changed": "2026-12-07T15:11:59.008Z",
+      "changed_fields": [
+        "eligibility"
+      ]
     },
     {
       "name": "Picanthon Cyberseguridad 2026",
@@ -2456,9 +2461,9 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "0xV01D",
-      "description": "Se corrige el campo end, que volvió a quedar igual a start. El sitio oficial confirma inicio el 29/12 a las 12:00 UTC y duración de 48 horas; CTFtime coincide con el cierre del 31/12 a las 12:00 UTC (09:00 ART). Clasificatorio internacional online con final presencial en Amán; registro en https://ctf.voidteamjo.com/, costo y cierre de inscripción no verificados.",
+      "description": "Cambio de reglas confirmado por la portada oficial y el reglamento textual: el máximo baja de cinco a cuatro integrantes y la final presencial en Amán pasa a 70 equipos. Distribución: 30 International (23 Open y 7 Women), 18 universidades de Jordania, 11 escuelas de Jordania y 11 Jordan Women. Esta última división exige ser estudiante de escuela o universidad en Jordania. International admite equipos fuera de Jordania. Los finalistas pueden tener que presentar writeups, entrevistas y verificación de identidad o matrícula dentro de las 48 horas posteriores al clasificatorio. Se mantienen prohibición de agentes autónomos y uso de chatbots solo para conceptos, sintaxis e ideas con ejecución humana. La portada conserva inicio el 29/12/2026 a las 12:00 UTC y duración de 48 horas; no se cambian fechas. El navegador permaneció en verificación; la lectura textual oficial permitió verificar estas novedades. Sin costo ni cierre exacto de inscripción publicados.",
       "why": "Es especialmente relevante para practicar explotación binaria, reversing y análisis de malware con desafíos competitivos en equipo.",
-      "eligibility": "International: equipos fuera de Jordania; Women solo mujeres. Universidades y escuelas: estudiantes en Jordania; Women Jordania: mujeres del país. Final por clasificación y verificación · para vos: sí",
+      "eligibility": "International: equipos fuera de Jordania; Women solo mujeres. Universidades y escuelas: estudiantes en Jordania; Women Jordania: solo estudiantes mujeres de escuelas o universidades del país. Final sujeta a clasificación y verificación · para vos: sí",
       "career_value": "Valor estimado: clasificación y writeups para portfolio; no hay contratación ni networking garantizados.",
       "start": "2026-12-29T12:00:00.000Z",
       "end": "2026-12-31T12:00:00.000Z",
@@ -2483,15 +2488,17 @@
         "enriquecimiento-2026-11-26.md",
         "2026-11-28.md",
         "enriquecimiento-2026-11-29.md",
-        "2026-11-30.md"
+        "2026-11-30.md",
+        "enriquecimiento-2026-12-07.md"
       ],
       "added": "2026-11-15",
-      "last_seen": "2026-11-30",
-      "changed": "2026-11-30T12:02:17.403Z",
+      "last_seen": "2026-12-07",
+      "changed": "2026-12-07T15:11:59.008Z",
       "changed_fields": [
-        "end"
+        "eligibility",
+        "team_size"
       ],
-      "team_size": "hasta 5 integrantes; una sola plantilla por persona"
+      "team_size": "hasta 4 integrantes; una sola plantilla por persona"
     },
     {
       "name": "GaianSpace Perihelion CTF 2027",
@@ -2624,15 +2631,15 @@
     },
     {
       "name": "2027 Embedded Capture the Flag",
-      "url": "https://ctftime.org/event/3527",
+      "url": "https://ectf.mitre.org/",
       "ctftime_url": "https://ctftime.org/event/3527",
       "format": "attack-defense",
       "location": "online",
       "organizer": "MITRE",
-      "description": "Se corrige la finalización, que en data/events.json figura igual al inicio. CTFtime confirma el intervalo completo; oficial sin confirmar en esta ejecución. Se conservan las condiciones académicas previamente registradas.",
+      "description": "Se restituyen URL y verificación oficiales. La portada y el formulario de 2027 confirman bootloader seguro para UAV, inicio el 20/01 y cierre el 14/04; se preservan los horarios ISO existentes, coincidentes con CTFtime. La ceremonia del 23/04 es virtual. La inscripción de equipos la presenta un docente o persona afiliada a la institución; el formulario individual sigue anunciado para diciembre. La portada indica 31/01/2027 como último día de inscripción de equipos y 13/01 para garantizar incorporación al inicio, sin hora ni zona: no se inventa registration_deadline. La documentación de reglas y el acuerdo enlazado siguen siendo de 2026, por lo que no se atribuyen sus excepciones internacionales a 2027.",
       "why": "Experiencia práctica en seguridad de hardware y reversing, con un proyecto académico de largo plazo.",
       "fee": "gratis; hardware adicional opcional",
-      "eligibility": "Estudiantes activos; ciudadanos o residentes permanentes de EE.UU. desde 13 años y la mayoría de extranjeros desde 18. Requiere asesor académico; asesor y acuerdo aplicable a 2027 sin confirmar · para vos: dudoso",
+      "eligibility": "Estudiantes activos; ciudadanos o residentes permanentes de EE.UU. desde 13 años y la mayoría de extranjeros desde 18; programación básica y asesor académico requeridos; asesor y acuerdo de 2027 sin confirmar · para vos: dudoso",
       "team_size": "sin límite; requiere asesor académico",
       "career_value": "MITRE documenta experiencias profesionales de participantes anteriores; no garantiza empleo.",
       "start": "2027-01-20T17:00:00.000Z",
@@ -2646,31 +2653,33 @@
       "recommended": true,
       "ctftime_rated": false,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "mitre-ectf-2027",
       "sources": [
         "2026-12-05.md",
         "enriquecimiento-2026-12-05.md",
-        "2026-12-06.md"
+        "2026-12-06.md",
+        "enriquecimiento-2026-12-07.md"
       ],
       "added": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "changed": "2026-12-06T11:55:44.589Z",
+      "last_seen": "2026-12-07",
+      "changed": "2026-12-07T15:11:59.008Z",
       "changed_fields": [
-        "end",
-        "url"
+        "url",
+        "eligibility"
       ]
     },
     {
       "name": "Rawstrix CTF 2027",
-      "url": "https://ctftime.org/event/3530",
+      "url": "https://rawstrix.com/ctf/",
       "ctftime_url": "https://ctftime.org/event/3530",
       "format": "jeopardy",
       "location": "online",
       "organizer": "Rawstrix",
-      "prizes": "Voucher de examen CRTP para el equipo ganador; otros por anunciar",
-      "description": "Se corrige la finalización, que en data/events.json figura igual al inicio. CTFtime confirma el intervalo completo; oficial sin confirmar en esta ejecución. La ficha confirma inscripción gratuita hasta el 24/01 a las 18:29 UTC y equipos de hasta cuatro.",
+      "prizes": "Voucher CRTP para el equipo ganador; Premium de Code Review Lab para equipos destacados y 30% de descuento anual para cada participante registrado tras el evento.",
+      "description": "Se restituyen URL y verificación oficiales. Portada, registro y reglas confirman evento online de 24 horas desde el 26/01/2027 a las 10:00 IST (04:30 UTC) y cierre de inscripción el 24/01 a las 23:59 IST (18:29 UTC; 15:29 ART). Cada participante debe registrarse; el capitán crea el equipo, agrega hasta tres integrantes o comparte invitación, y las credenciales se envían por correo antes del evento. Una sola plantilla por persona, sin compartir flags, pistas o soluciones con otros equipos; ataques limitados a retos y sin fuerza bruta o escaneo masivo salvo autorización del reto. Se confirma el socio Code Review Lab y su oferta; no se copian duraciones de premios no detalladas en la portada. CTFtime mantiene peso futuro pendiente. Se conservan las fechas existentes.",
       "why": "Reversing, pwn y premio CRTP alineados con la transición a Red Team.",
       "fee": "gratis",
       "eligibility": "Abierto a participantes de cualquier país, estudiantes y profesionales",
@@ -2691,20 +2700,21 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "registration_deadline": "2027-01-24T18:29:00.000Z",
       "id": "rawstrix-ctf-2027",
       "sources": [
         "2026-12-05.md",
         "enriquecimiento-2026-12-05.md",
-        "2026-12-06.md"
+        "2026-12-06.md",
+        "enriquecimiento-2026-12-07.md"
       ],
       "added": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "changed": "2026-12-06T11:55:44.589Z",
+      "last_seen": "2026-12-07",
+      "changed": "2026-12-07T15:11:59.008Z",
       "changed_fields": [
-        "end",
         "url"
       ]
     },
