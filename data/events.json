@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:59:06.820Z",
+  "updated": "2026-12-08T15:09:11.185Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2137,7 +2137,7 @@
       "location": "online",
       "organizer": "Tudor Vianu National College of Computer Science y Vianu Cybersecurity Club",
       "prizes": "Más de 2.000 euros en premios para la competencia según el sitio oficial; distribución no verificada",
-      "description": "CyberEDU ya pudo leerse con JavaScript: confirma modalidad individual, Seniors desde 19 años, Juniors menores de 19 y clasificatorio del 12 al 13/12/2026 de 12:00 a 12:00 de Rumania (UTC+2), coincidente con las fechas existentes. Los 30 mejores de cada categoría pasan a la final presencial en Bucarest el 23/01/2027, donde se prohíbe usar IA. La inscripción requiere autenticación; el texto público no aclara admisión internacional ni publica costo o cierre. Discord solo permite leer la invitación sin una cuenta. Se conserva la elegibilidad como dudosa.",
+      "description": "El sitio oficial incorporó un enlace a /rules/. El reglamento confirma competencia individual, prohíbe compartir flags, exploits, pistas que revelen respuestas o discutir retos con otros participantes durante el evento, incluso en privado. También prohíbe acumular flags sin enviarlas, atacar o hacer fuzzing de la infraestructura y explotar errores de la plataforma; las incidencias se notifican al staff por Discord. En la final están prohibidas todas las herramientas de IA o chatbots, incluidos buscadores con AI Overview. Portada y CyberEDU mantienen clasificatorio del 12 al 13/12/2026 de 12:00 a 12:00 de Rumania (UTC+2), individual, categorías Juniors menores de 19 y Seniors desde 19, y final presencial en Bucarest el 23/01/2027 para los 30 mejores de cada categoría. No se modifican las fechas. La inscripción requiere autenticación, sin costo ni cierre publicados en el contenido público; el reglamento no resuelve explícitamente la admisión internacional, por lo que se conserva la elegibilidad dudosa existente.",
       "why": "Permite practicar reversing, pwn y web de manera individual, alineado con la transición hacia pentesting.",
       "eligibility": "Competencia estudiantil; Juniors menores de 19 y Seniors desde 19; admisión de estudiantes universitarios desde Argentina sin confirmar explícitamente · para vos: dudoso",
       "team_size": "individual",
@@ -2163,10 +2163,11 @@
       "id": "vianuctf-2026-qualifiers",
       "sources": [
         "2026-12-07.md",
-        "enriquecimiento-2026-12-07.md"
+        "enriquecimiento-2026-12-07.md",
+        "enriquecimiento-2026-12-08.md"
       ],
       "added": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "changed": "2026-12-07T15:11:59.008Z",
       "changed_fields": [
         "eligibility"
