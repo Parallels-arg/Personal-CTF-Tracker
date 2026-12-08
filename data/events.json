@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:11:59.014Z",
+  "updated": "2026-12-08T11:59:06.820Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2717,6 +2717,34 @@
       "changed_fields": [
         "url"
       ]
+    },
+    {
+      "name": "BITSCTF 2027",
+      "url": "https://ctf.bitskrieg.in/",
+      "ctftime_url": "https://ctftime.org/event/3533",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "BITSkrieg (BITS Goa)",
+      "description": "CTF anual de Quark para todos los niveles, completamente remoto. La portada oficial confirma inicio y duración de 48 horas; CTFtime confirma equipos sin límite y scoring dinámico. Inscripción, costo y premios todavía no verificados.",
+      "why": "Permite practicar seguridad ofensiva en un entorno de dificultad variada sin depender de un equipo de tamaño fijo.",
+      "eligibility": "Convocatoria mundial; excluye autores de retos y miembros centrales de BITSkrieg · para vos: sí",
+      "team_size": "sin límite",
+      "career_value": "Valor estimado: experiencia competitiva y posibles writeups para portfolio; contratación no anunciada.",
+      "start": "2027-02-05T06:30:00.000Z",
+      "end": "2027-02-07T06:30:00.000Z",
+      "weight": 28.32,
+      "recommended": true,
+      "ctftime_rated": null,
+      "verified_by": [
+        "oficial",
+        "ctftime"
+      ],
+      "id": "bitsctf-2027",
+      "sources": [
+        "2026-12-08.md"
+      ],
+      "added": "2026-12-08",
+      "last_seen": "2026-12-08"
     },
     {
       "name": "LA CTF 2027",
