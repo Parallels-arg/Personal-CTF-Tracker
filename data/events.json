@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:57:27.845Z",
+  "updated": "2026-12-09T15:06:37.774Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2052,15 +2052,15 @@
     },
     {
       "name": "APEX CTF 2026 — Qualifier",
-      "url": "https://ctf7.com/events/apex-ctf/",
+      "url": "https://apex.ctf7.com/",
       "format": "jeopardy",
       "location": "online",
       "organizer": "ACM Student Chapter, SVPCET Nagpur",
-      "description": "Clasificatorio de ocho horas con final presencial. La plataforma oficial CTF7 indica inscripción hasta el 9 de diciembre sin hora de cierre; también exige registro en https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854. No se verificó ficha CTFtime.",
+      "description": "La convocatoria publicada por SVPCET en Unstop precisa cierre el 09/12/2026 a las 17:00 IST (11:30 UTC; 08:30 ART) y muestra Registration Closed. Confirma elegibilidad de estudiantes de instituciones de India, por lo que el perfil UNLaM en Argentina no cumple la restricción. Exige registro por Unstop además de CTF7; no se da por inscripto al usuario. Se preserva el clasificatorio del 09/12 de 12:30 a 20:30 UTC, confirmado por el texto horario de Unstop y la ficha de CTF7. La cuenta regresiva del portal no coincide con esa hora rotulada, pero no se usa para alterar las fechas. La final presencial está anunciada para el 19–20/12 en SVPCET, Nagpur, solo para clasificados. Reglas: cuentas del equipo registrado, sin compartir flags ni colaborar entre equipos, sin ataques a infraestructura y posibles writeups de verificación. Las condiciones adicionales de la final serán comunicadas a los clasificados.",
       "why": "Incluye reversing y sistemas embebidos, aunque la elegibilidad es incierta.",
-      "fee": "gratis en clasificatorio",
-      "eligibility": "Competencia nacional india; admisión internacional no confirmada y final presencial en India · para vos: dudoso",
-      "team_size": "2–4",
+      "fee": "gratis en clasificatorio; condiciones de la final por anunciar",
+      "eligibility": "Estudiantes de instituciones de educación superior de India; final presencial en SVPCET, Nagpur, sujeta a clasificación · para vos: no",
+      "team_size": "2–4 integrantes",
       "career_value": "Valor estimado: práctica técnica.",
       "start": "2026-12-09T12:30:00.000Z",
       "end": "2026-12-09T20:30:00.000Z",
@@ -2079,10 +2079,20 @@
       ],
       "id": "apex-ctf-2026",
       "sources": [
-        "2026-12-09.md"
+        "2026-12-09.md",
+        "enriquecimiento-2026-12-09.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-09",
+      "registration_deadline": "2026-12-09T11:30:00.000Z",
+      "changed": "2026-12-09T15:06:37.766Z",
+      "changed_fields": [
+        "url",
+        "registration_deadline",
+        "fee",
+        "eligibility",
+        "team_size"
+      ]
     },
     {
       "name": "niteCTF 2026",
@@ -2361,16 +2371,16 @@
     },
     {
       "name": "BlackPanda Labs CTF 2026",
-      "url": "https://ctf7.com/events/blackpanda-labs-ctf-2026/",
+      "url": "https://blackpandalabs.in/events/blackpanda-labs-ctf-2026",
       "format": "jeopardy",
       "location": "online",
       "organizer": "BlackPanda Labs Foundation",
-      "prizes": "Vouchers de certificación, becas de formación y herramientas de seguridad",
-      "description": "Competencia global de cierre de año, con inscripción abierta hasta el 15 de diciembre (hora no publicada). La plataforma anfitriona CTF7 publica las condiciones y enlaza a https://ctfbpl.ctf7.com/. No se verificó ficha CTFtime.",
+      "prizes": "Primer puesto: un voucher TC-VAPT (reparto por definir) y 12 meses totales de HackerDNA Pro divididos entre integrantes; CCSA todavía no confirmado.",
+      "description": "Se usa la convocatoria del propio organizador, que enlaza el registro de interés en https://tally.so/r/PRzGJx sin requerir una cuenta del sitio. El formulario aclara que la participación requiere seguir el Instagram oficial, unirse al grupo WhatsApp y recibir confirmación final tras revisar datos y requisitos de comunidad; se corrige la evaluación personal de sí a dudoso. El formulario enlaza un grupo WhatsApp diferente del listado en CTF7. La fecha 20/12 es tentativa en Tally y el organizador todavía anuncia plataforma, reglas y horarios por confirmar; CTF7 publica 08:30–14:30 UTC y cierre el 15/12 sin hora. Se preservan las fechas existentes, sin deducir un cierre ISO. Se confirman para el primer puesto un voucher TC-VAPT y 12 meses totales de HackerDNA Pro divididos entre integrantes; acceso CCSA y eBook para hasta 30 participantes siguen sujetos a confirmación y no se presentan como premios garantizados.",
       "why": "Permite competir individualmente y practicar seguridad ofensiva en una jornada corta.",
       "fee": "gratis",
-      "eligibility": "Abierto mundialmente; exige seguir Instagram oficial y unirse al grupo WhatsApp · para vos: sí",
-      "team_size": "1–4",
+      "eligibility": "Abierto mundialmente; exige seguir Instagram oficial y unirse al WhatsApp, revisión de requisitos y confirmación final del organizador; cumplimiento y admisión sin confirmar · para vos: dudoso",
+      "team_size": "individual o equipos de hasta 4 según CTF7",
       "career_value": "Los premios anunciados incluyen formación y certificaciones; no se anuncia contratación.",
       "start": "2026-12-20T08:30:00.000Z",
       "end": "2026-12-20T14:30:00.000Z",
@@ -2380,10 +2390,17 @@
       ],
       "id": "blackpanda-labs-ctf-2026",
       "sources": [
-        "2026-12-09.md"
+        "2026-12-09.md",
+        "enriquecimiento-2026-12-09.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-09",
+      "changed": "2026-12-09T15:06:37.766Z",
+      "changed_fields": [
+        "url",
+        "eligibility",
+        "team_size"
+      ]
     },
     {
       "name": "idktheCTF 2026",
