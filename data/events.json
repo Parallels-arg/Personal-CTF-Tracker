@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:09:11.185Z",
+  "updated": "2026-12-09T11:57:27.845Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2051,6 +2051,40 @@
       "prizes": "Título de categoría, récord y certificado; sin premios en efectivo"
     },
     {
+      "name": "APEX CTF 2026 — Qualifier",
+      "url": "https://ctf7.com/events/apex-ctf/",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "ACM Student Chapter, SVPCET Nagpur",
+      "description": "Clasificatorio de ocho horas con final presencial. La plataforma oficial CTF7 indica inscripción hasta el 9 de diciembre sin hora de cierre; también exige registro en https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854. No se verificó ficha CTFtime.",
+      "why": "Incluye reversing y sistemas embebidos, aunque la elegibilidad es incierta.",
+      "fee": "gratis en clasificatorio",
+      "eligibility": "Competencia nacional india; admisión internacional no confirmada y final presencial en India · para vos: dudoso",
+      "team_size": "2–4",
+      "career_value": "Valor estimado: práctica técnica.",
+      "start": "2026-12-09T12:30:00.000Z",
+      "end": "2026-12-09T20:30:00.000Z",
+      "tags": [
+        "web",
+        "crypto",
+        "forensics",
+        "rev",
+        "OSINT",
+        "network",
+        "IoT"
+      ],
+      "recommended": false,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "apex-ctf-2026",
+      "sources": [
+        "2026-12-09.md"
+      ],
+      "added": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
       "name": "niteCTF 2026",
       "url": "https://nitectf.cryptonitemit.in/",
       "ctftime_url": "https://ctftime.org/event/3367/",
@@ -2324,6 +2358,32 @@
       ],
       "added": "2026-10-24",
       "last_seen": "2026-10-30"
+    },
+    {
+      "name": "BlackPanda Labs CTF 2026",
+      "url": "https://ctf7.com/events/blackpanda-labs-ctf-2026/",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "BlackPanda Labs Foundation",
+      "prizes": "Vouchers de certificación, becas de formación y herramientas de seguridad",
+      "description": "Competencia global de cierre de año, con inscripción abierta hasta el 15 de diciembre (hora no publicada). La plataforma anfitriona CTF7 publica las condiciones y enlaza a https://ctfbpl.ctf7.com/. No se verificó ficha CTFtime.",
+      "why": "Permite competir individualmente y practicar seguridad ofensiva en una jornada corta.",
+      "fee": "gratis",
+      "eligibility": "Abierto mundialmente; exige seguir Instagram oficial y unirse al grupo WhatsApp · para vos: sí",
+      "team_size": "1–4",
+      "career_value": "Los premios anunciados incluyen formación y certificaciones; no se anuncia contratación.",
+      "start": "2026-12-20T08:30:00.000Z",
+      "end": "2026-12-20T14:30:00.000Z",
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "blackpanda-labs-ctf-2026",
+      "sources": [
+        "2026-12-09.md"
+      ],
+      "added": "2026-12-09",
+      "last_seen": "2026-12-09"
     },
     {
       "name": "idktheCTF 2026",
@@ -2673,6 +2733,67 @@
       ]
     },
     {
+      "name": "CyberSlayer CTF 2027 — Qualifier",
+      "url": "https://ctf7.com/events/cyberslayer-ctf-2027/",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "CryptX Security RIT",
+      "prizes": "Bolsa anunciada de INR 45.000",
+      "description": "Clasificatorio de 24 horas y final online de 12 horas por clasificación. Inscripción hasta el 21 de enero sin hora publicada, mediante https://unstop.com/competitions/cyberslayer-ctf-2027-kasegaon-education-societys-rajarambapu-institute-of-technology-rit-sangli-1834798. No se verificó ficha CTFtime.",
+      "why": "Práctica competitiva individual o en equipo pequeño.",
+      "fee": "gratis en clasificatorio",
+      "eligibility": "Campeonato nacional orientado a India; admisión desde Argentina no confirmada · para vos: dudoso",
+      "team_size": "1–3",
+      "career_value": "Se anuncian certificados de participación; contratación no anunciada.",
+      "start": "2027-01-21T13:00:00.000Z",
+      "end": "2027-01-22T13:00:00.000Z",
+      "recommended": false,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "cyberslayer-ctf-2027",
+      "sources": [
+        "2026-12-09.md"
+      ],
+      "added": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "QUESTCON CTF 2027",
+      "url": "https://ctf7.com/events/questcon-ctf-2027/",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "OWASP Student Chapter PCCoE",
+      "description": "CTF de 24 horas con retos desde fáciles hasta expertos. Inscripción abierta hasta el 22 de enero sin hora de cierre publicada; plataforma https://questcon.ctf7.com/. No se verificó ficha CTFtime.",
+      "why": "Combina reversing, pwn y web con niveles variados y participación individual.",
+      "fee": "gratis",
+      "eligibility": "Abierto internacionalmente a estudiantes, profesionales y aficionados",
+      "team_size": "1–5",
+      "career_value": "Valor estimado: práctica y portfolio; cuenta con apoyo anunciado de State Street y TrustLab, sin contratación anunciada.",
+      "start": "2027-01-23T04:30:00.000Z",
+      "end": "2027-01-24T04:30:00.000Z",
+      "tags": [
+        "OSINT",
+        "rev",
+        "pwn",
+        "forensics",
+        "web",
+        "crypto",
+        "misc",
+        "AI"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "questcon-ctf-2027",
+      "sources": [
+        "2026-12-09.md"
+      ],
+      "added": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
       "name": "Rawstrix CTF 2027",
       "url": "https://rawstrix.com/ctf/",
       "ctftime_url": "https://ctftime.org/event/3530",
@@ -2788,6 +2909,80 @@
       "changed_fields": [
         "end"
       ]
+    },
+    {
+      "name": "NullOrigin CTF Qualifier 2027: Space Edition",
+      "url": "https://cyberhx.com/events/beyond-the-earth",
+      "ctftime_url": "https://ctftime.org/event/3528",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "CyberHx / CyberXoX",
+      "description": "Clasificatorio de doce horas centrado en seguridad de sistemas espaciales, comunicaciones satelitales y telemetría. Inscripción abierta en https://cyberhx.com/beyond-the-earth?registrationform; cierre y premios pendientes de confirmar. CTFtime y el sitio oficial coinciden.",
+      "why": "Combina explotación binaria y seguridad de sistemas especializados, afines a IoT.",
+      "fee": "gratis",
+      "eligibility": "Abierto a estudiantes, profesionales y aficionados de cualquier país",
+      "team_size": "1–4",
+      "career_value": "Valor estimado: especialización técnica y posibles writeups.",
+      "start": "2027-02-27T04:30:00.000Z",
+      "end": "2027-02-27T16:30:00.000Z",
+      "weight": 25,
+      "tags": [
+        "web",
+        "crypto",
+        "forensics",
+        "OSINT",
+        "pwn",
+        "misc"
+      ],
+      "recommended": true,
+      "ctftime_rated": null,
+      "verified_by": [
+        "oficial",
+        "ctftime"
+      ],
+      "id": "nullorigin-ctf-qualifier-2027",
+      "sources": [
+        "2026-12-09.md"
+      ],
+      "added": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "EHAX CTF 2027",
+      "url": "https://ctf.ehax.in/",
+      "ctftime_url": "https://ctftime.org/event/3522/",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "EHAX DTU",
+      "description": "Competencia para principiantes y experimentados con reversing, pwn, IA e IoT. El sitio oficial indica cierre 18:29 UTC, un minuto antes de CTFtime (18:30 UTC); se conserva el oficial. Inscripción, costo y premios aún no verificados; novedades en https://discord.gg/ESC9kx4dMJ.",
+      "why": "Coincide especialmente con tus intereses en reversing, explotación binaria e IoT.",
+      "team_size": "sin límite; una sola plantilla por jugador",
+      "career_value": "Valor estimado: práctica y material para portfolio; contratación no anunciada.",
+      "start": "2027-02-27T06:30:00.000Z",
+      "end": "2027-02-28T18:29:00.000Z",
+      "weight": 31.47,
+      "tags": [
+        "crypto",
+        "web",
+        "rev",
+        "pwn",
+        "forensics",
+        "AI",
+        "IoT",
+        "misc"
+      ],
+      "recommended": true,
+      "ctftime_rated": null,
+      "verified_by": [
+        "oficial",
+        "ctftime"
+      ],
+      "id": "ehax-ctf-2027",
+      "sources": [
+        "2026-12-09.md"
+      ],
+      "added": "2026-12-09",
+      "last_seen": "2026-12-09"
     },
     {
       "name": "JerseyCTF VII",
