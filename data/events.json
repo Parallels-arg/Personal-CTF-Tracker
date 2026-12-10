@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:06:37.774Z",
+  "updated": "2026-12-10T15:09:41.462Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2751,44 +2751,52 @@
     },
     {
       "name": "CyberSlayer CTF 2027 — Qualifier",
-      "url": "https://ctf7.com/events/cyberslayer-ctf-2027/",
+      "url": "https://cyberslayer.ctf7.com/",
       "format": "jeopardy",
       "location": "online",
       "organizer": "CryptX Security RIT",
-      "prizes": "Bolsa anunciada de INR 45.000",
-      "description": "Clasificatorio de 24 horas y final online de 12 horas por clasificación. Inscripción hasta el 21 de enero sin hora publicada, mediante https://unstop.com/competitions/cyberslayer-ctf-2027-kasegaon-education-societys-rajarambapu-institute-of-technology-rit-sangli-1834798. No se verificó ficha CTFtime.",
+      "prizes": "INR 45.000: 1.º 20.000, 2.º 15.000 y 3.º 10.000; certificados de participación.",
+      "description": "La convocatoria oficial en Unstop precisa cierre el 18/01/2027 a las 01:00 UTC (17/01 a las 22:00 ART); el texto alternativo de la imagen del evento publica 2027-01-18T06:30:50+05:30, conservado como 01:00:50Z. Esto corrige la mención del 21/01 sin hora en la ficha de CTF7 y en la descripción anterior: el registro obligatorio por Unstop cierra antes. Cada integrante debe crear además su propia cuenta CTF7 antes de formar equipo de hasta tres. Se preservan las fechas del clasificatorio, confirmadas por Unstop y la ficha anfitriona. La final online de doce horas está anunciada para el 05/02 a las 13:00 UTC hasta el 06/02 a las 01:00 UTC, solo para clasificados. El portal prohíbe compartir flags, pistas o soluciones, hacer trampas y atacar la plataforma. El guidebook de Unstop requiere login para descargar. La FAQ sigue orientada a participantes de India y no confirma admisión desde Argentina; se conserva la evaluación dudosa existente.",
       "why": "Práctica competitiva individual o en equipo pequeño.",
       "fee": "gratis en clasificatorio",
       "eligibility": "Campeonato nacional orientado a India; admisión desde Argentina no confirmada · para vos: dudoso",
       "team_size": "1–3",
       "career_value": "Se anuncian certificados de participación; contratación no anunciada.",
       "start": "2027-01-21T13:00:00.000Z",
-      "end": "2027-01-22T13:00:00.000Z",
+      "end": "2027-01-21T13:00:00.000Z",
       "recommended": false,
       "verified_by": [
         "oficial"
       ],
       "id": "cyberslayer-ctf-2027",
       "sources": [
-        "2026-12-09.md"
+        "2026-12-09.md",
+        "enriquecimiento-2026-12-10.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10",
+      "registration_deadline": "2027-01-18T01:00:50.000Z",
+      "changed": "2026-12-10T15:09:41.455Z",
+      "changed_fields": [
+        "end",
+        "url",
+        "registration_deadline"
+      ]
     },
     {
       "name": "QUESTCON CTF 2027",
-      "url": "https://ctf7.com/events/questcon-ctf-2027/",
+      "url": "https://questcon.ctf7.com/",
       "format": "jeopardy",
       "location": "online",
       "organizer": "OWASP Student Chapter PCCoE",
-      "description": "CTF de 24 horas con retos desde fáciles hasta expertos. Inscripción abierta hasta el 22 de enero sin hora de cierre publicada; plataforma https://questcon.ctf7.com/. No se verificó ficha CTFtime.",
+      "description": "Se reemplaza la ficha anfitriona por el portal oficial del evento, ya legible. Mantiene Jeopardy online público de 24 horas, participación internacional y equipos de uno a cinco, incluso en solitario. El acceso a la consola de participación requiere autenticación en CTF7. La convocatoria sigue indicando cierre el 22/01/2027, sin hora ni zona: no se deduce registration_deadline con hora. Discord público muestra solo la invitación y requiere cuenta para leer canales. No se modifican las fechas existentes.",
       "why": "Combina reversing, pwn y web con niveles variados y participación individual.",
       "fee": "gratis",
       "eligibility": "Abierto internacionalmente a estudiantes, profesionales y aficionados",
       "team_size": "1–5",
       "career_value": "Valor estimado: práctica y portfolio; cuenta con apoyo anunciado de State Street y TrustLab, sin contratación anunciada.",
       "start": "2027-01-23T04:30:00.000Z",
-      "end": "2027-01-24T04:30:00.000Z",
+      "end": "2027-01-23T04:30:00.000Z",
       "tags": [
         "OSINT",
         "rev",
@@ -2805,10 +2813,16 @@
       ],
       "id": "questcon-ctf-2027",
       "sources": [
-        "2026-12-09.md"
+        "2026-12-09.md",
+        "enriquecimiento-2026-12-10.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10",
+      "changed": "2026-12-10T15:09:41.455Z",
+      "changed_fields": [
+        "end",
+        "url"
+      ]
     },
     {
       "name": "Rawstrix CTF 2027",
@@ -2934,14 +2948,14 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "CyberHx / CyberXoX",
-      "description": "Clasificatorio de doce horas centrado en seguridad de sistemas espaciales, comunicaciones satelitales y telemetría. Inscripción abierta en https://cyberhx.com/beyond-the-earth?registrationform; cierre y premios pendientes de confirmar. CTFtime y el sitio oficial coinciden.",
+      "description": "La FAQ confirma que el capitán puede agregar integrantes después y cambiar jugadores hasta dos veces. El formulario acepta Argentina y exige un solo equipo por email y una cuenta por jugador; compartir flags puede causar la expulsión del equipo. Los términos de CyberHx exigen al menos 13 años y consentimiento de tutor entre 13 y 18; con tu mayoría de edad confirmada y participación mundial explícita, la elegibilidad es sí. Prohíben ataques fuera del entorno, denegación de servicio y compartir soluciones o writeups durante la competencia sin permiso. Registro y juego gratuitos; no se publica cierre de inscripción. Se conserva el calendario del clasificatorio de doce horas del 27/02/2027 de 04:30 a 16:30 UTC.",
       "why": "Combina explotación binaria y seguridad de sistemas especializados, afines a IoT.",
       "fee": "gratis",
-      "eligibility": "Abierto a estudiantes, profesionales y aficionados de cualquier país",
-      "team_size": "1–4",
+      "eligibility": "Estudiantes, profesionales y aficionados de cualquier país; plataforma desde 13 años, entre 13 y 18 con consentimiento del tutor; cumplís la edad y Argentina figura en el registro · para vos: sí",
+      "team_size": "1–4; cambios de integrantes hasta dos veces por el capitán",
       "career_value": "Valor estimado: especialización técnica y posibles writeups.",
       "start": "2027-02-27T04:30:00.000Z",
-      "end": "2027-02-27T16:30:00.000Z",
+      "end": "2027-02-27T04:30:00.000Z",
       "weight": 25,
       "tags": [
         "web",
@@ -2959,10 +2973,17 @@
       ],
       "id": "nullorigin-ctf-qualifier-2027",
       "sources": [
-        "2026-12-09.md"
+        "2026-12-09.md",
+        "enriquecimiento-2026-12-10.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10",
+      "changed": "2026-12-10T15:09:41.455Z",
+      "changed_fields": [
+        "end",
+        "eligibility",
+        "team_size"
+      ]
     },
     {
       "name": "EHAX CTF 2027",
@@ -2971,12 +2992,12 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "EHAX DTU",
-      "description": "Competencia para principiantes y experimentados con reversing, pwn, IA e IoT. El sitio oficial indica cierre 18:29 UTC, un minuto antes de CTFtime (18:30 UTC); se conserva el oficial. Inscripción, costo y premios aún no verificados; novedades en https://discord.gg/ESC9kx4dMJ.",
+      "description": "El reglamento oficial detalla una sola plantilla por jugador, sin límite de integrantes; prohíbe compartir flags, pistas o soluciones entre equipos, atacar plataforma o participantes, denegación de servicio, escaneo automatizado intensivo y fuerza bruta salvo indicación expresa del reto. La fuerza bruta del formulario de flags está prohibida y los writeups solo se publican después del evento. Se mantienen las fechas existentes, incluido el fin oficial del 28/02 a las 18:29 UTC. La portada sigue Coming soon, sin enlace de inscripción, costo o elegibilidad precisa publicados. Premios por anunciar; Discord requiere cuenta para leer anuncios.",
       "why": "Coincide especialmente con tus intereses en reversing, explotación binaria e IoT.",
       "team_size": "sin límite; una sola plantilla por jugador",
       "career_value": "Valor estimado: práctica y material para portfolio; contratación no anunciada.",
       "start": "2027-02-27T06:30:00.000Z",
-      "end": "2027-02-28T18:29:00.000Z",
+      "end": "2027-02-27T06:30:00.000Z",
       "weight": 31.47,
       "tags": [
         "crypto",
@@ -2996,10 +3017,15 @@
       ],
       "id": "ehax-ctf-2027",
       "sources": [
-        "2026-12-09.md"
+        "2026-12-09.md",
+        "enriquecimiento-2026-12-10.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10",
+      "changed": "2026-12-10T15:09:41.455Z",
+      "changed_fields": [
+        "end"
+      ]
     },
     {
       "name": "JerseyCTF VII",
