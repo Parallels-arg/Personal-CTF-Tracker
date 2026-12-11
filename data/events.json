@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:57:10.656Z",
+  "updated": "2026-12-11T15:11:22.895Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2376,14 +2376,14 @@
       "location": "online",
       "organizer": "BlackPanda Labs Foundation",
       "prizes": "Primer puesto: un voucher TC-VAPT (reparto por definir) y 12 meses totales de HackerDNA Pro divididos entre integrantes; CCSA todavía no confirmado.",
-      "description": "Se usa la convocatoria del propio organizador, que enlaza el registro de interés en https://tally.so/r/PRzGJx sin requerir una cuenta del sitio. El formulario aclara que la participación requiere seguir el Instagram oficial, unirse al grupo WhatsApp y recibir confirmación final tras revisar datos y requisitos de comunidad; se corrige la evaluación personal de sí a dudoso. El formulario enlaza un grupo WhatsApp diferente del listado en CTF7. La fecha 20/12 es tentativa en Tally y el organizador todavía anuncia plataforma, reglas y horarios por confirmar; CTF7 publica 08:30–14:30 UTC y cierre el 15/12 sin hora. Se preservan las fechas existentes, sin deducir un cierre ISO. Se confirman para el primer puesto un voucher TC-VAPT y 12 meses totales de HackerDNA Pro divididos entre integrantes; acceso CCSA y eBook para hasta 30 participantes siguen sujetos a confirmación y no se presentan como premios garantizados.",
+      "description": "La convocatoria principal del organizador reemplazó el Tally de interés temprano por un enlace de inscripción en CTF7: https://ctf7.com/console/events/blackpanda-labs-ctf-2026/register/. Ese enlace exige iniciar sesión. Ya existe un portal dedicado público en https://ctfbpl.ctf7.com/, que confirma formato Jeopardy, acceso mundial gratuito, juego individual o equipos de hasta cuatro, y requisitos de seguir Instagram oficial y unirse al WhatsApp. CTF7 mantiene el 20/12/2026 de 08:30 a 14:30 UTC y cierre el 15/12 sin hora; no se inventa registration_deadline. El Tally anterior sigue accesible con fecha tentativa, plataforma por anunciar y confirmación final tras revisión, por lo que no se da por eliminada esa condición ni se afirma admisión del usuario. La página principal ya no detalla el reparto de premios previamente cargado: no se agregan premios nuevos ni se interpreta su ausencia como cancelación. Se conservan las fechas existentes.",
       "why": "Permite competir individualmente y practicar seguridad ofensiva en una jornada corta.",
       "fee": "gratis",
       "eligibility": "Abierto mundialmente; exige seguir Instagram oficial y unirse al WhatsApp, revisión de requisitos y confirmación final del organizador; cumplimiento y admisión sin confirmar · para vos: dudoso",
-      "team_size": "individual o equipos de hasta 4 según CTF7",
+      "team_size": "individual o equipos de hasta 4",
       "career_value": "Los premios anunciados incluyen formación y certificaciones; no se anuncia contratación.",
       "start": "2026-12-20T08:30:00.000Z",
-      "end": "2026-12-20T14:30:00.000Z",
+      "end": "2026-12-20T08:30:00.000Z",
       "recommended": true,
       "verified_by": [
         "oficial"
@@ -2391,14 +2391,14 @@
       "id": "blackpanda-labs-ctf-2026",
       "sources": [
         "2026-12-09.md",
-        "enriquecimiento-2026-12-09.md"
+        "enriquecimiento-2026-12-09.md",
+        "enriquecimiento-2026-12-11.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "changed": "2026-12-09T15:06:37.766Z",
+      "last_seen": "2026-12-11",
+      "changed": "2026-12-11T15:11:22.888Z",
       "changed_fields": [
-        "url",
-        "eligibility",
+        "end",
         "team_size"
       ]
     },
@@ -2903,16 +2903,16 @@
       "url": "https://lac.tf/",
       "ctftime_url": "https://ctftime.org/event/3515",
       "format": "jeopardy",
-      "location": "online",
+      "location": "online; presencial opcional en UCLA, Los Ángeles, Estados Unidos",
       "difficulty": "principiante",
       "organizer": "ACM Cyber at UCLA / Psi Beta Rho",
-      "description": "Finalización corregida según la portada oficial y la referencia CTFtime registrada. Se preservan las demás condiciones previamente registradas.",
+      "description": "Se amplía la modalidad cargada: además del CTF online, el formulario oficial LA CTF 2027 In-Person Event RSVP confirma participación presencial opcional el 20/02/2027 en UCLA y admite también asistentes que no estudian allí. Engineering VI es una sede probable, sin confirmar definitivamente. El formulario indica horario tentativo de 09:00 a 18:00 local, mientras la portada muestra hasta 19:00; no se usa esta diferencia de una actividad opcional para modificar el calendario general. El RSVP es por persona y no equivale a inscripción al CTF online. La portada conserva división Open de cualquier país y tamaño; premios por anunciar. La plataforma enlazada todavía muestra el CTF anterior terminado, por lo que sus restricciones de premios no se trasladan a 2027. No se confirman costo ni cierre de inscripción. Se preservan las fechas existentes del 20 al 22/02/2027 a las 02:00 UTC.",
       "why": "Es una oportunidad especialmente alineada con reversing, explotación y aprendizaje competitivo desde un perfil de desarrollo.",
       "eligibility": "División Open abierta a equipos de cualquier país y tamaño; división UCLA reservada a estudiantes de grado de UCLA · para vos: sí",
       "team_size": "sin límite en división Open",
       "career_value": "Valor estimado: writeups públicos y contacto con comunidad académica de seguridad; no hay contratación confirmada.",
       "start": "2027-02-20T02:00:00.000Z",
-      "end": "2027-02-22T02:00:00.000Z",
+      "end": "2027-02-20T02:00:00.000Z",
       "weight": 75.96,
       "tags": [
         "web",
@@ -2931,13 +2931,15 @@
       "sources": [
         "2026-11-23.md",
         "enriquecimiento-2026-11-27.md",
-        "2026-11-28.md"
+        "2026-11-28.md",
+        "enriquecimiento-2026-12-11.md"
       ],
       "added": "2026-11-23",
-      "last_seen": "2026-11-28",
-      "changed": "2026-11-28T11:56:59.288Z",
+      "last_seen": "2026-12-11",
+      "changed": "2026-12-11T15:11:22.888Z",
       "changed_fields": [
-        "end"
+        "end",
+        "location"
       ]
     },
     {
