@@ -1,0 +1,52 @@
+# CTF Deep Check — 2026-12-11
+
+Usé un navegador real con JavaScript y pude leer **7 de los 8 sitios principales consultados**: VianuCTF, Picanthon, Shellmates, BlackPanda, UofTCTF, LA CTF y Undutmaning. Shellmates no publica condiciones específicas de BSides 2026 y UofTCTF todavía muestra 2026. DMOJ permaneció en verificación de seguridad; su versión textual no estuvo accesible. Además leí el anuncio firmado del organizador de Leo, reglas, formularios oficiales, portales CTF7, Tally e invitaciones públicas de Discord. No se enviaron formularios ni se ingresó a cuentas.
+
+La rotación dejó **14 eventos finalmente fuera de la cola**, después de aplicar excepciones y relleno. El próximo en volver es `gaian-space-perihelion-ctf-2027`, el **2026-12-11 a las 12:07:52 ART**, por fin de pausa. La cola se fijó el **11/12/2026 a las 12:05:07 ART**; ese retorno era posterior al corte. Se comparó el fin de cada pausa con la entrada de su inicio o cierre efectivo en los próximos siete días. Había exactamente ocho candidatos habilitados; no se necesitó relleno ni quedó nadie fuera por el límite de ocho. Leo, VianuCTF y Picanthon entraron por la excepción de comienzo en los próximos siete días. niteCTF ya había comenzado al corte: no se interpretó un comienzo pasado como excepción futura y conservó la pausa de su revisión sin cambios.
+
+Orden final: `leos-20th-birthday-bash-2026`, `vianuctf-2026-qualifiers`, `picanthon-cyberseguridad-2026`, `bsides-algiers-2026-ctf`, `blackpanda-labs-ctf-2026`, `uoftctf-2027`, `la-ctf-2027`, `undutmaning-2027`. Se usaron eventos, estados, overrides y la revisión procesada más reciente de cada evento; una revisión con novedades reemplaza cualquier pausa anterior. Solo se investigaron eventos existentes.
+
+- **BlackPanda: cambió el canal principal de inscripción.** La convocatoria del organizador ahora enlaza directamente el registro CTF7, que requiere autenticación. Hay un portal público dedicado que confirma evento mundial gratuito, individual o hasta cuatro integrantes. Mantiene como requisitos Instagram y WhatsApp. El Tally anterior sigue disponible y conserva revisión de requisitos y confirmación final: no se supone que esos requisitos desaparecieron ni que el usuario los cumplió. CTF7 conserva 20/12 de 05:30 a 11:30 ART y cierre el 15/12 sin hora. No se inventa un instante ISO. La convocatoria principal ya no expone el reparto de premios anterior; no se deduce su cancelación ni se agregan premios sin confirmación nueva. [Organizador](https://blackpandalabs.in/events/blackpanda-labs-ctf-2026) · [Inscripción CTF7](https://ctf7.com/console/events/blackpanda-labs-ctf-2026/register/) · [Portal dedicado](https://ctfbpl.ctf7.com/) · [Ficha](https://ctf7.com/events/blackpanda-labs-ctf-2026/) · [Tally anterior](https://tally.so/r/PRzGJx)
+- **LA CTF: se completa la modalidad.** El formulario identificado expresamente como 2027 confirma asistencia presencial opcional en UCLA, también para personas ajenas a la universidad; el registro online sigue siendo distinto. El evento presencial del 20/02 tiene horario tentativo 09:00–18:00 local en el formulario, mientras la portada dice hasta 19:00. Engineering VI es probable, todavía no definitivo. Se preserva el calendario general del CTF y la elegibilidad Open existente. La plataforma enlazada sigue mostrando el CTF anterior terminado; no se aplican sus condiciones de premios a 2027. No hay costo o cierre publicados. [Portada](https://lac.tf/) · [RSVP oficial 2027](https://docs.google.com/forms/d/e/1FAIpQLScWJZBfxdA29utYGsJXkzRftokC4zVNKXIdqYWhhXRyGly_Gg/viewform)
+
+Se incluyen solo esos dos eventos en el JSON. Se conserva exactamente start de data/events.json y no se proponen cambios de fechas. Los overrides se usaron exclusivamente para seleccionar y ordenar, sin copiarse al resultado. No se agregan valores de ctftime_rated: las fichas consultadas de BSides, UofTCTF y Undutmaning siguen con peso futuro pendiente, coherente con sus null existentes. Esta revisión no acredita inscripción del usuario.
+
+## Revisados sin cambios
+
+- `leos-20th-birthday-bash-2026` — DMOJ permaneció en «Performing security verification» y la lectura textual tampoco fue accesible. No se completó el desafío. El anuncio firmado de SanguineChameleon sigue legible: 11/12 a las 22:00 ART hasta 12/12 a las 22:00 ART, equipos de uno a diez, premios ya cargados y prohibición de IA generativa interactiva. Sin cierre ni costo publicados en esa fuente oficial alternativa. [Concurso](https://dmoj.ca/contest/leo20) · [Organizador](https://codeforces.com/blog/entry/158417)
+- `vianuctf-2026-qualifiers` — Portada, reglamento y CyberEDU legibles. Mantienen clasificatorio individual 12–13/12 de 07:00 a 07:00 ART, Juniors menores de 19 y Seniors desde 19, y final presencial en Bucarest el 23/01/2027 para los 30 mejores de cada categoría. Reglas de colaboración, infraestructura, flag hoarding e IA en la final sin cambios. CyberEDU exige autenticación para inscribirse; Discord muestra solo invitación. Sin costo, cierre ni confirmación explícita de admisión universitaria desde Argentina; se conserva dudoso. [Portada](https://vianuhack.club/) · [Reglas](https://vianuhack.club/rules/) · [CyberEDU](https://app.cyber-edu.co/competition/security-challenge-2026) · [Discord](https://discord.gg/AkkWYX6mdf)
+- `picanthon-cyberseguridad-2026` — Portada, FAQ y formulario conservan 12/12 de 09:00 a 21:00 ART, Fardo House, tres integrantes evaluados juntos y disponibilidad presencial completa. Universidad y empresa opcionales. El FAQ dice literalmente «la inscripción está abierta.». Sin costo o cierre publicados ni evidencia de admisión del equipo; no se toma el fin de la jornada como límite de inscripción. [Portada y FAQ](https://picanthon-cyber.vercel.app/) · [Formulario](https://picanthon-cyber.vercel.app/inscripcion/equipo)
+- `bsides-algiers-2026-ctf` — Shellmates carga, pero la tarjeta BSides es de 2023 y el menú CTF no expone una convocatoria de 2026. Discord Shellmates Community requiere cuenta para leer anuncios. La búsqueda puntual de esta misma edición no aportó condiciones oficiales adicionales; no se incorporan costo o cierres inferidos por agregadores. Como respaldo, CTFtime mantiene 17/12 a las 16:00 ART hasta 19/12 a las 04:00 ART, participación online y presencial limitada a equipos argelinos. Sin cierre, costo o tamaño de equipo confirmados por fuente oficial específica. [Organizador](https://www.shellmates.club/) · [Discord](https://discord.gg/nt7U5q8gtW) · [CTFtime](https://ctftime.org/event/3475/)
+- `uoftctf-2027` — Sitio oficial, reglas y FAQ siguen identificados como UofTCTF 2026, terminado. No se trasladan sus condiciones a 2027. Discord identifica el servidor UofTCTF 2027, pero exige cuenta para acceder a anuncios. CTFtime mantiene 8–10/01/2027 de 21:00 a 21:00 ART; sin costo, cierre, tamaño de equipo o elegibilidad específica confirmados para 2027. [Sitio de la edición anterior](https://ctf.uoftctf.org/) · [Discord 2027](https://discord.gg/4mQP8Tk3JE) · [CTFtime](https://ctftime.org/event/3508/)
+- `undutmaning-2027` — Portada, Information, Regler y Gemenskap legibles. Se mantiene el anuncio del 19/03/2027 sin hora, frente al 20/03 de 08:00 a 16:00 ART que publica CTFtime; sigue sin resolverse la discrepancia mediante un horario oficial completo. Las reglas generales mantienen participación individual o equipos sin límite, sin atacar plataforma ni compartir flags entre equipos. La página del encuentro físico sigue fechada el 22/04/2026: su registro cerrado no se aplica a 2027. Sin costo, cierre o confirmación geográfica de admisión desde Argentina. [Portada](https://undutmaning.se/) · [Reglas](https://undutmaning.se/rules) · [Información](https://undutmaning.se/info) · [Comunidad](https://undutmaning.se/community) · [Encuentro anterior](https://undutmaning.se/event) · [CTFtime](https://ctftime.org/event/3481)
+
+```json
+{
+  "events": [
+    {
+      "id": "blackpanda-labs-ctf-2026",
+      "name": "BlackPanda Labs CTF 2026",
+      "start": "2026-12-20T08:30:00.000Z",
+      "url": "https://blackpandalabs.in/events/blackpanda-labs-ctf-2026",
+      "verified_by": [
+        "oficial"
+      ],
+      "fee": "gratis",
+      "team_size": "individual o equipos de hasta 4",
+      "description": "La convocatoria principal del organizador reemplazó el Tally de interés temprano por un enlace de inscripción en CTF7: https://ctf7.com/console/events/blackpanda-labs-ctf-2026/register/. Ese enlace exige iniciar sesión. Ya existe un portal dedicado público en https://ctfbpl.ctf7.com/, que confirma formato Jeopardy, acceso mundial gratuito, juego individual o equipos de hasta cuatro, y requisitos de seguir Instagram oficial y unirse al WhatsApp. CTF7 mantiene el 20/12/2026 de 08:30 a 14:30 UTC y cierre el 15/12 sin hora; no se inventa registration_deadline. El Tally anterior sigue accesible con fecha tentativa, plataforma por anunciar y confirmación final tras revisión, por lo que no se da por eliminada esa condición ni se afirma admisión del usuario. La página principal ya no detalla el reparto de premios previamente cargado: no se agregan premios nuevos ni se interpreta su ausencia como cancelación. Se conservan las fechas existentes."
+    },
+    {
+      "id": "la-ctf-2027",
+      "name": "LA CTF 2027",
+      "start": "2027-02-20T02:00:00.000Z",
+      "url": "https://lac.tf/",
+      "verified_by": [
+        "oficial",
+        "ctftime"
+      ],
+      "location": "online; presencial opcional en UCLA, Los Ángeles, Estados Unidos",
+      "description": "Se amplía la modalidad cargada: además del CTF online, el formulario oficial LA CTF 2027 In-Person Event RSVP confirma participación presencial opcional el 20/02/2027 en UCLA y admite también asistentes que no estudian allí. Engineering VI es una sede probable, sin confirmar definitivamente. El formulario indica horario tentativo de 09:00 a 18:00 local, mientras la portada muestra hasta 19:00; no se usa esta diferencia de una actividad opcional para modificar el calendario general. El RSVP es por persona y no equivale a inscripción al CTF online. La portada conserva división Open de cualquier país y tamaño; premios por anunciar. La plataforma enlazada todavía muestra el CTF anterior terminado, por lo que sus restricciones de premios no se trasladan a 2027. No se confirman costo ni cierre de inscripción. Se preservan las fechas existentes del 20 al 22/02/2027 a las 02:00 UTC."
+    }
+  ]
+}
+```
