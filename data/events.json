@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:11:22.895Z",
+  "updated": "2026-12-12T15:01:57.372Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2949,14 +2949,14 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "CyberHx / CyberXoX",
-      "description": "Se corrige end, idéntico a start en main, según el calendario publicado en https://cyberhx.com/events/beyond-the-earth. Se conservan las demás condiciones previamente registradas; no se reconfirmaron todas en esta ejecución. Peso y estado de rating conservados de la ficha previamente registrada, no reconfirmados hoy.",
+      "description": "El sitio oficial incorporó Road to the Grand Finale: todos juegan el mismo clasificatorio global y los diez mejores equipos de cada una de seis regiones pasan a la final tras verificar resultados. La región se determina por el país del registro del equipo; el selector confirma Argentina en Americas. Esto no acredita inscripción ni clasificación del usuario. La fecha de la final se anunciará en Discord; no se inventa fecha ni se crea otro evento. La portada y esa página enlazan el Discord oficial CyberHx https://discord.gg/T3jDBWvFxE para anuncios, cambios de reglas y soporte; la invitación es legible, pero los canales requieren cuenta. Se precisan categorías SATCOM, RF/SDR, mecánica orbital y GNSS, junto con pwn, web, reversing, crypto, forensics y OSINT. Se preservan inicio y fin del clasificatorio del 27/02/2027 de 04:30 a 16:30 UTC. Continúan registro y juego gratuitos, participación mundial y equipos de uno a cuatro. No se publica cierre de inscripción.",
       "why": "Combina explotación binaria y seguridad de sistemas especializados, afines a IoT.",
       "fee": "gratis",
       "eligibility": "Estudiantes, profesionales y aficionados de cualquier país; plataforma desde 13 años, entre 13 y 18 con consentimiento del tutor; cumplís la edad y Argentina figura en el registro · para vos: sí",
       "team_size": "1–4; cambios de integrantes hasta dos veces por el capitán",
       "career_value": "Valor estimado: especialización técnica y posibles writeups.",
       "start": "2027-02-27T04:30:00.000Z",
-      "end": "2027-02-27T16:30:00.000Z",
+      "end": "2027-02-27T04:30:00.000Z",
       "weight": 25,
       "tags": [
         "web",
@@ -2975,11 +2975,12 @@
       "sources": [
         "2026-12-09.md",
         "enriquecimiento-2026-12-10.md",
-        "2026-12-11.md"
+        "2026-12-11.md",
+        "enriquecimiento-2026-12-12.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-11",
-      "changed": "2026-12-11T11:57:10.650Z",
+      "last_seen": "2026-12-12",
+      "changed": "2026-12-12T15:01:57.366Z",
       "changed_fields": [
         "end"
       ]
