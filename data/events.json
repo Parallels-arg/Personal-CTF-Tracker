@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:01:09.571Z",
+  "updated": "2026-12-13T15:14:28.508Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2249,21 +2249,21 @@
     },
     {
       "name": "BSides Algiers 2026 CTF",
-      "url": "https://ctftime.org/event/3475/",
+      "url": "https://bsides-registrations.shellmates.club/",
       "ctftime_url": "https://ctftime.org/event/3475/",
       "format": "jeopardy",
       "location": "online",
       "difficulty": "avanzado",
       "organizer": "Shellmates Club",
-      "prizes": "Por anunciar.",
-      "description": "CTFtime confirma retos de nivel intermedio a extremo en reversing, explotación binaria, crypto y web. Se puede jugar online; solo equipos argelinos pueden jugar presencialmente. El sitio de Shellmates no confirma la edición 2026 y se usa CTFtime como respaldo.",
+      "prizes": "1.º: 5 teclados, 3 HTB Pro Labs, Certified Crimeware Defender y CRTP; 2.º: 5 auriculares, 4 HTB Pro Labs y CARTP; 3.º: 5 ratones y 5 HTB Pro Labs. Admisión de equipos online a premios sin aclarar.",
+      "description": "Se encontró el portal específico de BSides Algiers 2026 a través de una publicación oficial de Shellmates en LinkedIn. Confirma participación online desde cualquier país, gratuidad y hasta cinco integrantes. El formulario y la FAQ aclaran que la inscripción del portal es solo presencial: cierra el 14/12/2026 a las 20:00 de Argel (19:00 UTC, 16:00 ART). Los jugadores online no deben completar ese formulario; no se asigna ese cierre a registration_deadline del CTF online ni se infiere otro. El reglamento prohíbe toda asistencia de IA, incluidos modelos locales, asistentes de programación, agentes y resultados generados por buscadores; permite herramientas y automatización tradicionales con las funciones de IA desactivadas. Prohíbe ayuda externa, colaboración entre equipos y ataques fuera de los retos. Puede requerir scripts, writeups o explicaciones; las sanciones incluyen descalificación, pérdida de premios y publicación de usuario/equipo por infracciones confirmadas. La agenda separa la jornada presencial del CTF: este último va del 17/12 a las 20:00 al 19/12 a las 08:00 de Argel (UTC+1), coincidente con las fechas existentes, que se conservan. Los premios Top 3 están publicados, pero no se aclara si los equipos online pueden recibirlos. El sitio raíz de Shellmates y su sitemap continúan pausados; el portal específico sí es legible.",
       "why": "Valor estimado: práctica técnica complementaria a tu experiencia de desarrollo y análisis de sistemas.",
-      "fee": "no verificado",
-      "eligibility": "online; presencial limitado a equipos argelinos según CTFtime",
-      "team_size": "no verificado",
+      "fee": "gratis",
+      "eligibility": "CTF online desde cualquier país; presencial reservado a equipos argelinos según CTFtime · para vos: sí",
+      "team_size": "hasta 5 integrantes",
       "career_value": "Valor estimado: resultados y writeups para el portfolio; reclutamiento no confirmado.",
       "start": "2026-12-17T19:00:00.000Z",
-      "end": "2026-12-19T07:00:00.000Z",
+      "end": "2026-12-17T19:00:00.000Z",
       "weight": 22.9,
       "tags": [
         "rev",
@@ -2274,15 +2274,25 @@
       "recommended": false,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "bsides-algiers-2026-ctf",
       "sources": [
         "carga-complementaria.md",
-        "enriquecimiento-2026-10-30.md"
+        "enriquecimiento-2026-10-30.md",
+        "enriquecimiento-2026-12-13.md"
       ],
       "added": "2026-10-24",
-      "last_seen": "2026-10-30"
+      "last_seen": "2026-12-13",
+      "changed": "2026-12-13T15:14:28.500Z",
+      "changed_fields": [
+        "end",
+        "url",
+        "fee",
+        "eligibility",
+        "team_size"
+      ]
     },
     {
       "name": "Cyber Ninja CTF 2026 – BLACKOUT",
@@ -2333,20 +2343,20 @@
     },
     {
       "name": "BackdoorCTF 2026",
-      "url": "https://ctftime.org/event/3472/",
+      "url": "https://backdoor.infoseciitr.in/",
       "ctftime_url": "https://ctftime.org/event/3472/",
       "format": "jeopardy",
       "location": "online",
       "organizer": "InfoSecIITR",
-      "prizes": "Patrocinadores y premios por anunciar.",
-      "description": "CTFtime confirma el Jeopardy online de 24 horas de InfoSecIITR. Incluye pwn, reversing, web, crypto, forensics y misc; la comunidad del evento está en https://discord.gg/chHtsSTQ2. Oficial sin confirmar: no respondió a la consulta.",
+      "prizes": "Dataflow Security patrocina premios Human-Led de pwn y rev: $125 cada uno; condiciones completas requieren login.",
+      "description": "La portada oficial ya carga y confirma la edición 2026 de InfoSecIITR junto con exabite.ai. Publica dos divisiones: Open, con asistencia de LLM y seleccionada por defecto, y Human-Led, con uso limitado de LLM y elección al registrarse. El alcance exacto de la política de IA y el código de conducta requieren consultar /rules, que hoy redirige a login; no se atribuyen permisos adicionales. La portada prohíbe DoS y ataques a la infraestructura, explica creación o incorporación a equipos mediante invitación y publica patrocinadores y dos premios de Dataflow Security. /prizes también requiere login y /register devuelve HTTP 404 con una página de error; por ello no se confirman costo, cierre, tamaño máximo ni elegibilidad. El Discord oficial actual es https://discord.gg/TFJRFCuE83; su invitación identifica BackdoorCTF, pero leer anuncios requiere cuenta. Se reemplaza la URL de CTFtime por la oficial y se agrega su verificación. Se conserva start de data/events.json y no se propone cambio de fechas a partir de una cuenta regresiva.",
       "why": "Valor estimado: práctica técnica complementaria a tu experiencia de desarrollo y análisis de sistemas.",
       "fee": "no verificado",
       "eligibility": "no verificado",
       "team_size": "no verificado",
       "career_value": "Valor estimado: resultados y writeups para el portfolio; reclutamiento no confirmado.",
       "start": "2026-12-19T12:00:00.000Z",
-      "end": "2026-12-20T12:00:00.000Z",
+      "end": "2026-12-19T12:00:00.000Z",
       "weight": 77.38,
       "tags": [
         "pwn",
@@ -2359,15 +2369,22 @@
       "recommended": false,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "backdoorctf-2026",
       "sources": [
         "carga-complementaria.md",
-        "enriquecimiento-2026-10-30.md"
+        "enriquecimiento-2026-10-30.md",
+        "enriquecimiento-2026-12-13.md"
       ],
       "added": "2026-10-24",
-      "last_seen": "2026-10-30"
+      "last_seen": "2026-12-13",
+      "changed": "2026-12-13T15:14:28.501Z",
+      "changed_fields": [
+        "end",
+        "url"
+      ]
     },
     {
       "name": "BlackPanda Labs CTF 2026",
@@ -2376,14 +2393,14 @@
       "location": "online",
       "organizer": "BlackPanda Labs Foundation",
       "prizes": "Primer puesto: un voucher TC-VAPT (reparto por definir) y 12 meses totales de HackerDNA Pro divididos entre integrantes; CCSA todavía no confirmado.",
-      "description": "La convocatoria principal del organizador reemplazó el Tally de interés temprano por un enlace de inscripción en CTF7: https://ctf7.com/console/events/blackpanda-labs-ctf-2026/register/. Ese enlace exige iniciar sesión. Ya existe un portal dedicado público en https://ctfbpl.ctf7.com/, que confirma formato Jeopardy, acceso mundial gratuito, juego individual o equipos de hasta cuatro, y requisitos de seguir Instagram oficial y unirse al WhatsApp. CTF7 mantiene el 20/12/2026 de 08:30 a 14:30 UTC y cierre el 15/12 sin hora; no se inventa registration_deadline. El Tally anterior sigue accesible con fecha tentativa, plataforma por anunciar y confirmación final tras revisión, por lo que no se da por eliminada esa condición ni se afirma admisión del usuario. La página principal ya no detalla el reparto de premios previamente cargado: no se agregan premios nuevos ni se interpreta su ausencia como cancelación. Se conservan las fechas existentes.",
+      "description": "Se corrige end, que volvió a quedar idéntico a start en data/events.json. La ficha oficial de CTF7 publica 20/12/2026 de 14:00 a 20:00 IST, expresamente 08:30 a 14:30 UTC; el calendario enlazado coincide. Se conserva start y se establece end a las 14:30 UTC (11:30 ART), seis horas de competencia. La portada del organizador y el portal dedicado enlazado mantienen acceso mundial gratuito, juego individual o equipos de hasta cuatro y obligación de seguir Instagram oficial y unirse al WhatsApp. La ficha sigue indicando cierre el 15/12/2026, sin hora ni zona: no se inventa registration_deadline. El registro de CTF7 requiere sesión. No se presentan esas condiciones ya verificadas como novedades ni se afirma cumplimiento o admisión del usuario; tampoco se alteran premios sin confirmación nueva.",
       "why": "Permite competir individualmente y practicar seguridad ofensiva en una jornada corta.",
       "fee": "gratis",
       "eligibility": "Abierto mundialmente; exige seguir Instagram oficial y unirse al WhatsApp, revisión de requisitos y confirmación final del organizador; cumplimiento y admisión sin confirmar · para vos: dudoso",
       "team_size": "individual o equipos de hasta 4",
       "career_value": "Los premios anunciados incluyen formación y certificaciones; no se anuncia contratación.",
       "start": "2026-12-20T08:30:00.000Z",
-      "end": "2026-12-20T08:30:00.000Z",
+      "end": "2026-12-20T14:30:00.000Z",
       "recommended": true,
       "verified_by": [
         "oficial"
@@ -2392,14 +2409,14 @@
       "sources": [
         "2026-12-09.md",
         "enriquecimiento-2026-12-09.md",
-        "enriquecimiento-2026-12-11.md"
+        "enriquecimiento-2026-12-11.md",
+        "enriquecimiento-2026-12-13.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-11",
-      "changed": "2026-12-11T15:11:22.888Z",
+      "last_seen": "2026-12-13",
+      "changed": "2026-12-13T15:14:28.501Z",
       "changed_fields": [
-        "end",
-        "team_size"
+        "end"
       ]
     },
     {
@@ -2409,15 +2426,15 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "idktheflag",
-      "prizes": "Bolsa monetaria por anunciar; puestos 1.º–5.º: 5, 4, 3, 2 y 1 dominios .xyz, respectivamente.",
-      "description": "Se restituyen URL y verificación oficiales frente a CTFtime en la carga actual. La portada ya no dice live ni Starts: Not set / Ends: Not set: muestra upcoming, calendario y cuenta regresiva. El texto visible indica inicio 12/25/2026 8:00:00 PM y fin 12/27/2026 11:59:59 PM, sin rotular zona horaria; por eso no se convierten esos textos a una nueva fecha ISO ni se ajustan segundos. Se conservan exactamente inicio y fin de data/events.json, coincidentes con la ficha de CTFtime a precisión de minutos. Portada y registro público mantienen equipo de una persona para jugar solo y reglas contra ataques a infraestructura, fuerza bruta de flags y compartir soluciones. No se publican costo, cierre de inscripción ni elegibilidad precisa. El peso futuro de CTFtime sigue pendiente.",
+      "prizes": "Puestos 1.º–5.º: dominios .xyz, suscripciones SkillBit y licencias Campfire Security Hacker Club; vouchers kMAPTA/kWAPTA según puesto. Certificados Top 10 y Top 50.",
+      "description": "La portada amplió los premios: además de 5/4/3/2/1 dominios .xyz para los puestos 1.º–5.º, anuncia dos suscripciones SkillBit por puesto de 12/9/6/3/1 meses respectivamente; 3/3/2/1/1 licencias Campfire Security Hacker Club de 12 meses; un voucher kMAPTA y otro kWAPTA para el primero, kMAPTA para segundo y cuarto, y kWAPTA para tercero y quinto. Publica certificados de logro Top 10 y Top 50. El reglamento ahora explicita prohibición de resoluciones totalmente autónomas, una persona por cuenta, una cuenta por persona y pertenencia a un solo equipo; también prohíbe compartir flags, atacar infraestructura y lenguaje ofensivo. No se deduce una prohibición general de toda asistencia de IA de la regla sobre autonomía. El registro público no informa costo, cierre ni restricciones precisas de elegibilidad. El Discord enlazado es https://discord.gg/Z3qpEChkM; la navegación terminó en Opening Discord App y no permitió leer canales públicos. Las fechas visibles siguen sin zona rotulada; se preserva start de data/events.json y no se propone modificar el fin ni sus segundos.",
       "why": "Su foco en reversing y pwn es especialmente pertinente para tu aprendizaje de bajo nivel y seguridad ofensiva.",
       "fee": "no verificado",
       "eligibility": "no verificado",
       "team_size": "sin límite",
       "career_value": "Valor estimado: competencia técnica y posibles writeups para portfolio; no hay contratación ni networking laboral verificados.",
       "start": "2026-12-26T01:00:00.000Z",
-      "end": "2026-12-28T04:59:00.000Z",
+      "end": "2026-12-26T01:00:00.000Z",
       "weight": 0,
       "tags": [
         "crypto",
@@ -2449,13 +2466,14 @@
         "2026-12-03.md",
         "enriquecimiento-2026-12-04.md",
         "2026-12-05.md",
-        "enriquecimiento-2026-12-06.md"
+        "enriquecimiento-2026-12-06.md",
+        "enriquecimiento-2026-12-13.md"
       ],
       "added": "2026-11-18",
-      "last_seen": "2026-12-06",
-      "changed": "2026-12-06T15:06:22.083Z",
+      "last_seen": "2026-12-13",
+      "changed": "2026-12-13T15:14:28.501Z",
       "changed_fields": [
-        "url"
+        "end"
       ]
     },
     {
