@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:01:57.372Z",
+  "updated": "2026-12-13T12:01:09.571Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2906,13 +2906,13 @@
       "location": "online; presencial opcional en UCLA, Los Ángeles, Estados Unidos",
       "difficulty": "principiante",
       "organizer": "ACM Cyber at UCLA / Psi Beta Rho",
-      "description": "Se amplía la modalidad cargada: además del CTF online, el formulario oficial LA CTF 2027 In-Person Event RSVP confirma participación presencial opcional el 20/02/2027 en UCLA y admite también asistentes que no estudian allí. Engineering VI es una sede probable, sin confirmar definitivamente. El formulario indica horario tentativo de 09:00 a 18:00 local, mientras la portada muestra hasta 19:00; no se usa esta diferencia de una actividad opcional para modificar el calendario general. El RSVP es por persona y no equivale a inscripción al CTF online. La portada conserva división Open de cualquier país y tamaño; premios por anunciar. La plataforma enlazada todavía muestra el CTF anterior terminado, por lo que sus restricciones de premios no se trasladan a 2027. No se confirman costo ni cierre de inscripción. Se preservan las fechas existentes del 20 al 22/02/2027 a las 02:00 UTC.",
+      "description": "Se corrige end igual a start: la portada oficial confirma 19–21 de febrero a las 18:00 PST, coincidente con CTFtime (20–22 de febrero a las 02:00 UTC). División Open internacional sin límite de equipo; encuentro presencial opcional. Costo y cierre de inscripción no verificados.",
       "why": "Es una oportunidad especialmente alineada con reversing, explotación y aprendizaje competitivo desde un perfil de desarrollo.",
       "eligibility": "División Open abierta a equipos de cualquier país y tamaño; división UCLA reservada a estudiantes de grado de UCLA · para vos: sí",
       "team_size": "sin límite en división Open",
       "career_value": "Valor estimado: writeups públicos y contacto con comunidad académica de seguridad; no hay contratación confirmada.",
       "start": "2027-02-20T02:00:00.000Z",
-      "end": "2027-02-20T02:00:00.000Z",
+      "end": "2027-02-22T02:00:00.000Z",
       "weight": 75.96,
       "tags": [
         "web",
@@ -2932,14 +2932,14 @@
         "2026-11-23.md",
         "enriquecimiento-2026-11-27.md",
         "2026-11-28.md",
-        "enriquecimiento-2026-12-11.md"
+        "enriquecimiento-2026-12-11.md",
+        "2026-12-13.md"
       ],
       "added": "2026-11-23",
-      "last_seen": "2026-12-11",
-      "changed": "2026-12-11T15:11:22.888Z",
+      "last_seen": "2026-12-13",
+      "changed": "2026-12-13T12:01:09.565Z",
       "changed_fields": [
-        "end",
-        "location"
+        "end"
       ]
     },
     {
@@ -2949,14 +2949,14 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "CyberHx / CyberXoX",
-      "description": "El sitio oficial incorporó Road to the Grand Finale: todos juegan el mismo clasificatorio global y los diez mejores equipos de cada una de seis regiones pasan a la final tras verificar resultados. La región se determina por el país del registro del equipo; el selector confirma Argentina en Americas. Esto no acredita inscripción ni clasificación del usuario. La fecha de la final se anunciará en Discord; no se inventa fecha ni se crea otro evento. La portada y esa página enlazan el Discord oficial CyberHx https://discord.gg/T3jDBWvFxE para anuncios, cambios de reglas y soporte; la invitación es legible, pero los canales requieren cuenta. Se precisan categorías SATCOM, RF/SDR, mecánica orbital y GNSS, junto con pwn, web, reversing, crypto, forensics y OSINT. Se preservan inicio y fin del clasificatorio del 27/02/2027 de 04:30 a 16:30 UTC. Continúan registro y juego gratuitos, participación mundial y equipos de uno a cuatro. No se publica cierre de inscripción.",
+      "description": "Se corrige end igual a start: la portada oficial confirma 27/02 de 04:30 a 16:30 UTC, registro gratuito abierto y equipos de uno a cuatro de cualquier país. Ficha CTFtime inaccesible hoy; peso y estado de rating conservados del registro previo, no reconfirmados. Cierre de inscripción no publicado.",
       "why": "Combina explotación binaria y seguridad de sistemas especializados, afines a IoT.",
       "fee": "gratis",
       "eligibility": "Estudiantes, profesionales y aficionados de cualquier país; plataforma desde 13 años, entre 13 y 18 con consentimiento del tutor; cumplís la edad y Argentina figura en el registro · para vos: sí",
       "team_size": "1–4; cambios de integrantes hasta dos veces por el capitán",
       "career_value": "Valor estimado: especialización técnica y posibles writeups.",
       "start": "2027-02-27T04:30:00.000Z",
-      "end": "2027-02-27T04:30:00.000Z",
+      "end": "2027-02-27T16:30:00.000Z",
       "weight": 25,
       "tags": [
         "web",
@@ -2976,11 +2976,12 @@
         "2026-12-09.md",
         "enriquecimiento-2026-12-10.md",
         "2026-12-11.md",
-        "enriquecimiento-2026-12-12.md"
+        "enriquecimiento-2026-12-12.md",
+        "2026-12-13.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-12",
-      "changed": "2026-12-12T15:01:57.366Z",
+      "last_seen": "2026-12-13",
+      "changed": "2026-12-13T12:01:09.566Z",
       "changed_fields": [
         "end"
       ]
