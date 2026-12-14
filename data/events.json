@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:02:55.323Z",
+  "updated": "2026-12-14T15:18:41.083Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2249,21 +2249,21 @@
     },
     {
       "name": "BSides Algiers 2026 CTF",
-      "url": "https://ctftime.org/event/3475",
+      "url": "https://bsides-registrations.shellmates.club/",
       "ctftime_url": "https://ctftime.org/event/3475/",
       "format": "jeopardy",
       "location": "online",
       "difficulty": "avanzado",
       "organizer": "Shellmates Club",
       "prizes": "1.º: 5 teclados, 3 HTB Pro Labs, Certified Crimeware Defender y CRTP; 2.º: 5 auriculares, 4 HTB Pro Labs y CARTP; 3.º: 5 ratones y 5 HTB Pro Labs. Admisión de equipos online a premios sin aclarar.",
-      "description": "Se encontró el portal específico de BSides Algiers 2026 a través de una publicación oficial de Shellmates en LinkedIn. Confirma participación online desde cualquier país, gratuidad y hasta cinco integrantes. El formulario y la FAQ aclaran que la inscripción del portal es solo presencial: cierra el 14/12/2026 a las 20:00 de Argel (19:00 UTC, 16:00 ART). Los jugadores online no deben completar ese formulario; no se asigna ese cierre a registration_deadline del CTF online ni se infiere otro. El reglamento prohíbe toda asistencia de IA, incluidos modelos locales, asistentes de programación, agentes y resultados generados por buscadores; permite herramientas y automatización tradicionales con las funciones de IA desactivadas. Prohíbe ayuda externa, colaboración entre equipos y ataques fuera de los retos. Puede requerir scripts, writeups o explicaciones; las sanciones incluyen descalificación, pérdida de premios y publicación de usuario/equipo por infracciones confirmadas. La agenda separa la jornada presencial del CTF: este último va del 17/12 a las 20:00 al 19/12 a las 08:00 de Argel (UTC+1), coincidente con las fechas existentes, que se conservan. Los premios Top 3 están publicados, pero no se aclara si los equipos online pueden recibirlos. El sitio raíz de Shellmates y su sitemap continúan pausados; el portal específico sí es legible. Finalización reconfirmada en https://ctftime.org/event/list/upcoming/. oficial sin confirmar.",
+      "description": "Se restituye la URL del portal oficial específico y la verificación oficial, reemplazadas por CTFtime en la carga actual. No es un nuevo descubrimiento ni un cambio de condiciones respecto del 13/12. Portada, agenda, FAQ y reglas vuelven a confirmar participación online desde cualquier país, gratuidad, hasta cinco integrantes y prohibición de toda asistencia de IA. El formulario del portal es solo presencial y cierra hoy 14/12/2026 a las 20:00 de Argel (19:00 UTC, 16:00 ART); los jugadores online no deben completarlo. No se asigna ese instante como registration_deadline del CTF online. Se conservan start y el fin existente: el CTF sigue del 17/12 a las 20:00 al 19/12 a las 08:00 de Argel (UTC+1), distinto del horario general de la jornada presencial. No se afirma admisión del usuario ni elegibilidad online para premios.",
       "why": "Valor estimado: práctica técnica complementaria a tu experiencia de desarrollo y análisis de sistemas.",
       "fee": "gratis",
       "eligibility": "CTF online desde cualquier país; presencial reservado a equipos argelinos según CTFtime · para vos: sí",
       "team_size": "hasta 5 integrantes",
       "career_value": "Valor estimado: resultados y writeups para el portfolio; reclutamiento no confirmado.",
       "start": "2026-12-17T19:00:00.000Z",
-      "end": "2026-12-19T07:00:00.000Z",
+      "end": "2026-12-17T19:00:00.000Z",
       "weight": 22.9,
       "tags": [
         "rev",
@@ -2274,18 +2274,20 @@
       "recommended": false,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "bsides-algiers-2026-ctf",
       "sources": [
         "carga-complementaria.md",
         "enriquecimiento-2026-10-30.md",
         "enriquecimiento-2026-12-13.md",
-        "2026-12-14.md"
+        "2026-12-14.md",
+        "enriquecimiento-2026-12-14.md"
       ],
       "added": "2026-10-24",
       "last_seen": "2026-12-14",
-      "changed": "2026-12-14T12:02:55.317Z",
+      "changed": "2026-12-14T15:18:41.077Z",
       "changed_fields": [
         "end",
         "url"
@@ -2345,15 +2347,15 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "InfoSecIITR",
-      "prizes": "Dataflow Security patrocina premios Human-Led de pwn y rev: $125 cada uno; condiciones completas requieren login.",
-      "description": "La portada oficial ya carga y confirma la edición 2026 de InfoSecIITR junto con exabite.ai. Publica dos divisiones: Open, con asistencia de LLM y seleccionada por defecto, y Human-Led, con uso limitado de LLM y elección al registrarse. El alcance exacto de la política de IA y el código de conducta requieren consultar /rules, que hoy redirige a login; no se atribuyen permisos adicionales. La portada prohíbe DoS y ataques a la infraestructura, explica creación o incorporación a equipos mediante invitación y publica patrocinadores y dos premios de Dataflow Security. /prizes también requiere login y /register devuelve HTTP 404 con una página de error; por ello no se confirman costo, cierre, tamaño máximo ni elegibilidad. El Discord oficial actual es https://discord.gg/TFJRFCuE83; su invitación identifica BackdoorCTF, pero leer anuncios requiere cuenta. Se reemplaza la URL de CTFtime por la oficial y se agrega su verificación. Se conserva start de data/events.json y no se propone cambio de fechas a partir de una cuenta regresiva. Finalización reconfirmada en https://ctftime.org/event/list/upcoming/.",
+      "prizes": "Open: $625/$375/$250 para los tres primeros; Human-Led: $500/$300/$200. Ambas divisiones premian hasta el 6.º con licencias/vouchers. Human-Led: $125 por primer equipo que complete todo pwn y $125 por todo rev.",
+      "description": "Las reglas, premios y registro ya son públicos: dejaron de redirigir a login o devolver 404. Open incluye todos los equipos, es la clasificación enviada a CTFtime y permite LLM, asistentes y agentes autónomos, con responsabilidad del equipo por sus acciones. Human-Led exige optar al registrar el equipo y aplica sus restricciones a todos los integrantes. Permite consultas conceptuales, sintaxis y pequeños auxiliares comprendidos por la persona; prohíbe entregar código, archivos o descripciones de retos a LLM, pedir soluciones incluso mediante un resumen, usar agentes sobre los retos y mantener autocompletado de IA activo en esos archivos. Los resúmenes automáticos de buscadores no infringen la regla si se ignoran. Human-Led debe enviar un enlace secreto/no listado a un writeup en CTFd dentro de 30 minutos de cada resolución. Ante aviso de auditoría por Discord debe abrir ticket en 30 minutos y conservar evidencias hasta los resultados finales. Incumplimientos pueden trasladar al equipo a Open; infracciones graves pueden descalificarlo. El cambio voluntario Human-Led a Open es posible durante el concurso y no tiene retorno. Se publicaron premios Top 6 de cada división: Open entrega $625/$375/$250 a los tres primeros y Human-Led $500/$300/$200, además de licencias y vouchers según puesto. Dataflow entrega $125 al primer equipo Human-Led que resuelva toda la categoría pwn y otros $125 por toda rev. El registro público solicita usuario, correo y contraseña, sin costo, cierre, límite de equipo o elegibilidad precisos publicados. Se conservan las fechas de data/events.json; no se deducen horarios de la cuenta regresiva.",
       "why": "Valor estimado: práctica técnica complementaria a tu experiencia de desarrollo y análisis de sistemas.",
       "fee": "no verificado",
       "eligibility": "no verificado",
       "team_size": "no verificado",
       "career_value": "Valor estimado: resultados y writeups para el portfolio; reclutamiento no confirmado.",
       "start": "2026-12-19T12:00:00.000Z",
-      "end": "2026-12-20T12:00:00.000Z",
+      "end": "2026-12-19T12:00:00.000Z",
       "weight": 77.38,
       "tags": [
         "pwn",
@@ -2374,11 +2376,12 @@
         "carga-complementaria.md",
         "enriquecimiento-2026-10-30.md",
         "enriquecimiento-2026-12-13.md",
-        "2026-12-14.md"
+        "2026-12-14.md",
+        "enriquecimiento-2026-12-14.md"
       ],
       "added": "2026-10-24",
       "last_seen": "2026-12-14",
-      "changed": "2026-12-14T12:02:55.317Z",
+      "changed": "2026-12-14T15:18:41.077Z",
       "changed_fields": [
         "end"
       ]
