@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:14:28.508Z",
+  "updated": "2026-12-14T12:02:55.323Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2249,21 +2249,21 @@
     },
     {
       "name": "BSides Algiers 2026 CTF",
-      "url": "https://bsides-registrations.shellmates.club/",
+      "url": "https://ctftime.org/event/3475",
       "ctftime_url": "https://ctftime.org/event/3475/",
       "format": "jeopardy",
       "location": "online",
       "difficulty": "avanzado",
       "organizer": "Shellmates Club",
       "prizes": "1.º: 5 teclados, 3 HTB Pro Labs, Certified Crimeware Defender y CRTP; 2.º: 5 auriculares, 4 HTB Pro Labs y CARTP; 3.º: 5 ratones y 5 HTB Pro Labs. Admisión de equipos online a premios sin aclarar.",
-      "description": "Se encontró el portal específico de BSides Algiers 2026 a través de una publicación oficial de Shellmates en LinkedIn. Confirma participación online desde cualquier país, gratuidad y hasta cinco integrantes. El formulario y la FAQ aclaran que la inscripción del portal es solo presencial: cierra el 14/12/2026 a las 20:00 de Argel (19:00 UTC, 16:00 ART). Los jugadores online no deben completar ese formulario; no se asigna ese cierre a registration_deadline del CTF online ni se infiere otro. El reglamento prohíbe toda asistencia de IA, incluidos modelos locales, asistentes de programación, agentes y resultados generados por buscadores; permite herramientas y automatización tradicionales con las funciones de IA desactivadas. Prohíbe ayuda externa, colaboración entre equipos y ataques fuera de los retos. Puede requerir scripts, writeups o explicaciones; las sanciones incluyen descalificación, pérdida de premios y publicación de usuario/equipo por infracciones confirmadas. La agenda separa la jornada presencial del CTF: este último va del 17/12 a las 20:00 al 19/12 a las 08:00 de Argel (UTC+1), coincidente con las fechas existentes, que se conservan. Los premios Top 3 están publicados, pero no se aclara si los equipos online pueden recibirlos. El sitio raíz de Shellmates y su sitemap continúan pausados; el portal específico sí es legible.",
+      "description": "Se encontró el portal específico de BSides Algiers 2026 a través de una publicación oficial de Shellmates en LinkedIn. Confirma participación online desde cualquier país, gratuidad y hasta cinco integrantes. El formulario y la FAQ aclaran que la inscripción del portal es solo presencial: cierra el 14/12/2026 a las 20:00 de Argel (19:00 UTC, 16:00 ART). Los jugadores online no deben completar ese formulario; no se asigna ese cierre a registration_deadline del CTF online ni se infiere otro. El reglamento prohíbe toda asistencia de IA, incluidos modelos locales, asistentes de programación, agentes y resultados generados por buscadores; permite herramientas y automatización tradicionales con las funciones de IA desactivadas. Prohíbe ayuda externa, colaboración entre equipos y ataques fuera de los retos. Puede requerir scripts, writeups o explicaciones; las sanciones incluyen descalificación, pérdida de premios y publicación de usuario/equipo por infracciones confirmadas. La agenda separa la jornada presencial del CTF: este último va del 17/12 a las 20:00 al 19/12 a las 08:00 de Argel (UTC+1), coincidente con las fechas existentes, que se conservan. Los premios Top 3 están publicados, pero no se aclara si los equipos online pueden recibirlos. El sitio raíz de Shellmates y su sitemap continúan pausados; el portal específico sí es legible. Finalización reconfirmada en https://ctftime.org/event/list/upcoming/. oficial sin confirmar.",
       "why": "Valor estimado: práctica técnica complementaria a tu experiencia de desarrollo y análisis de sistemas.",
       "fee": "gratis",
       "eligibility": "CTF online desde cualquier país; presencial reservado a equipos argelinos según CTFtime · para vos: sí",
       "team_size": "hasta 5 integrantes",
       "career_value": "Valor estimado: resultados y writeups para el portfolio; reclutamiento no confirmado.",
       "start": "2026-12-17T19:00:00.000Z",
-      "end": "2026-12-17T19:00:00.000Z",
+      "end": "2026-12-19T07:00:00.000Z",
       "weight": 22.9,
       "tags": [
         "rev",
@@ -2274,24 +2274,21 @@
       "recommended": false,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "ctftime"
       ],
       "id": "bsides-algiers-2026-ctf",
       "sources": [
         "carga-complementaria.md",
         "enriquecimiento-2026-10-30.md",
-        "enriquecimiento-2026-12-13.md"
+        "enriquecimiento-2026-12-13.md",
+        "2026-12-14.md"
       ],
       "added": "2026-10-24",
-      "last_seen": "2026-12-13",
-      "changed": "2026-12-13T15:14:28.500Z",
+      "last_seen": "2026-12-14",
+      "changed": "2026-12-14T12:02:55.317Z",
       "changed_fields": [
         "end",
-        "url",
-        "fee",
-        "eligibility",
-        "team_size"
+        "url"
       ]
     },
     {
@@ -2349,14 +2346,14 @@
       "location": "online",
       "organizer": "InfoSecIITR",
       "prizes": "Dataflow Security patrocina premios Human-Led de pwn y rev: $125 cada uno; condiciones completas requieren login.",
-      "description": "La portada oficial ya carga y confirma la edición 2026 de InfoSecIITR junto con exabite.ai. Publica dos divisiones: Open, con asistencia de LLM y seleccionada por defecto, y Human-Led, con uso limitado de LLM y elección al registrarse. El alcance exacto de la política de IA y el código de conducta requieren consultar /rules, que hoy redirige a login; no se atribuyen permisos adicionales. La portada prohíbe DoS y ataques a la infraestructura, explica creación o incorporación a equipos mediante invitación y publica patrocinadores y dos premios de Dataflow Security. /prizes también requiere login y /register devuelve HTTP 404 con una página de error; por ello no se confirman costo, cierre, tamaño máximo ni elegibilidad. El Discord oficial actual es https://discord.gg/TFJRFCuE83; su invitación identifica BackdoorCTF, pero leer anuncios requiere cuenta. Se reemplaza la URL de CTFtime por la oficial y se agrega su verificación. Se conserva start de data/events.json y no se propone cambio de fechas a partir de una cuenta regresiva.",
+      "description": "La portada oficial ya carga y confirma la edición 2026 de InfoSecIITR junto con exabite.ai. Publica dos divisiones: Open, con asistencia de LLM y seleccionada por defecto, y Human-Led, con uso limitado de LLM y elección al registrarse. El alcance exacto de la política de IA y el código de conducta requieren consultar /rules, que hoy redirige a login; no se atribuyen permisos adicionales. La portada prohíbe DoS y ataques a la infraestructura, explica creación o incorporación a equipos mediante invitación y publica patrocinadores y dos premios de Dataflow Security. /prizes también requiere login y /register devuelve HTTP 404 con una página de error; por ello no se confirman costo, cierre, tamaño máximo ni elegibilidad. El Discord oficial actual es https://discord.gg/TFJRFCuE83; su invitación identifica BackdoorCTF, pero leer anuncios requiere cuenta. Se reemplaza la URL de CTFtime por la oficial y se agrega su verificación. Se conserva start de data/events.json y no se propone cambio de fechas a partir de una cuenta regresiva. Finalización reconfirmada en https://ctftime.org/event/list/upcoming/.",
       "why": "Valor estimado: práctica técnica complementaria a tu experiencia de desarrollo y análisis de sistemas.",
       "fee": "no verificado",
       "eligibility": "no verificado",
       "team_size": "no verificado",
       "career_value": "Valor estimado: resultados y writeups para el portfolio; reclutamiento no confirmado.",
       "start": "2026-12-19T12:00:00.000Z",
-      "end": "2026-12-19T12:00:00.000Z",
+      "end": "2026-12-20T12:00:00.000Z",
       "weight": 77.38,
       "tags": [
         "pwn",
@@ -2369,22 +2366,57 @@
       "recommended": false,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "oficial",
+        "ctftime"
       ],
       "id": "backdoorctf-2026",
       "sources": [
         "carga-complementaria.md",
         "enriquecimiento-2026-10-30.md",
-        "enriquecimiento-2026-12-13.md"
+        "enriquecimiento-2026-12-13.md",
+        "2026-12-14.md"
       ],
       "added": "2026-10-24",
-      "last_seen": "2026-12-13",
-      "changed": "2026-12-13T15:14:28.501Z",
+      "last_seen": "2026-12-14",
+      "changed": "2026-12-14T12:02:55.317Z",
       "changed_fields": [
-        "end",
-        "url"
+        "end"
       ]
+    },
+    {
+      "name": "Synchrony Infosec University Hackathon 2026",
+      "url": "https://syfinfosechackathon.org/",
+      "ctftime_url": "https://ctftime.org/event/3537",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "Synchrony",
+      "description": "Clasificatoria de seis horas el 20 de diciembre y final de 24 horas el 3 de enero. CTFtime indica un intervalo de dos semanas; el oficial confirma dos rondas separadas, sin horas exactas, por lo que se conserva inicio de CTFtime y se omite fin. Inscripción hasta el 18 de diciembre; horario IST confirmado en https://internshala.com/competitions/synchrony-infosec-university-hackathon-2026/.",
+      "eligibility": "Estudiantes de diploma, grado o posgrado en India · para vos: no",
+      "team_size": "individual",
+      "career_value": "El organizador anuncia posibles pasantías para estudiantes elegibles de penúltimo o último año; no aplicable al perfil.",
+      "start": "2026-12-20T00:00:00.000Z",
+      "end": "2026-12-20T00:00:00.000Z",
+      "weight": 0,
+      "tags": [
+        "re",
+        "web",
+        "crypto",
+        "forensics",
+        "network"
+      ],
+      "recommended": false,
+      "ctftime_rated": false,
+      "verified_by": [
+        "oficial",
+        "ctftime"
+      ],
+      "registration_deadline": "2026-12-18T09:30:00.000Z",
+      "id": "synchrony-infosec-university-hackathon-2026",
+      "sources": [
+        "2026-12-14.md"
+      ],
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "name": "BlackPanda Labs CTF 2026",
@@ -2421,20 +2453,20 @@
     },
     {
       "name": "idktheCTF 2026",
-      "url": "https://ctf.idktheflag.sh/",
+      "url": "https://ctftime.org/event/3429",
       "ctftime_url": "https://ctftime.org/event/3429",
       "format": "jeopardy",
       "location": "online",
       "organizer": "idktheflag",
       "prizes": "Puestos 1.º–5.º: dominios .xyz, suscripciones SkillBit y licencias Campfire Security Hacker Club; vouchers kMAPTA/kWAPTA según puesto. Certificados Top 10 y Top 50.",
-      "description": "La portada amplió los premios: además de 5/4/3/2/1 dominios .xyz para los puestos 1.º–5.º, anuncia dos suscripciones SkillBit por puesto de 12/9/6/3/1 meses respectivamente; 3/3/2/1/1 licencias Campfire Security Hacker Club de 12 meses; un voucher kMAPTA y otro kWAPTA para el primero, kMAPTA para segundo y cuarto, y kWAPTA para tercero y quinto. Publica certificados de logro Top 10 y Top 50. El reglamento ahora explicita prohibición de resoluciones totalmente autónomas, una persona por cuenta, una cuenta por persona y pertenencia a un solo equipo; también prohíbe compartir flags, atacar infraestructura y lenguaje ofensivo. No se deduce una prohibición general de toda asistencia de IA de la regla sobre autonomía. El registro público no informa costo, cierre ni restricciones precisas de elegibilidad. El Discord enlazado es https://discord.gg/Z3qpEChkM; la navegación terminó en Opening Discord App y no permitió leer canales públicos. Las fechas visibles siguen sin zona rotulada; se preserva start de data/events.json y no se propone modificar el fin ni sus segundos.",
+      "description": "La portada amplió los premios: además de 5/4/3/2/1 dominios .xyz para los puestos 1.º–5.º, anuncia dos suscripciones SkillBit por puesto de 12/9/6/3/1 meses respectivamente; 3/3/2/1/1 licencias Campfire Security Hacker Club de 12 meses; un voucher kMAPTA y otro kWAPTA para el primero, kMAPTA para segundo y cuarto, y kWAPTA para tercero y quinto. Publica certificados de logro Top 10 y Top 50. El reglamento ahora explicita prohibición de resoluciones totalmente autónomas, una persona por cuenta, una cuenta por persona y pertenencia a un solo equipo; también prohíbe compartir flags, atacar infraestructura y lenguaje ofensivo. No se deduce una prohibición general de toda asistencia de IA de la regla sobre autonomía. El registro público no informa costo, cierre ni restricciones precisas de elegibilidad. El Discord enlazado es https://discord.gg/Z3qpEChkM; la navegación terminó en Opening Discord App y no permitió leer canales públicos. Las fechas visibles siguen sin zona rotulada; se preserva start de data/events.json y no se propone modificar el fin ni sus segundos. Finalización reconfirmada en https://ctftime.org/event/list/upcoming/. oficial sin confirmar.",
       "why": "Su foco en reversing y pwn es especialmente pertinente para tu aprendizaje de bajo nivel y seguridad ofensiva.",
       "fee": "no verificado",
       "eligibility": "no verificado",
       "team_size": "sin límite",
       "career_value": "Valor estimado: competencia técnica y posibles writeups para portfolio; no hay contratación ni networking laboral verificados.",
       "start": "2026-12-26T01:00:00.000Z",
-      "end": "2026-12-26T01:00:00.000Z",
+      "end": "2026-12-28T04:59:00.000Z",
       "weight": 0,
       "tags": [
         "crypto",
@@ -2446,8 +2478,7 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "ctftime"
       ],
       "id": "idkthectf-2026",
       "sources": [
@@ -2467,13 +2498,15 @@
         "enriquecimiento-2026-12-04.md",
         "2026-12-05.md",
         "enriquecimiento-2026-12-06.md",
-        "enriquecimiento-2026-12-13.md"
+        "enriquecimiento-2026-12-13.md",
+        "2026-12-14.md"
       ],
       "added": "2026-11-18",
-      "last_seen": "2026-12-13",
-      "changed": "2026-12-13T15:14:28.501Z",
+      "last_seen": "2026-12-14",
+      "changed": "2026-12-14T12:02:55.317Z",
       "changed_fields": [
-        "end"
+        "end",
+        "url"
       ]
     },
     {
@@ -2680,6 +2713,31 @@
       ],
       "added": "2026-11-29",
       "last_seen": "2026-11-29"
+    },
+    {
+      "name": "JordanSec CTF 2027",
+      "url": "https://ctftime.org/event/3514",
+      "ctftime_url": "https://ctftime.org/event/3514",
+      "format": "jeopardy",
+      "location": "online",
+      "difficulty": "avanzado",
+      "organizer": "JordanSec",
+      "description": "Clasificatoria remota internacional con escenarios avanzados. Final presencial para los mejores equipos; premios por anunciar. oficial sin confirmar; peso y rating de la edición no visibles.",
+      "why": "Práctica de seguridad ofensiva avanzada.",
+      "eligibility": "Convocatoria internacional; final presencial en Jordania para clasificados",
+      "career_value": "Valor estimado: experiencia competitiva.",
+      "start": "2027-01-15T12:00:00.000Z",
+      "end": "2027-01-16T12:00:00.000Z",
+      "recommended": false,
+      "verified_by": [
+        "ctftime"
+      ],
+      "id": "jordansec-ctf-2027",
+      "sources": [
+        "2026-12-14.md"
+      ],
+      "added": "2026-12-14",
+      "last_seen": "2026-12-14"
     },
     {
       "name": "Whoami-Labs Electro Station CTF 2026",
