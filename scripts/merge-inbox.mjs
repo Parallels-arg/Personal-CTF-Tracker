@@ -71,8 +71,11 @@ function normalizeEvent(raw, file) {
   const start = new Date(raw.start);
   if (isNaN(start)) throw new Error(`"${ev.name}": "start" no es una fecha válida`);
   ev.start = start.toISOString();
-  const end = raw.end ? new Date(raw.end) : start;
-  ev.end = isNaN(end) || end < start ? ev.start : end.toISOString();
+  // Un cierre omitido no es una corrección de fecha.
+  if (raw.end) {
+    const end = new Date(raw.end);
+    if (!isNaN(end)) ev.end = end.toISOString();
+  }
 
   const weight = Number(raw.weight);
   if (raw.weight != null && !isNaN(weight)) ev.weight = weight;
@@ -136,6 +139,13 @@ function main() {
         if (existing) {
           // Se conserva el id y la fecha de alta; los campos nuevos no vacíos pisan los viejos.
           const { id, sources, added_hint, ...fields } = ev;
+          const effectiveEnd = fields.end ?? existing.end;
+          if (effectiveEnd && Date.parse(effectiveEnd) < Date.parse(fields.start)) {
+            // Conservá ambas fechas si el resultado sería un rango invertido.
+            delete fields.start;
+            delete fields.end;
+            summary.skipped.push(`${file}: "${existing.name}": fechas ignoradas (cierre anterior al inicio)`);
+          }
           const changed = KEY_FIELDS.filter((f) => f in fields && fields[f] !== existing[f]);
           Object.assign(existing, fields);
           existing.sources = [...new Set([...(existing.sources ?? []), ...sources])];
@@ -147,6 +157,7 @@ function main() {
           }
           summary.updated.push(changed.length ? `${existing.name} (${changed.join(", ")})` : existing.name);
         } else {
+          if (!ev.end || ev.end < ev.start) ev.end = ev.start;
           ev.added = ev.added_hint ?? today;
           delete ev.added_hint;
           ev.last_seen = today;
