@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:01:26.438Z",
+  "updated": "2026-12-16T12:03:43.646Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2095,6 +2095,37 @@
       ]
     },
     {
+      "name": "CTF CICADA 2026",
+      "url": "https://ctf-cicada26.devfolio.co/",
+      "format": "otro",
+      "location": "online",
+      "organizer": "IEEE Student Branch e IET On Campus, BIT Mesra",
+      "description": "Competencia ARG de 30 niveles de investigación y acertijos, todavía en curso. El organizador anuncia participación en India y aplicaciones cerradas; se registra únicamente como evento restringido, sin recomendarlo. Horarios publicados en https://ctf-cicada26.devfolio.co/schedule.",
+      "why": "Los retos de investigación y criptografía encajan parcialmente, pero la convocatoria no es accesible para tu perfil.",
+      "fee": "gratis",
+      "eligibility": "Convocatoria para participantes de India; inscripción cerrada desde el 10/12 y no se anuncia acceso desde Argentina · para vos: no",
+      "team_size": "1–3",
+      "career_value": "Reconocimiento y certificados anunciados para participantes; no hay contratación anunciada.",
+      "start": "2026-12-10T06:30:00.000Z",
+      "end": "2027-01-10T18:29:00.000Z",
+      "tags": [
+        "crypto",
+        "OSINT",
+        "misc"
+      ],
+      "recommended": false,
+      "verified_by": [
+        "oficial"
+      ],
+      "registration_deadline": "2026-12-10T06:30:00.000Z",
+      "id": "ctf-cicada-2026",
+      "sources": [
+        "2026-12-16.md"
+      ],
+      "added": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
       "name": "niteCTF 2026",
       "url": "https://nitectf.cryptonitemit.in/",
       "ctftime_url": "https://ctftime.org/event/3367/",
@@ -2348,13 +2379,13 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "InfoSecIITR",
-      "prizes": "Open: $625/$375/$250 para los tres primeros; Human-Led: $500/$300/$200. Ambas divisiones premian hasta el 6.º con licencias/vouchers. Human-Led: $125 por primer equipo que complete todo pwn y $125 por todo rev.",
-      "description": "Se restituye la verificación oficial quitada en la carga actual. La portada, el reglamento, los premios y el registro siguen siendo públicos y mantienen las condiciones verificadas el 14/12: Open permite LLM y agentes bajo responsabilidad del equipo; Human-Led limita su uso y prohíbe entregar materiales del reto a un LLM o activar autocompletado de IA en esos archivos. Human-Led exige un writeup secreto/no listado en 30 minutos de cada resolución y abrir ticket en 30 minutos de un aviso de auditoría; el cambio a Open es irreversible. Se mantienen los premios Top 6 de ambas divisiones y los $125 Human-Led por primer equipo que complete toda la categoría pwn o rev. No se presentan estas reglas o premios como nuevos. El registro sigue sin publicar costo, cierre, máximo de integrantes o elegibilidad precisa. Se conservan las fechas de data/events.json: la cuenta regresiva no se usa para cambiarlas.",
-      "why": "Valor estimado: práctica técnica complementaria a tu experiencia de desarrollo y análisis de sistemas.",
+      "prizes": "Open: USD 625/375/250; Human-Led: USD 500/300/200. Ambas divisiones premian hasta el sexto con licencias/vouchers; USD 125 adicionales por completar primero pwn o rev en Human-Led.",
+      "description": "El anuncio de InfoSecIITR del 11/12, indexado en https://www.nitter.gq/InfosecIITR y reproducido en LinkedIn, aclara participación mundial y la categoría de reclutamiento IITR con máximo de cuatro integrantes y correo institucional; no se extiende ese límite al resto. El registro y las reglas oficiales https://backdoor.infoseciitr.in/rules confirman división Open y Human-Led, esta última con uso limitado de IA y writeup privado en 30 minutos; el calendario CTFtime confirma las fechas y peso actual 77,38. No se pudo reconfirmar el peso futuro en la ficha individual; se conserva el valor null previo.",
+      "why": "Especialmente útil para reversing y pwn, y para comparar el trabajo manual con el uso de IA en un entorno competitivo autorizado.",
       "fee": "no verificado",
-      "eligibility": "no verificado",
-      "team_size": "no verificado",
-      "career_value": "Valor estimado: resultados y writeups para el portfolio; reclutamiento no confirmado.",
+      "eligibility": "División general abierta a equipos internacionales; la categoría de reclutamiento IITR es solo para estudiantes de primer y segundo año de IIT Roorkee con correo institucional. Acceso a la competencia general, no a esa categoría · para vos: sí",
+      "team_size": "no verificado para división general; máximo 4 en categoría IITR",
+      "career_value": "Premios técnicos confirmados; la invitación a entrevistas del grupo estudiantil IITR no aplica a tu perfil.",
       "start": "2026-12-19T12:00:00.000Z",
       "end": "2026-12-20T12:00:00.000Z",
       "weight": 77.38,
@@ -2366,11 +2397,11 @@
         "forensics",
         "misc"
       ],
-      "recommended": false,
+      "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "oficial",
+        "ctftime"
       ],
       "id": "backdoorctf-2026",
       "sources": [
@@ -2380,13 +2411,15 @@
         "2026-12-14.md",
         "enriquecimiento-2026-12-14.md",
         "2026-12-15.md",
-        "enriquecimiento-2026-12-15.md"
+        "enriquecimiento-2026-12-15.md",
+        "2026-12-16.md"
       ],
       "added": "2026-10-24",
-      "last_seen": "2026-12-15",
-      "changed": "2026-12-15T15:01:26.431Z",
+      "last_seen": "2026-12-16",
+      "changed": "2026-12-16T12:03:43.641Z",
       "changed_fields": [
-        "end"
+        "eligibility",
+        "team_size"
       ]
     },
     {
@@ -2423,6 +2456,45 @@
       ],
       "added": "2026-12-14",
       "last_seen": "2026-12-14"
+    },
+    {
+      "name": "Sherlock'd CTF 2026 — Online Qualifier",
+      "url": "https://api.unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
+      "ctftime_url": "https://ctftime.org/event/3543",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "GDG On Campus RVCE",
+      "description": "Clasificatoria de 12 horas con temática detectivesca y requisitos básicos recomendados de redes y sistemas; inscripción hasta el 18/12 a las 15:29 ART. Los 50 mejores equipos pasan a una final presencial el 30/01/2027 en Bengaluru, con costo de INR 400. Coinciden los horarios en CTFtime y la convocatoria publicada por RVCE en Unstop; el sitio dedicado https://sherlockdgdg.vercel.app/ no se pudo leer.",
+      "why": "Incluye reversing, explotación binaria, web y OSINT; permite jugar solo y practicar fundamentos de pentesting.",
+      "fee": "gratis en clasificatoria; final presencial INR 400 por equipo",
+      "eligibility": "Abierto a cualquier persona interesada en CTF según el anuncio del organizador; admite equipos interuniversitarios. Final presencial para los 50 mejores equipos en Bengaluru; participación online abierta · para vos: sí",
+      "team_size": "1–3",
+      "career_value": "Valor estimado: práctica y posibles writeups para portfolio; no hay contratación anunciada.",
+      "start": "2026-12-20T04:30:00.000Z",
+      "end": "2026-12-20T16:30:00.000Z",
+      "weight": 0,
+      "tags": [
+        "crypto",
+        "web",
+        "OSINT",
+        "forensics",
+        "re",
+        "pwn",
+        "misc"
+      ],
+      "recommended": true,
+      "ctftime_rated": null,
+      "verified_by": [
+        "oficial",
+        "ctftime"
+      ],
+      "registration_deadline": "2026-12-18T18:29:00.000Z",
+      "id": "sherlockd-ctf-2026",
+      "sources": [
+        "2026-12-16.md"
+      ],
+      "added": "2026-12-16",
+      "last_seen": "2026-12-16"
     },
     {
       "name": "BlackPanda Labs CTF 2026",
@@ -2725,13 +2797,13 @@
     },
     {
       "name": "JordanSec CTF 2027",
-      "url": "https://ctftime.org/event/3514",
+      "url": "https://jordansec.org/events/ctftime-3514/",
       "ctftime_url": "https://ctftime.org/event/3514",
       "format": "jeopardy",
       "location": "online",
       "difficulty": "avanzado",
       "organizer": "JordanSec",
-      "description": "Clasificatoria remota internacional con escenarios avanzados. Final presencial para los mejores equipos; premios por anunciar. oficial sin confirmar; peso y rating de la edición no visibles.",
+      "description": "La agenda del organizador publica el 15–16 de enero, 15:00 hora de Amán (12:00 UTC), y coincide con CTFtime, del que deriva la ficha. Se sustituye el enlace de CTFtime por la página del organizador; el portal de juego https://ctf.jordansec.org/ y el enlace alternativo https://labs.rsec.uk/events/jordansec-ctf no se pudieron abrir. Clasificatoria internacional avanzada, final presencial para los mejores; costo, tamaño de equipo y peso numérico actual no verificados, peso futuro por determinar.",
       "why": "Práctica de seguridad ofensiva avanzada.",
       "eligibility": "Convocatoria internacional; final presencial en Jordania para clasificados",
       "career_value": "Valor estimado: experiencia competitiva.",
@@ -2739,14 +2811,21 @@
       "end": "2027-01-16T12:00:00.000Z",
       "recommended": false,
       "verified_by": [
+        "oficial",
         "ctftime"
       ],
       "id": "jordansec-ctf-2027",
       "sources": [
-        "2026-12-14.md"
+        "2026-12-14.md",
+        "2026-12-16.md"
       ],
       "added": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16",
+      "ctftime_rated": null,
+      "changed": "2026-12-16T12:03:43.641Z",
+      "changed_fields": [
+        "url"
+      ]
     },
     {
       "name": "Whoami-Labs Electro Station CTF 2026",
