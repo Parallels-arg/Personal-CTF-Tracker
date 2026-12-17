@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:10:11.088Z",
+  "updated": "2026-12-17T12:03:43.120Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -1833,6 +1833,74 @@
       ]
     },
     {
+      "name": "TryHackMe Advent of Cyber 2026",
+      "url": "https://tryhackme.com/adventofcyber26",
+      "format": "otro",
+      "location": "online",
+      "difficulty": "principiante",
+      "organizer": "TryHackMe",
+      "prizes": "Sorteo de premios por más de USD 200.000 en valor anunciado; certificado de finalización.",
+      "description": "Evento formativo con 24 retos guiados, publicados diariamente del 1 al 24 de diciembre a las 16:00 UTC (13:00 ART), incluidos SQL injection, escalada de privilegios y prompt injection. Los términos oficiales fijan la ventana del sorteo del 1/12 a las 00:00 GMT al 31/12 a las 23:59 GMT: https://help.tryhackme.com/en/articles/18629256-advent-of-cyber-2026-terms-and-conditions. Se usa esa ventana como start/end del evento; no se trata de un torneo clásico por puntos y la participación sigue disponible.",
+      "why": "Permite repasar fundamentos ofensivos y practicar seguridad de IA, aprovechando tu experiencia SQL y desarrollo.",
+      "fee": "gratis",
+      "eligibility": "Retos abiertos; sorteo para usuarios activos con cuenta verificada desde 16 años, excluidos empleados y colaboradores del evento; premios sujetos a términos · para vos: sí",
+      "team_size": "individual para el sorteo (una cuenta por persona)",
+      "career_value": "Certificado de finalización y práctica para el portfolio; no se anuncia contratación.",
+      "start": "2026-12-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:00.000Z",
+      "tags": [
+        "web",
+        "forensics",
+        "network",
+        "OSINT",
+        "AI",
+        "misc"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "tryhackme-advent-of-cyber-2026",
+      "sources": [
+        "2026-12-17.md"
+      ],
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "name": "Adviento de Ciberseguridad 2026 — Tropical Hunters y SecWing",
+      "url": "https://ctf.tropicalhunters.com/",
+      "format": "otro",
+      "location": "online",
+      "organizer": "Tropical Hunters / SecWing Academy",
+      "prizes": "Sorteos para quienes completen los retos, incluido un voucher CRTP de Altered Security y cuatro gift cards HTB de USD 50; condiciones geográficas de premios no verificadas.",
+      "description": "Calendario de 24 retos en español del 1 al 24 de diciembre, uno por día a las 00:00 de Costa Rica (03:00 ART), con lecciones complementarias; todavía en curso. El organizador confirma el inicio y los premios en https://es.linkedin.com/posts/tropical-hunters_ciberseguridad-ctf-costarica-activity-7532877800270237697-R6aN y https://es.linkedin.com/posts/tropical-hunters_ciberseguridad-ctf-redteam-activity-7533955107906850818-3Oqn; el portal de retos no se pudo abrir, pero https://secwing.academy/adviento confirma las lecciones y categorías. No se verificó hora de cierre del CTF, costo ni admisión a premios desde Argentina.",
+      "why": "Reversing de Java, fundamentos binarios, web y forense en español, con un premio CRTP directamente alineado con Red Team.",
+      "fee": "no verificado",
+      "eligibility": "Convocatoria de comunidad latinoamericana; no se verificaron condiciones específicas de acceso y premios desde Argentina",
+      "career_value": "Premios de formación confirmados y posible contacto con comunidad regional; contratación no anunciada.",
+      "start": "2026-12-01T06:00:00.000Z",
+      "tags": [
+        "web",
+        "crypto",
+        "rev",
+        "forensics",
+        "network",
+        "misc"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "adviento-ciberseguridad-tropical-hunters-2026",
+      "sources": [
+        "2026-12-17.md"
+      ],
+      "end": "2026-12-01T06:00:00.000Z",
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
       "name": "Bloomberg x WiCyS",
       "url": "https://www.wicys.org/benefits/capture-the-flag/",
       "format": "jeopardy",
@@ -2829,6 +2897,38 @@
       ]
     },
     {
+      "name": "Entropy CTF 2027",
+      "url": "https://ctftime.org/event/3544",
+      "ctftime_url": "https://ctftime.org/event/3544",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "Rare Byte Hub",
+      "description": "CTF online por equipos con desafíos desde principiantes hasta avanzados. CTFtime publicó la ficha el 16/12 y confirma el horario del 16 al 17 de enero (09:00 ART a 09:00 ART), peso actual 0 y peso futuro pendiente. Portal https://ctf.rarebytehub.com/events/entropy inaccesible: oficial sin confirmar; tampoco se verificaron costo, límite de equipo, inscripción ni admisión geográfica.",
+      "why": "Incluye ingeniería inversa y explotación web con dificultad progresiva, pertinente para la transición a pentesting.",
+      "career_value": "Valor estimado: práctica y writeups para portfolio; contratación no anunciada.",
+      "start": "2027-01-16T12:00:00.000Z",
+      "end": "2027-01-17T12:00:00.000Z",
+      "weight": 0,
+      "tags": [
+        "web",
+        "crypto",
+        "rev",
+        "forensics",
+        "misc"
+      ],
+      "recommended": true,
+      "ctftime_rated": null,
+      "verified_by": [
+        "ctftime"
+      ],
+      "id": "entropy-ctf-2027",
+      "sources": [
+        "2026-12-17.md"
+      ],
+      "added": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
       "name": "Whoami-Labs Electro Station CTF 2026",
       "url": "https://whoami-labs.com/ctf/temporada/2026-2",
       "format": "jeopardy",
@@ -2953,7 +3053,7 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "OWASP Student Chapter PCCoE",
-      "description": "Se confirma un dato ausente en la carga y no documentado en las revisiones del 10 y 12/12: Winners & Rewards del portal dedicado anuncia INR 7.000, INR 5.000 e INR 3.000 para los tres primeros participantes o equipos. La FAQ admite a cualquier persona interesada en ciberseguridad, principiante o experimentada; la ficha CTF7 confirma acceso internacional gratuito, online y equipos de uno a cinco, incluido juego individual. Las reglas exigen registro por CTF7 antes del cierre, limitan los ataques a entornos de retos y prohíben atacar la plataforma, interferir con equipos o compartir flags. Se conservan start y end existentes, coincidentes con el calendario oficial del 23/01/2027 a las 10:00 IST al 24/01 a las 10:00 IST. El cierre sigue publicado como 22 January 2027, sin hora ni zona: no se inventa un instante para registration_deadline. La consola requiere autenticación.",
+      "description": "CTFtime publicó esta edición el 16/12: https://ctftime.org/event/3545; el peso futuro sigue pendiente y el peso actual no aparece en la ficha consultada, por lo que se omite. El portal oficial confirma calendario, participación individual o equipos de 1 a 5, acceso internacional y premios ya registrados. Cierre el 22/01/2027 sin hora ni zona confirmada; se conservan las condiciones vigentes y el mismo ID.",
       "why": "Combina reversing, pwn y web con niveles variados y participación individual.",
       "fee": "gratis",
       "eligibility": "Abierto internacionalmente a estudiantes, profesionales y aficionados",
@@ -2973,22 +3073,26 @@
       ],
       "recommended": true,
       "verified_by": [
-        "oficial"
+        "oficial",
+        "ctftime"
       ],
       "id": "questcon-ctf-2027",
       "sources": [
         "2026-12-09.md",
         "enriquecimiento-2026-12-10.md",
         "2026-12-11.md",
-        "enriquecimiento-2026-12-16.md"
+        "enriquecimiento-2026-12-16.md",
+        "2026-12-17.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "changed": "2026-12-11T11:57:10.650Z",
       "changed_fields": [
         "end"
       ],
-      "prizes": "1.º INR 7.000; 2.º INR 5.000; 3.º INR 3.000 para participante o equipo."
+      "prizes": "1.º INR 7.000; 2.º INR 5.000; 3.º INR 3.000 para participante o equipo.",
+      "ctftime_url": "https://ctftime.org/event/3545",
+      "ctftime_rated": null
     },
     {
       "name": "Rawstrix CTF 2027",
