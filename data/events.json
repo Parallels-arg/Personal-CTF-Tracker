@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:03:43.120Z",
+  "updated": "2026-12-17T15:03:31.097Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -1839,8 +1839,8 @@
       "location": "online",
       "difficulty": "principiante",
       "organizer": "TryHackMe",
-      "prizes": "Sorteo de premios por más de USD 200.000 en valor anunciado; certificado de finalización.",
-      "description": "Evento formativo con 24 retos guiados, publicados diariamente del 1 al 24 de diciembre a las 16:00 UTC (13:00 ART), incluidos SQL injection, escalada de privilegios y prompt injection. Los términos oficiales fijan la ventana del sorteo del 1/12 a las 00:00 GMT al 31/12 a las 23:59 GMT: https://help.tryhackme.com/en/articles/18629256-advent-of-cyber-2026-terms-and-conditions. Se usa esa ventana como start/end del evento; no se trata de un torneo clásico por puntos y la participación sigue disponible.",
+      "prizes": "Más de USD 200.000 anunciados: hardware, suscripciones, gift cards, 150 certificaciones y 3 entradas DEF CON; un premio máximo por participante. Premios no canjeables por efectivo.",
+      "description": "Se precisan condiciones no recogidas en la carga diaria: aunque se denomina Giveaway, los términos indican que los premios se asignan según cantidad de rooms completadas; los empates se resuelven por calidad de entregas y participación extracurricular, por lo que no se describe como un sorteo puramente aleatorio. Cada room correcta cuenta como entrada, con una sola cuenta y un premio máximo por participante. El catálogo público incluye tres entradas DEF CON, 150 certificaciones, hardware, suscripciones y gift cards; su valor anunciado no es efectivo garantizado. Premios no transferibles ni canjeables por dinero. Envío y manejo de swag se pagan aparte; si Goody no entrega en la residencia del ganador, los términos prevén gift card equivalente, sin garantizar entrega física en Argentina. Ganadores finalizados el 12/01/2027, contacto por correo hasta el 19/01 y reclamo hasta el 05/02/2027 a las 23:59 GMT. Se conservan exactamente las fechas existentes de la ventana de participación hasta el 31/12 a las 23:59 GMT; no se usa ese fin como cierre de creación de cuentas. Las rooms diarias van del 1 al 24/12 a las 16:00 GMT. La actividad es gratuita y requiere cuenta para jugar. No se afirma inscripción, verificación de cuenta ni derecho del usuario a un premio.",
       "why": "Permite repasar fundamentos ofensivos y practicar seguridad de IA, aprovechando tu experiencia SQL y desarrollo.",
       "fee": "gratis",
       "eligibility": "Retos abiertos; sorteo para usuarios activos con cuenta verificada desde 16 años, excluidos empleados y colaboradores del evento; premios sujetos a términos · para vos: sí",
@@ -1862,7 +1862,8 @@
       ],
       "id": "tryhackme-advent-of-cyber-2026",
       "sources": [
-        "2026-12-17.md"
+        "2026-12-17.md",
+        "enriquecimiento-2026-12-17.md"
       ],
       "added": "2026-12-17",
       "last_seen": "2026-12-17"
@@ -2448,7 +2449,7 @@
       "location": "online",
       "organizer": "InfoSecIITR",
       "prizes": "Open: USD 625/375/250; Human-Led: USD 500/300/200. Ambas divisiones premian hasta el sexto con licencias/vouchers; USD 125 adicionales por completar primero pwn o rev en Human-Led.",
-      "description": "El anuncio de InfoSecIITR del 11/12, indexado en https://www.nitter.gq/InfosecIITR y reproducido en LinkedIn, aclara participación mundial y la categoría de reclutamiento IITR con máximo de cuatro integrantes y correo institucional; no se extiende ese límite al resto. El registro y las reglas oficiales https://backdoor.infoseciitr.in/rules confirman división Open y Human-Led, esta última con uso limitado de IA y writeup privado en 30 minutos; el calendario CTFtime confirma las fechas y peso actual 77,38. No se pudo reconfirmar el peso futuro en la ficha individual; se conserva el valor null previo.",
+      "description": "Se documentan precisiones de la política Human-Led no recogidas en la descripción actual: los resúmenes automáticos de IA de buscadores o navegadores no infringen la regla si se ignoran; interactuar o continuar conversaciones con ellos sobre un reto está prohibido. También se prohíbe resumir un reto a un LLM para que lo resuelva o guíe la solución. La verificación requiere un gist secreto/no listado o enlace privado de writeup dentro de los 30 minutos de resolver; conservar scripts, notas e imágenes hasta resultados finales. Ante un aviso de auditoría por Discord, abrir ticket dentro de 30 minutos; incumplimientos pueden trasladar el equipo a Open. Se mantienen Open con agentes permitidos y responsabilidad del equipo, Human-Led opt-in para todo el equipo y cambio solo de Human-Led a Open. Son precisiones verificadas en el reglamento vigente, sin atribuirles una fecha de modificación que el sitio no publica. El registro público sigue sin costo, cierre ni máximo general de integrantes publicados. Se conserva el start existente; no se propone cambio de end ni se extiende el límite IITR al resto.",
       "why": "Especialmente útil para reversing y pwn, y para comparar el trabajo manual con el uso de IA en un entorno competitivo autorizado.",
       "fee": "no verificado",
       "eligibility": "División general abierta a equipos internacionales; la categoría de reclutamiento IITR es solo para estudiantes de primer y segundo año de IIT Roorkee con correo institucional. Acceso a la competencia general, no a esa categoría · para vos: sí",
@@ -2480,10 +2481,11 @@
         "enriquecimiento-2026-12-14.md",
         "2026-12-15.md",
         "enriquecimiento-2026-12-15.md",
-        "2026-12-16.md"
+        "2026-12-16.md",
+        "enriquecimiento-2026-12-17.md"
       ],
       "added": "2026-10-24",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "changed": "2026-12-16T12:03:43.641Z",
       "changed_fields": [
         "eligibility",
@@ -2898,12 +2900,12 @@
     },
     {
       "name": "Entropy CTF 2027",
-      "url": "https://ctftime.org/event/3544",
+      "url": "https://ctf.rarebytehub.com/events/entropy",
       "ctftime_url": "https://ctftime.org/event/3544",
       "format": "jeopardy",
       "location": "online",
       "organizer": "Rare Byte Hub",
-      "description": "CTF online por equipos con desafíos desde principiantes hasta avanzados. CTFtime publicó la ficha el 16/12 y confirma el horario del 16 al 17 de enero (09:00 ART a 09:00 ART), peso actual 0 y peso futuro pendiente. Portal https://ctf.rarebytehub.com/events/entropy inaccesible: oficial sin confirmar; tampoco se verificaron costo, límite de equipo, inscripción ni admisión geográfica.",
+      "description": "El portal oficial, inaccesible durante la carga diaria, ahora pudo leerse en navegador con JavaScript. Overview y Rules & Prizes confirman 16–17/01/2027 de 12:00 a 12:00 UTC, coincidente con las fechas existentes, sin modificarlas. Las reglas fijan máximo de cuatro integrantes por equipo, un solo equipo y una cuenta por persona. Desempate por quien llegó primero al puntaje; prohibido compartir flags o pistas fuera del equipo, colaborar entre equipos, forzar envíos de flags o publicar writeups antes del fin. Solo se atacan los objetivos de los retos: no DoS/DDoS ni ataques a plataforma; reportar bugs al organizador sin explotarlos. Premios por anunciar. No se publican cierre de inscripción, costo ni admisión geográfica precisa. Register lleva al alta de Rare Byte Hub con correo y contraseña; unirse al evento requiere login. El Telegram oficial enlazado no pudo abrirse: Site Unavailable, HTTP 403 en el navegador; no se accedió a anuncios. CTFtime mantiene Future weight: to be determined, por lo que ctftime_rated queda null.",
       "why": "Incluye ingeniería inversa y explotación web con dificultad progresiva, pertinente para la transición a pentesting.",
       "career_value": "Valor estimado: práctica y writeups para portfolio; contratación no anunciada.",
       "start": "2027-01-16T12:00:00.000Z",
@@ -2919,14 +2921,22 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "entropy-ctf-2027",
       "sources": [
-        "2026-12-17.md"
+        "2026-12-17.md",
+        "enriquecimiento-2026-12-17.md"
       ],
       "added": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "team_size": "hasta 4 integrantes; un solo equipo por persona",
+      "changed": "2026-12-17T15:03:31.092Z",
+      "changed_fields": [
+        "url",
+        "team_size"
+      ]
     },
     {
       "name": "Whoami-Labs Electro Station CTF 2026",
