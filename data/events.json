@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:03:03.767Z",
+  "updated": "2026-12-18T15:08:38.539Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2449,7 +2449,7 @@
       "location": "online",
       "organizer": "InfoSecIITR",
       "prizes": "Open: USD 625/375/250; Human-Led: USD 500/300/200. Ambas divisiones premian hasta el sexto con licencias/vouchers; USD 125 adicionales por completar primero pwn o rev en Human-Led.",
-      "description": "Se documentan precisiones de la política Human-Led no recogidas en la descripción actual: los resúmenes automáticos de IA de buscadores o navegadores no infringen la regla si se ignoran; interactuar o continuar conversaciones con ellos sobre un reto está prohibido. También se prohíbe resumir un reto a un LLM para que lo resuelva o guíe la solución. La verificación requiere un gist secreto/no listado o enlace privado de writeup dentro de los 30 minutos de resolver; conservar scripts, notas e imágenes hasta resultados finales. Ante un aviso de auditoría por Discord, abrir ticket dentro de 30 minutos; incumplimientos pueden trasladar el equipo a Open. Se mantienen Open con agentes permitidos y responsabilidad del equipo, Human-Led opt-in para todo el equipo y cambio solo de Human-Led a Open. Son precisiones verificadas en el reglamento vigente, sin atribuirles una fecha de modificación que el sitio no publica. El registro público sigue sin costo, cierre ni máximo general de integrantes publicados. Se conserva el start existente; no se propone cambio de end ni se extiende el límite IITR al resto.",
+      "description": "Cambio del reglamento respecto de la revisión del 17/12: ahora distingue tres divisiones, Open (LLM-Assisted), Human-Led (Low-LLM Usage) e IITR Teams. El scoreboard oficial enviado a CTFtime pasa a ser All, que combina las tres divisiones; antes el reglamento identificaba Open como scoreboard oficial. Open queda como división predeterminada fuera de los opt-in Human-Led e IITR. La sección IITR Teams exige equipos de IIT Roorkee de hasta cuatro integrantes, todos registrados con correo IIT Roorkee, y permite LLM. Ese máximo no se extiende a Open ni Human-Led. No se elimina por silencio del nuevo texto la condición académica de reclutamiento previamente registrada. Human-Led mantiene opt-in para todo el equipo, cambio solo hacia Open, uso limitado de IA, writeup privado dentro de 30 minutos y ticket de auditoría dentro de 30 minutos del aviso. La página de premios continúa mostrando Open y Human-Led, con los importes ya registrados; no se infieren premios separados para IITR. El formulario público no especifica cierre, costo ni máximo general de integrantes. Se conserva exactamente start y no se propone cambio de end.",
       "why": "Especialmente útil para reversing y pwn, y para comparar el trabajo manual con el uso de IA en un entorno competitivo autorizado.",
       "fee": "no verificado",
       "eligibility": "División general abierta a equipos internacionales; la categoría de reclutamiento IITR es solo para estudiantes de primer y segundo año de IIT Roorkee con correo institucional. Acceso a la competencia general, no a esa categoría · para vos: sí",
@@ -2482,10 +2482,11 @@
         "2026-12-15.md",
         "enriquecimiento-2026-12-15.md",
         "2026-12-16.md",
-        "enriquecimiento-2026-12-17.md"
+        "enriquecimiento-2026-12-17.md",
+        "enriquecimiento-2026-12-18.md"
       ],
       "added": "2026-10-24",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "changed": "2026-12-16T12:03:43.641Z",
       "changed_fields": [
         "eligibility",
@@ -2607,8 +2608,8 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "idktheflag",
-      "prizes": "Valor comercial estimado anunciado: más de $12.200; no es efectivo garantizado. Top 3 suma 5/3/2 bundles de ebooks No Starch Press y una licencia 010 Editor Home/Academic por puesto con 3 años de actualizaciones. Premios White Knight Labs solo 18+. Continúan .xyz, SkillBit, Campfire, Knight Squad, Scrimba y certificados Top 10/Top 50 por equipos.",
-      "description": "Novedades respecto de la revisión del 15/12: el valor comercial estimado anunciado pasa de más de $7.400 a más de $12.200. Se incorporan 5, 3 y 2 bundles de ebooks de ciberseguridad No Starch Press para primero, segundo y tercero, respectivamente; cada uno de esos tres puestos recibe además una licencia 010 Editor Home/Academic con tres años de actualizaciones. White Knight Labs explicita ahora 18+: primer puesto, un curso on-demand con voucher de examen; segundo, dos Academy Access Passes de seis meses; tercero, uno de seis meses. La mayoría de edad confirmada del perfil cumple esa condición etaria de esos premios, sin acreditar admisión ni inscripción y sin extender 18+ a toda la competencia. Las reglas agregan que IA, herramientas de ejecución simbólica, fuzzers y scripts tampoco pueden acceder de manera independiente a ninguna instancia, API, endpoint ni al sitio de idktheCTF; mantienen la asistencia de IA dirigida por una persona que comprenda la resolución y la prohibición de resolver o recuperar/enviar flags autónomamente. Los certificados se rotulan Top 10 y Top 50 Team Certificates. Continúan los demás premios y se anuncian más por confirmar. El formulario público no publica costo, cierre ni elegibilidad general precisa; Discord requiere cuenta para leer canales. Las fechas visibles carecen de zona rotulada: se conserva exactamente el start de data/events.json y no se propone cambio de end ni de sus segundos.",
+      "prizes": "Más de $39.800 de valor equivalente estimado; 78 premios para Top 5. Agrega 2 licencias Vulners por puesto: 12/6/3/1/1 meses. Continúan premios previos y certificados; sin efectivo garantizado y sujetos a restricciones de patrocinadores.",
+      "description": "La nueva página /prizes anuncia más de $39.800 de valor equivalente estimado y 78 premios confirmados para los cinco mejores equipos, frente a más de $12.200 documentados el 16/12. Agrega dos Vulners Research Licenses a cada puesto del primero al quinto, por 12, 6, 3, 1 y 1 meses respectivamente. Cada licencia incluye 100.000 créditos API mensuales, solo uso no comercial, cumplimiento de EULA y restricciones de sanciones aplicables. Continúan dominios .xyz, SkillBit, Campfire, Knight Squad, No Starch Press, Scrimba, 010 Editor y White Knight Labs. Las condiciones precisan Campfire desde 15 años y White Knight Labs desde 18; la edad confirmada del perfil cumple esos umbrales, sin acreditar los demás requisitos. Los vouchers de examen Knight Squad son válidos dos meses. Todos los premios dependen de requisitos, restricciones geográficas y términos de cada patrocinador y se distribuyen entre integrantes elegibles; no se confirma admisión del usuario a todos los premios ni se generalizan esas edades a la competencia. La valoración no representa efectivo ni reventa garantizada. Se mantienen certificados por equipos Top 10 y Top 50 y más premios por anunciar. La portada conserva asistencia de IA dirigida por una persona, sin acceso autónomo a instancias, API, endpoints o sitio ni resolución o envío de flags autónomos. Registro público sin costo, cierre ni elegibilidad general precisa publicados. Las fechas visibles carecen de zona rotulada; se conserva exactamente el start existente y no se propone corregir end ni sus segundos.",
       "why": "Su foco en reversing y pwn es especialmente pertinente para tu aprendizaje de bajo nivel y seguridad ofensiva.",
       "fee": "no verificado",
       "eligibility": "no verificado",
@@ -2651,10 +2652,11 @@
         "enriquecimiento-2026-12-13.md",
         "2026-12-14.md",
         "enriquecimiento-2026-12-15.md",
-        "enriquecimiento-2026-12-16.md"
+        "enriquecimiento-2026-12-16.md",
+        "enriquecimiento-2026-12-18.md"
       ],
       "added": "2026-11-18",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
       "changed": "2026-12-15T15:01:26.431Z",
       "changed_fields": [
         "end",
