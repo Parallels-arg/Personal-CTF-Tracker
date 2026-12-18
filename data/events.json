@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:03:31.097Z",
+  "updated": "2026-12-18T12:03:03.767Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2867,6 +2867,38 @@
       "last_seen": "2026-11-29"
     },
     {
+      "name": "Microsoft x WiCyS Capture the Flag 2027",
+      "url": "https://womenincybersecuritywicys.my.site.com/s/microsoft-ctf-2027",
+      "location": "online",
+      "difficulty": "principiante",
+      "organizer": "Microsoft / WiCyS / SANS",
+      "description": "CTF virtual para personas que empiezan en seguridad o cambian de carrera, con apoyo de personal de seguridad de Microsoft; horario 08:30–13:00 CST (11:30–16:00 ART). La convocatoria oficial https://www.wicys.org/benefits/capture-the-flag/ anuncia solicitudes del 7 al 21/12/2026, sin hora de cierre, y envío de información el 04/01/2027; el enlace específico de solicitud está publicado allí, aunque el formulario no devolvió contenido legible. La membresía admite profesionales, estudiantes y aliados según https://www.wicys.org/wicys-a-champion-for-a-more-diverse-cybersecurity-workforce/; no se confirma admisión individual ni costo. Se usa la URL específica de la convocatoria para distinguirla del evento Bloomberg 2026, que comparte la página general.",
+      "why": "La orientación a transiciones profesionales y los retos web y de redes encajan con tu experiencia en desarrollo y sistemas; la recomendación está condicionada a la membresía y selección.",
+      "fee": "no verificado; requiere membresía WiCyS",
+      "eligibility": "Hasta 200 miembros WiCyS, profesionales al inicio de carrera o en transición hacia ciberseguridad; la organización admite aliados de todos los géneros, pero no se verificó tu membresía, selección ni condiciones geográficas específicas de esta convocatoria · para vos: dudoso",
+      "team_size": "por equipos; máximo por equipo no verificado",
+      "career_value": "Networking con profesionales de seguridad de Microsoft anunciado por el organizador; no se anuncian entrevistas ni contrataciones.",
+      "start": "2027-01-14T14:30:00.000Z",
+      "end": "2027-01-14T19:00:00.000Z",
+      "tags": [
+        "web",
+        "network",
+        "crypto",
+        "OSINT",
+        "cloud"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "microsoft-wicys-ctf-2027",
+      "sources": [
+        "2026-12-18.md"
+      ],
+      "added": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
       "name": "JordanSec CTF 2027",
       "url": "https://jordansec.org/events/ctftime-3514/",
       "ctftime_url": "https://ctftime.org/event/3514",
@@ -2874,7 +2906,7 @@
       "location": "online",
       "difficulty": "avanzado",
       "organizer": "JordanSec",
-      "description": "La agenda del organizador publica el 15–16 de enero, 15:00 hora de Amán (12:00 UTC), y coincide con CTFtime, del que deriva la ficha. Se sustituye el enlace de CTFtime por la página del organizador; el portal de juego https://ctf.jordansec.org/ y el enlace alternativo https://labs.rsec.uk/events/jordansec-ctf no se pudieron abrir. Clasificatoria internacional avanzada, final presencial para los mejores; costo, tamaño de equipo y peso numérico actual no verificados, peso futuro por determinar.",
+      "description": "CTFtime confirma peso actual 0.00 y futuro por determinar en https://ctftime.org/event/3514; antes faltaba el campo weight. La agenda del organizador confirma la clasificatoria del 15–16/01 a las 15:00 de Amán (12:00 UTC), con final presencial en Jordania para los mejores. Los portales de juego https://ctf.jordansec.org/ y https://labs.rsec.uk/events/jordansec-ctf siguen inaccesibles; costo y tamaño de equipo no verificados.",
       "why": "Práctica de seguridad ofensiva avanzada.",
       "eligibility": "Convocatoria internacional; final presencial en Jordania para clasificados",
       "career_value": "Valor estimado: experiencia competitiva.",
@@ -2888,15 +2920,17 @@
       "id": "jordansec-ctf-2027",
       "sources": [
         "2026-12-14.md",
-        "2026-12-16.md"
+        "2026-12-16.md",
+        "2026-12-18.md"
       ],
       "added": "2026-12-14",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
       "ctftime_rated": null,
       "changed": "2026-12-16T12:03:43.641Z",
       "changed_fields": [
         "url"
-      ]
+      ],
+      "weight": 0
     },
     {
       "name": "Entropy CTF 2027",
@@ -3063,7 +3097,7 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "OWASP Student Chapter PCCoE",
-      "description": "CTFtime publicó esta edición el 16/12: https://ctftime.org/event/3545; el peso futuro sigue pendiente y el peso actual no aparece en la ficha consultada, por lo que se omite. El portal oficial confirma calendario, participación individual o equipos de 1 a 5, acceso internacional y premios ya registrados. Cierre el 22/01/2027 sin hora ni zona confirmada; se conservan las condiciones vigentes y el mismo ID.",
+      "description": "El calendario CTFtime 2027 https://ctftime.org/event/list/?format=0&online=-1&restrictions=-1&upcoming=true&year=2027 confirma peso actual 0.00, mientras https://ctftime.org/event/3545 mantiene el futuro pendiente. El oficial https://ctf7.com/events/questcon-ctf-2027/ ratifica el calendario, gratuidad, equipos de 1 a 5 y apertura mundial. El cierre es el 22/01/2027 sin hora ni zona publicadas; se mantiene el ID, fechas y condiciones.",
       "why": "Combina reversing, pwn y web con niveles variados y participación individual.",
       "fee": "gratis",
       "eligibility": "Abierto internacionalmente a estudiantes, profesionales y aficionados",
@@ -3092,17 +3126,19 @@
         "enriquecimiento-2026-12-10.md",
         "2026-12-11.md",
         "enriquecimiento-2026-12-16.md",
-        "2026-12-17.md"
+        "2026-12-17.md",
+        "2026-12-18.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "changed": "2026-12-11T11:57:10.650Z",
       "changed_fields": [
         "end"
       ],
       "prizes": "1.º INR 7.000; 2.º INR 5.000; 3.º INR 3.000 para participante o equipo.",
       "ctftime_url": "https://ctftime.org/event/3545",
-      "ctftime_rated": null
+      "ctftime_rated": null,
+      "weight": 0
     },
     {
       "name": "Rawstrix CTF 2027",
