@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:05:54.031Z",
+  "updated": "2026-12-20T15:07:10.947Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2706,15 +2706,15 @@
     },
     {
       "name": "BYPASS CTF 2026–27 Qualifiers",
-      "url": "https://api.unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647",
+      "url": "https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647",
       "ctftime_url": "https://ctftime.org/event/3548/",
       "format": "jeopardy",
       "location": "online",
       "organizer": "ISDF AIT / Army Institute of Technology, Pune",
       "prizes": "INR 250.000 en premios y beneficios del evento completo, incluyendo premios de la final presencial.",
-      "description": "Clasificatoria de 36 horas con retos de seguridad web, análisis binario y otras disciplinas; comienza a las 02:00 ART del 26/12 y termina a las 14:00 ART del 27/12. La inscripción cierra el 25/12 a las 15:00 ART; los 30 mejores equipos acceden a una final presencial en Pune el 23–24/01/2027. El sitio principal https://bypassctf.isdf.tech/ no fue legible, pero la convocatoria oficial del organizador en Unstop confirma el calendario y los requisitos.",
+      "description": "La convocatoria oficial publicada por AIT Pune en Unstop muestra Free en su versión textual accesible en navegador; se confirma la gratuidad que faltaba. Mantiene cierre el 25/12/2026 a las 23:30 IST (18:00 UTC, 15:00 ART), inicio el 26/12 a las 10:30 IST y clasificatoria online de 36 horas: no se cambian start ni end. Continúan equipos de uno o dos y acceso mundial, con reglas generales para estudiantes universitarios, de posgrado o diploma e identificación académica válida; no se modifica la elegibilidad dudosa existente. El sitio principal y su sitemap permanecieron en verificación de Cloudflare tras esperar y una recarga. La ficha pública de Unstop permite leer las reglas, pero exige login para descargar BYPASS_CTF_2026_Rulebook.pdf. No se afirma inscripción del usuario.",
       "why": "Permite competir solo y combinar conocimientos de desarrollo y reversing en un evento universitario.",
-      "fee": "no verificado",
+      "fee": "gratis",
       "eligibility": "Clasificatoria anunciada como mundial y abierta a todos; las reglas generales requieren ser estudiante universitario, de posgrado o diploma y presentar identificación académica válida. Estudiás en UNLaM, pero no se verificó que dispongas de la identificación exigida · para vos: dudoso",
       "team_size": "1–2",
       "career_value": "La final anuncia talleres y networking; la clasificatoria permite practicar y medir habilidades, sin oportunidades de contratación confirmadas.",
@@ -2738,10 +2738,16 @@
       "registration_deadline": "2026-12-25T18:00:00.000Z",
       "id": "bypass-ctf-2026-27-qualifiers",
       "sources": [
-        "2026-12-20.md"
+        "2026-12-20.md",
+        "enriquecimiento-2026-12-20.md"
       ],
       "added": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-20",
+      "changed": "2026-12-20T15:07:10.939Z",
+      "changed_fields": [
+        "url",
+        "fee"
+      ]
     },
     {
       "name": "ASIS CTF Finals 2026",
@@ -2819,13 +2825,13 @@
     },
     {
       "name": "AutoReply CTF 2026",
-      "url": "https://ctftime.org/event/3547",
+      "url": "https://autoreplypro.xyz/",
       "ctftime_url": "https://ctftime.org/event/3547",
       "format": "jeopardy",
       "location": "online",
       "organizer": "Auto Reply",
-      "prizes": "Por anunciar",
-      "description": "Competencia individual de 24 horas con retos de explotación web, pwn, reversing y análisis forense, entre otros. Se realiza del 28/12 a las 06:00 ART al 29/12 a las 06:00 ART; no otorga puntos globales de CTFtime. El sitio anunciado https://autoreplypro.xyz/ no fue accesible: oficial sin confirmar; tampoco se verificó el cierre de inscripción.",
+      "prizes": "Dominios XYZ y vouchers de SkillBit Academy y CyberDefenders; sin cantidades ni importes publicados.",
+      "description": "El sitio oficial ahora carga con JavaScript y permite leer portada, Rules y Register. Publica dominios XYZ y vouchers de SkillBit Academy y CyberDefenders. Confirma juego individual, una cuenta por persona y resolución independiente. Prohíbe toda asistencia de IA durante la competencia, incluidos chatbots, agentes, búsqueda, traducción y autocompletado con IA; también prohíbe fuerza bruta, escaneo masivo y ataques a la plataforma. El calendario explícito fija 28/12/2026 a las 12:00 GMT+3 hasta 29/12 a las 12:00 GMT+3, 24 horas: coincide con los ISO existentes y se conservan. Hay un texto descriptivo contradictorio que dice seis horas, insuficiente para reemplazar ese calendario. El formulario público pide usuario, correo y contraseña; no publica cierre ni costo y su ausencia no demuestra gratuidad. La temática North Atlantic no acredita una restricción geográfica.",
       "why": "El formato individual permite evaluar tu progreso en reversing y pentesting sin depender de un equipo.",
       "fee": "no verificado",
       "eligibility": "Participación individual; restricciones geográficas no verificadas.",
@@ -2846,14 +2852,20 @@
       "recommended": true,
       "ctftime_rated": false,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "autoreply-ctf-2026",
       "sources": [
-        "2026-12-20.md"
+        "2026-12-20.md",
+        "enriquecimiento-2026-12-20.md"
       ],
       "added": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-20",
+      "changed": "2026-12-20T15:07:10.939Z",
+      "changed_fields": [
+        "url"
+      ]
     },
     {
       "name": "THE FINAL EXPLOIT CTF 2026 — Qualifiers",
@@ -2988,16 +3000,16 @@
     },
     {
       "name": "New Year CTF 2027",
-      "url": "https://ctftime.org/event/3549",
+      "url": "https://ctf-spcs.mf.grsu.by/games/6",
       "ctftime_url": "https://ctftime.org/event/3549",
       "format": "jeopardy",
       "location": "online",
       "organizer": "Beavers0 / Grodno State University",
-      "description": "Clasificatoria online de 24 horas organizada por un equipo de la Universidad Estatal de Grodno, con una segunda etapa presencial de respuesta a incidentes. CTFtime publica el cierre de registro como 10/01/2026, fecha incoherente con la edición 2027; se omite el campo hasta confirmación. El portal https://ctf-spcs.mf.grsu.by/ no devolvió contenido verificable de esta edición: oficial sin confirmar.",
+      "description": "El portal oficial ahora carga con JavaScript y muestra la ficha New Year CTF 2027. La ficha rotula tres jugadores y las reglas generales enlazadas permiten equipos de uno a tres, frente a uno a cinco en CTFtime y en el registro previo; se incorpora esa discrepancia y el máximo publicado por el portal oficial. No se confirma capacidad para cinco sin aclaración del organizador. Mantiene una cuenta personal por participante y prohíbe compartir flags o soluciones durante el evento. La ficha muestra 09/01/2027 09:00 a 10/01/2027 09:00 sin zona rotulada; CTFtime publica esos horarios en UTC, coincidentes con start y end existentes, que se conservan. Unirse al juego requiere login. No se publica cierre de registro, costo ni admisión geográfica explícita; no se infiere gratuidad ni acceso desde Argentina. La consulta al canal oficial de Telegram no cargó: Site Unavailable. Se omite registration_deadline sin corregir por suposición el año incoherente registrado previamente.",
       "why": "Ofrece práctica individual o en grupo de reversing, pwn y web, con un peso CTFtime actual distinto de cero.",
       "fee": "no verificado",
       "eligibility": "Equipos de 1–5; restricciones geográficas no verificadas.",
-      "team_size": "1–5",
+      "team_size": "1–3 en el portal oficial; CTFtime todavía indica 1–5",
       "career_value": "El resultado puede aportar evidencia de habilidades en un torneo internacional, aunque el rating futuro y los vínculos laborales no están confirmados.",
       "start": "2027-01-09T09:00:00.000Z",
       "end": "2027-01-10T09:00:00.000Z",
@@ -3014,14 +3026,21 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "new-year-ctf-2027",
       "sources": [
-        "2026-12-20.md"
+        "2026-12-20.md",
+        "enriquecimiento-2026-12-20.md"
       ],
       "added": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-20",
+      "changed": "2026-12-20T15:07:10.939Z",
+      "changed_fields": [
+        "url",
+        "team_size"
+      ]
     },
     {
       "name": "SeCoSys / Airbus Capture the Flag 2027 — Online Qualification",
@@ -3383,11 +3402,11 @@
       "location": "online",
       "organizer": "ESIEESPACE / OpenGate / SIFARIS",
       "prizes": "EUR 7.000 en premios y certificaciones para finalistas según CTFtime.",
-      "description": "Clasificatoria estudiantil de 48 horas, del 29/01 a las 16:00 ART al 31/01 a las 16:00 ART; los 25 mejores equipos avanzan a la final presencial en Francia el 12–13/03. El sitio oficial anuncia inscripción abierta, mientras CTFtime dice que abrirá próximamente; prevalece el sitio oficial (https://register.hackday.fr/). Las reglas generales de equipos y alcance mundial están en https://hackday.fr/en/about-the-hackday/ y https://hackday.fr/en/the-challenge/; el cierre exacto de registro no está confirmado.",
+      "description": "La página oficial de inscripción 2027 recomienda registrarse antes del domingo 24/01/2027 a las 23:59 de París (19:59 ART) para revisar los comprobantes de matrícula a tiempo. Permite inscripción hasta el viernes 29/01/2027 a las 12:00 de París (08:00 ART): ese límite final se incorpora como registration_deadline. Los comprobantes recibidos después del 24/01 podrían no validarse antes de la clasificatoria. Exige equipos de cuatro a seis estudiantes y comprobante vigente; permite mezclar instituciones y advierte que sin esos requisitos no se acepta la solicitud. About confirma clasificación desde cualquier país y gratuidad. El formulario está abierto y pide correo estudiantil, escuela y datos académicos; no se envió. Se conserva el calendario de 48 horas del 29/01 a las 20:00 al 31/01 a las 20:00 de París, coincidente con start y end existentes. No se acredita validación documental ni inscripción del usuario.",
       "why": "Aprovecha tu condición de estudiante y combina reversing, pwn y hardware; exige formar un equipo académico.",
-      "fee": "gratis según información general del organizador",
-      "eligibility": "Estudiantes de educación superior o secundaria; la información general oficial permite clasificación desde cualquier país. Estudiás Ingeniería en Informática en UNLaM · para vos: sí",
-      "team_size": "4–6 estudiantes según reglas generales oficiales",
+      "fee": "gratis",
+      "eligibility": "Estudiantes de educación superior o secundaria de cualquier país, en equipos de 4–6; comprobante vigente de matrícula obligatorio. Estudiás en UNLaM, pero no se verificó el comprobante exigido · para vos: dudoso",
+      "team_size": "4–6 estudiantes; se permiten distintas instituciones",
       "career_value": "El organizador anuncia stands de empresas y conferencias para la final, y CTFtime menciona encuentros de empleo y pasantías; no implica una oferta laboral ni acceso remoto confirmado a esos encuentros.",
       "start": "2027-01-29T19:00:00.000Z",
       "end": "2027-01-31T19:00:00.000Z",
@@ -3410,10 +3429,19 @@
       ],
       "id": "hackday-2027-qualifications",
       "sources": [
-        "2026-12-20.md"
+        "2026-12-20.md",
+        "enriquecimiento-2026-12-20.md"
       ],
       "added": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-20",
+      "registration_deadline": "2027-01-29T11:00:00.000Z",
+      "changed": "2026-12-20T15:07:10.939Z",
+      "changed_fields": [
+        "registration_deadline",
+        "fee",
+        "eligibility",
+        "team_size"
+      ]
     },
     {
       "name": "BITSCTF 2027",
