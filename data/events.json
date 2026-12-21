@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:06:50.681Z",
+  "updated": "2026-12-21T15:10:13.516Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3108,13 +3108,13 @@
     },
     {
       "name": "JordanSec CTF 2027",
-      "url": "https://jordansec.org/events/ctftime-3514/",
+      "url": "https://ctf.jordansec.org/",
       "ctftime_url": "https://ctftime.org/event/3514",
       "format": "jeopardy",
       "location": "online",
       "difficulty": "avanzado",
       "organizer": "JordanSec",
-      "description": "CTFtime confirma peso actual 0.00 y futuro por determinar en https://ctftime.org/event/3514; antes faltaba el campo weight. La agenda del organizador confirma la clasificatoria del 15–16/01 a las 15:00 de Amán (12:00 UTC), con final presencial en Jordania para los mejores. Los portales de juego https://ctf.jordansec.org/ y https://labs.rsec.uk/events/jordansec-ctf siguen inaccesibles; costo y tamaño de equipo no verificados.",
+      "description": "El portal oficial de JordanSec CTF 2027 ya carga y publica una guía de registro en RSEC LABS. La portada anuncia 24 horas online, participación mundial y equipos de hasta cuatro; el briefing todavía marca Team size, Eligibility, Entry fee y Registration como To be announced, por lo que se conserva explícitamente esa falta de detalle y no se infiere costo ni cierre. La guía explica crear una cuenta, confirmar correo y crear o unirse a un equipo en el evento. El enlace directo del evento en RSEC exige login: no se comprobó inscripción ni admisión del usuario. El portal no fija aún inicio o fin; la agenda del organizador conserva 15–16/01/2027 a las 15:00 de Amán (UTC+3), coincidente con start y end existentes, que se mantienen. La final sigue presencial en Jordania para clasificados. No se interpreta el calendario por anunciar del nuevo portal como aplazamiento confirmado.",
       "why": "Práctica de seguridad ofensiva avanzada.",
       "eligibility": "Convocatoria internacional; final presencial en Jordania para clasificados",
       "career_value": "Valor estimado: experiencia competitiva.",
@@ -3129,16 +3129,19 @@
       "sources": [
         "2026-12-14.md",
         "2026-12-16.md",
-        "2026-12-18.md"
+        "2026-12-18.md",
+        "enriquecimiento-2026-12-21.md"
       ],
       "added": "2026-12-14",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "ctftime_rated": null,
-      "changed": "2026-12-16T12:03:43.641Z",
+      "changed": "2026-12-21T15:10:13.510Z",
       "changed_fields": [
-        "url"
+        "url",
+        "team_size"
       ],
-      "weight": 0
+      "weight": 0,
+      "team_size": "Hasta 4 según la portada; detalle del briefing por anunciar"
     },
     {
       "name": "Entropy CTF 2027",
