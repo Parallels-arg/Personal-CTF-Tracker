@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:07:10.947Z",
+  "updated": "2026-12-21T12:06:50.681Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2750,14 +2750,14 @@
       ]
     },
     {
-      "name": "ASIS CTF Finals 2026",
+      "name": "ASIS CTF Finals 2026 — APLAZADO (sin nueva fecha)",
       "url": "https://ctftime.org/event/3062/",
       "ctftime_url": "https://ctftime.org/event/3062/",
       "format": "jeopardy",
       "location": "online",
       "organizer": "ASIS",
       "prizes": "Por anunciar.",
-      "description": "CTFtime confirma la final online de 24 horas del 27–28/12. El sitio oficial todavía muestra el clasificatorio de agosto, por lo que no confirma el calendario de esta final; no se interpreta el aviso de fin del clasificatorio como finalización de este evento. Acceso abierto o clasificación previa no verificados.",
+      "description": "El registro de cambios de CTFtime del 21/12/2026 anuncia el aplazamiento: https://ctftime.org/lastlog. La ficha indexada anterior aún muestra 27–28/12 y peso 99.38; su consulta directa no fue accesible y el sitio oficial https://asisctf.com/ todavía muestra la clasificatoria de agosto (oficial sin confirmar). Las fechas start/end son únicamente el calendario anterior conservado como referencia por requerir start el esquema; NO son fechas vigentes ni se conoce la nueva fecha. No planificar participación hasta nueva confirmación; acceso y clasificación previa no verificados.",
       "why": "Valor estimado: práctica técnica complementaria a tu experiencia de desarrollo y análisis de sistemas.",
       "fee": "no verificado",
       "eligibility": "final; requisitos de acceso o clasificación previa no verificados",
@@ -2774,10 +2774,11 @@
       "id": "asis-ctf-finals-2026",
       "sources": [
         "carga-complementaria.md",
-        "enriquecimiento-2026-10-30.md"
+        "enriquecimiento-2026-10-30.md",
+        "2026-12-21.md"
       ],
       "added": "2026-10-24",
-      "last_seen": "2026-10-30"
+      "last_seen": "2026-12-21"
     },
     {
       "name": "pothloe CTF 2026",
@@ -3522,7 +3523,7 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "CyberHx / CyberXoX",
-      "description": "Se corrige end igual a start: la portada oficial confirma 27/02 de 04:30 a 16:30 UTC, registro gratuito abierto y equipos de uno a cuatro de cualquier país. Ficha CTFtime inaccesible hoy; peso y estado de rating conservados del registro previo, no reconfirmados. Cierre de inscripción no publicado.",
+      "description": "La ficha de inscripción publicada por CyberHX en Unstop https://api.unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268 indica cierre el 31/01/2027 a las 00:00 IST (30/01 a las 18:30 UTC, 15:30 ART); corresponde a ese canal de inscripción, y el portal directo no publica un cierre general. La portada oficial https://nullorigin.cyberhx.com/ y CTFtime https://ctftime.org/event/3528 coinciden en el horario de la clasificatoria de 12 horas del 27/02, gratuidad, equipos de 1–4 y apertura internacional. La ficha CTFtime confirma peso 25.00 y futuro por determinar.",
       "why": "Combina explotación binaria y seguridad de sistemas especializados, afines a IoT.",
       "fee": "gratis",
       "eligibility": "Estudiantes, profesionales y aficionados de cualquier país; plataforma desde 13 años, entre 13 y 18 con consentimiento del tutor; cumplís la edad y Argentina figura en el registro · para vos: sí",
@@ -3542,7 +3543,8 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "oficial"
+        "oficial",
+        "ctftime"
       ],
       "id": "nullorigin-ctf-qualifier-2027",
       "sources": [
@@ -3550,14 +3552,16 @@
         "enriquecimiento-2026-12-10.md",
         "2026-12-11.md",
         "enriquecimiento-2026-12-12.md",
-        "2026-12-13.md"
+        "2026-12-13.md",
+        "2026-12-21.md"
       ],
       "added": "2026-12-09",
-      "last_seen": "2026-12-13",
-      "changed": "2026-12-13T12:01:09.566Z",
+      "last_seen": "2026-12-21",
+      "changed": "2026-12-21T12:06:50.677Z",
       "changed_fields": [
-        "end"
-      ]
+        "registration_deadline"
+      ],
+      "registration_deadline": "2027-01-30T18:30:00.000Z"
     },
     {
       "name": "EHAX CTF 2027",
