@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:07:11.628Z",
+  "updated": "2026-12-22T15:03:49.821Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -1230,7 +1230,7 @@
       "location": "online",
       "organizer": "SANS Institute / Counter Hack",
       "prizes": "Curso SANS OnDemand para el mejor informe; también pases a SANS Summit, suscripciones SANS Skill Quest y cursos CyberStudio.",
-      "description": "Competencia narrativa con desafíos de seguridad web, binarios, redes, cloud e IA; se aceptan informes parciales y existe un premio específico por orquestación de IA. El lanzamiento a las 12:00 EST del 18/11 fue anunciado por Ed Skoudis y coincide con la hora del comunicado de SANS en https://www.globenewswire.com/news-release/2026/11/18/3406046/0/en/sans-holiday-hack-challenge-opens-today-with-free-hands-on-practice-in-ai-ml-security-cloud-security-web-apps-and-reverse-engineering-skills.html. El cierre de informes es el 5/1/2027 en cualquier zona horaria de la Tierra (fin de ese día en UTC−12, 6/1 08:59 ART, usado como end; no implica cierre de la plataforma); no se anuncia cierre de inscripción separado. Juego: https://2026.holidayhackchallenge.com/; ganadores el 20/1.",
+      "description": "Se amplían las instrucciones oficiales leídas en navegador: las cohorts privadas permiten comparar una clasificación con amigos, compañeros o equipo, pero no se publica un tamaño máximo de equipo formal. El informe se evalúa en categorías Best Customer Report, Most Creative, Best AI Orchestration y Overall Winner, además de menciones y ESNET. Se aceptan informes parciales. Hay envío por Google Form o por correo a SANSHolidayHackChallenge@counterhack.com; el formulario exige iniciar sesión de Google, mientras el correo es una alternativa oficial. Counter Hack ofrece registro público con correo, contraseña y país, incluido Argentina. No se enviaron datos ni se acredita inscripción del usuario. Se mantiene el 05/01/2027 en cualquier zona de la Tierra como cierre de informes y el end existente equivalente al 06/01 a las 08:59 ART; no es un cierre de inscripción ni de acceso al juego. No se asigna registration_deadline. La página contiene una referencia antigua a publicación de writeups desde noviembre de 2025; no se transforma en una fecha nueva para 2026.",
       "why": "Combina reversing y seguridad de IA con la elaboración de informes técnicos, útil para pentesting y tu investigación de agentes de IA.",
       "fee": "gratis",
       "eligibility": "Abierto a participantes de todo el mundo; condiciones particulares de premios no verificadas",
@@ -1250,7 +1250,8 @@
       ],
       "id": "sans-holiday-hack-challenge-2026",
       "sources": [
-        "2026-12-22.md"
+        "2026-12-22.md",
+        "enriquecimiento-2026-12-22.md"
       ],
       "added": "2026-12-22",
       "last_seen": "2026-12-22"
@@ -2679,14 +2680,14 @@
       "location": "online",
       "organizer": "El Hacker Ético AI Labs",
       "prizes": "1.º AI Labs PRO durante 12 meses; 2.º 6 meses; 3.º 3 meses. Cada puesto recibe además un libro de 0xWord.",
-      "description": "El sitio oficial ahora carga en navegador y se sustituye la ficha CTFtime como URL principal. Confirma 25/12/2026 a las 09:00 CET hasta 27/12 a las 23:59 CET, coincidente con start y end existentes, que se conservan. Son doce retos Jeopardy de seguridad de IA, individuales y con niveles de iniciación: prompt injection, agentes, herramientas, RAG y memoria, además de una cadena completa hasta shell; plataforma en español e inglés. El podio recibe AI Labs PRO de doce, seis y tres meses, respectivamente, y un libro de 0xWord por puesto. Los premios PRO se activan en cuenta. El registro está abierto y pide correo, usuario y contraseña; la cuenta es exclusiva del evento y separada de AI Labs. No se publica cierre de registro ni costo en las páginas oficiales leídas; no se infiere gratuidad de la ausencia de pago en el formulario. CTFtime mantiene explícitamente jugadores de España y no hay una ampliación oficial confirmada a Argentina, por lo que no se modifica la elegibilidad existente. CTFtime confirma participación individual, sin puntos globales y peso futuro 0.00: ctftime_rated false. No se afirma inscripción del usuario.",
+      "description": "Cambio oficial confirmado por portada y nueva página de reglas: el cierre pasa del 27/12/2026 a las 23:59 CET previamente cargado a las 21:00 de Madrid (20:00 UTC, 17:00 ART). Se corrige end de 22:59 UTC a 20:00 UTC; start no cambia y el torneo queda en 60 horas. Las reglas confirman juego individual y una cuenta por persona, flags personales, prohibición de compartir soluciones antes del fin y de atacar infraestructura. Se publican tres retos fáciles de 80 puntos, cinco medios de 120 y cuatro difíciles de 150; primer resolutor suma cinco. Hay cuatro ajustes cada doce horas de un 10 % del valor inicial, entre 60 % y 140 %, y tres pistas por reto con penalización personal de 10 % cada una. Los puntos quedan fijados al resolver; desempata quien alcanzó antes la puntuación. Límite de veinte envíos de flag por reto cada quince minutos. Registro abierto sin cierre o costo publicados; no se infiere gratuidad ni una ampliación de elegibilidad geográfica.",
       "why": "Los retos de seguridad de agentes y LLM se relacionan directamente con tu investigación sobre prompt injection, pero la restricción geográfica impide recomendarlo como oportunidad de participación.",
       "fee": "gratis según anuncio de difusión; oficial sin confirmar",
       "eligibility": "CTFtime indica participación abierta a jugadores de España; no se anuncia acceso desde Argentina · para vos: no",
       "team_size": "individual",
       "career_value": "Los writeups públicos anunciados podrían servir como material de investigación, aunque no hay oportunidad laboral confirmada.",
       "start": "2026-12-25T08:00:00.000Z",
-      "end": "2026-12-27T22:59:00.000Z",
+      "end": "2026-12-27T20:00:00.000Z",
       "weight": 0,
       "tags": [
         "misc",
@@ -2702,24 +2703,25 @@
       "id": "operacion-carbon-2026",
       "sources": [
         "2026-12-19.md",
-        "enriquecimiento-2026-12-19.md"
+        "enriquecimiento-2026-12-19.md",
+        "enriquecimiento-2026-12-22.md"
       ],
       "added": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "changed": "2026-12-19T15:02:39.732Z",
+      "last_seen": "2026-12-22",
+      "changed": "2026-12-22T15:03:49.815Z",
       "changed_fields": [
-        "url"
+        "end"
       ]
     },
     {
       "name": "idktheCTF 2026",
-      "url": "https://ctftime.org/event/3429",
+      "url": "https://ctf.idktheflag.sh/",
       "ctftime_url": "https://ctftime.org/event/3429",
       "format": "jeopardy",
       "location": "online",
       "organizer": "idktheflag",
       "prizes": "Más de $39.800 de valor equivalente estimado; 78 premios para Top 5. Agrega 2 licencias Vulners por puesto: 12/6/3/1/1 meses. Continúan premios previos y certificados; sin efectivo garantizado y sujetos a restricciones de patrocinadores.",
-      "description": "CTFtime ahora explicita participación internacional y sin límite de integrantes, y confirma el calendario y los 78 premios anunciados (valor estimado, no efectivo). La portada oficial https://ctf.idktheflag.sh/ no fue accesible en esta revisión: oficial sin confirmar; se utiliza la ficha de CTFtime como URL de respaldo. Se distingue acceso general de las restricciones de edad y geografía de cada premio; no se reconfirman costo ni cierre de inscripción.",
+      "description": "Se restituye la URL del sitio oficial y la verificación oficial, reemplazadas por CTFtime en la carga diaria de hoy tras un fallo de acceso. Portada, reglas, registro y premios ahora son legibles en navegador; es una corrección de fuente, no un cambio de condiciones. Se mantienen los 78 premios y más de $39.800 de valor equivalente estimado ya registrados, con restricciones propias de patrocinadores y sin efectivo garantizado. El registro agrega protección reCAPTCHA visible; no se interactuó con ella. No publica cierre ni costo, por lo que no se completan esos campos por suposición. Continúan la asistencia de IA dirigida por una persona y la prohibición de resolución o acceso autónomos. Se conserva la elegibilidad general incorporada por CTFtime esta mañana sin reconfirmar admisión a todos los premios. Las fechas visibles carecen de zona rotulada: se preservan exactamente start, end y sus segundos.",
       "why": "Su foco en reversing y pwn es especialmente pertinente para tu aprendizaje de bajo nivel y seguridad ofensiva.",
       "fee": "no verificado",
       "eligibility": "Competencia internacional online abierta a participantes de todos los niveles; premios sujetos a condiciones de cada patrocinador, incluidas edad y residencia. Acceso general confirmado, acceso a todos los premios no verificado · para vos: sí",
@@ -2738,7 +2740,8 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "idkthectf-2026",
       "sources": [
@@ -2763,14 +2766,14 @@
         "enriquecimiento-2026-12-15.md",
         "enriquecimiento-2026-12-16.md",
         "enriquecimiento-2026-12-18.md",
-        "2026-12-22.md"
+        "2026-12-22.md",
+        "enriquecimiento-2026-12-22.md"
       ],
       "added": "2026-11-18",
       "last_seen": "2026-12-22",
-      "changed": "2026-12-22T12:07:11.620Z",
+      "changed": "2026-12-22T15:03:49.815Z",
       "changed_fields": [
-        "url",
-        "eligibility"
+        "url"
       ]
     },
     {
@@ -2900,8 +2903,8 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "Auto Reply",
-      "prizes": "Dominios XYZ y vouchers de SkillBit Academy y CyberDefenders; sin cantidades ni importes publicados.",
-      "description": "El sitio oficial ahora carga con JavaScript y permite leer portada, Rules y Register. Publica dominios XYZ y vouchers de SkillBit Academy y CyberDefenders. Confirma juego individual, una cuenta por persona y resolución independiente. Prohíbe toda asistencia de IA durante la competencia, incluidos chatbots, agentes, búsqueda, traducción y autocompletado con IA; también prohíbe fuerza bruta, escaneo masivo y ataques a la plataforma. El calendario explícito fija 28/12/2026 a las 12:00 GMT+3 hasta 29/12 a las 12:00 GMT+3, 24 horas: coincide con los ISO existentes y se conservan. Hay un texto descriptivo contradictorio que dice seis horas, insuficiente para reemplazar ese calendario. El formulario público pide usuario, correo y contraseña; no publica cierre ni costo y su ausencia no demuestra gratuidad. La temática North Atlantic no acredita una restricción geográfica.",
+      "prizes": "Top 3 individual: Vulners Professional por 12/6/3 meses; HackerDNA Pro por 4 meses cada uno; CyberDefenders Pro por 3/2/1 meses. Sujetos a requisitos de canje.",
+      "description": "La portada sustituye el anuncio genérico anterior de dominios XYZ y vouchers de SkillBit/CyberDefenders por un reparto concreto para los tres mejores jugadores individuales: Vulners Professional de doce, seis y tres meses; HackerDNA Pro de cuatro meses para cada puesto; CyberDefenders Pro de tres, dos y un mes. Todos dependen de los requisitos de canje de los patrocinadores, que no acreditan acceso del usuario a cada premio. XYZ y SkillBit siguen como patrocinadores, pero su presencia no demuestra premios adicionales concretos. Rules mantiene participación individual y prohibición de toda asistencia de IA durante el concurso. Se conserva el calendario explícito del 28–29/12 a las 12:00 GMT+3, 24 horas, aunque la introducción continúa diciendo seis horas. El registro público no publica costo ni cierre; no se inventan.",
       "why": "El formato individual permite evaluar tu progreso en reversing y pentesting sin depender de un equipo.",
       "fee": "no verificado",
       "eligibility": "Participación individual; restricciones geográficas no verificadas.",
@@ -2928,10 +2931,11 @@
       "id": "autoreply-ctf-2026",
       "sources": [
         "2026-12-20.md",
-        "enriquecimiento-2026-12-20.md"
+        "enriquecimiento-2026-12-20.md",
+        "enriquecimiento-2026-12-22.md"
       ],
       "added": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "changed": "2026-12-20T15:07:10.939Z",
       "changed_fields": [
         "url"
@@ -3075,11 +3079,11 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "Beavers0 / Grodno State University",
-      "description": "El portal oficial ahora carga con JavaScript y muestra la ficha New Year CTF 2027. La ficha rotula tres jugadores y las reglas generales enlazadas permiten equipos de uno a tres, frente a uno a cinco en CTFtime y en el registro previo; se incorpora esa discrepancia y el máximo publicado por el portal oficial. No se confirma capacidad para cinco sin aclaración del organizador. Mantiene una cuenta personal por participante y prohíbe compartir flags o soluciones durante el evento. La ficha muestra 09/01/2027 09:00 a 10/01/2027 09:00 sin zona rotulada; CTFtime publica esos horarios en UTC, coincidentes con start y end existentes, que se conservan. Unirse al juego requiere login. No se publica cierre de registro, costo ni admisión geográfica explícita; no se infiere gratuidad ni acceso desde Argentina. La consulta al canal oficial de Telegram no cargó: Site Unavailable. Se omite registration_deadline sin corregir por suposición el año incoherente registrado previamente.",
+      "description": "La ficha oficial 2027 publica un nuevo anuncio que aumenta expresamente el máximo de equipo a cinco jugadores desde este evento, permitiendo jugar solo o con hasta cuatro compañeros. El rótulo de la ficha ahora también dice cinco jugadores. Se sustituye el máximo de tres y la discrepancia registrados el 20/12: el anuncio específico de esta edición prevalece sobre las reglas generales anteriores. Se mantienen 24 horas y fechas existentes del 09–10/01/2027; no se proponen cambios de start o end. El primer intento falló al importar un módulo JavaScript; una recarga permitió leer la ficha completa. La página de reglas generales falló con ERR_HTTP2_PROTOCOL_ERROR, sin impedir verificar el cambio explícito en la ficha. Unirse al juego requiere login; no se publican costo ni cierre de registro y no se confirma una nueva condición geográfica.",
       "why": "Ofrece práctica individual o en grupo de reversing, pwn y web, con un peso CTFtime actual distinto de cero.",
       "fee": "no verificado",
       "eligibility": "Equipos de 1–5; restricciones geográficas no verificadas.",
-      "team_size": "1–3 en el portal oficial; CTFtime todavía indica 1–5",
+      "team_size": "1–5 integrantes",
       "career_value": "El resultado puede aportar evidencia de habilidades en un torneo internacional, aunque el rating futuro y los vínculos laborales no están confirmados.",
       "start": "2027-01-09T09:00:00.000Z",
       "end": "2027-01-10T09:00:00.000Z",
@@ -3102,13 +3106,13 @@
       "id": "new-year-ctf-2027",
       "sources": [
         "2026-12-20.md",
-        "enriquecimiento-2026-12-20.md"
+        "enriquecimiento-2026-12-20.md",
+        "enriquecimiento-2026-12-22.md"
       ],
       "added": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "changed": "2026-12-20T15:07:10.939Z",
+      "last_seen": "2026-12-22",
+      "changed": "2026-12-22T15:03:49.815Z",
       "changed_fields": [
-        "url",
         "team_size"
       ]
     },
