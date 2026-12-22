@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:10:13.516Z",
+  "updated": "2026-12-22T12:07:11.628Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -1222,6 +1222,38 @@
         "eligibility",
         "team_size"
       ]
+    },
+    {
+      "name": "SANS Holiday Hack Challenge 2026 — The Pyramid on the Ice",
+      "url": "https://www.sans.org/cyber-ranges/holiday-hack-challenge",
+      "format": "otro",
+      "location": "online",
+      "organizer": "SANS Institute / Counter Hack",
+      "prizes": "Curso SANS OnDemand para el mejor informe; también pases a SANS Summit, suscripciones SANS Skill Quest y cursos CyberStudio.",
+      "description": "Competencia narrativa con desafíos de seguridad web, binarios, redes, cloud e IA; se aceptan informes parciales y existe un premio específico por orquestación de IA. El lanzamiento a las 12:00 EST del 18/11 fue anunciado por Ed Skoudis y coincide con la hora del comunicado de SANS en https://www.globenewswire.com/news-release/2026/11/18/3406046/0/en/sans-holiday-hack-challenge-opens-today-with-free-hands-on-practice-in-ai-ml-security-cloud-security-web-apps-and-reverse-engineering-skills.html. El cierre de informes es el 5/1/2027 en cualquier zona horaria de la Tierra (fin de ese día en UTC−12, 6/1 08:59 ART, usado como end; no implica cierre de la plataforma); no se anuncia cierre de inscripción separado. Juego: https://2026.holidayhackchallenge.com/; ganadores el 20/1.",
+      "why": "Combina reversing y seguridad de IA con la elaboración de informes técnicos, útil para pentesting y tu investigación de agentes de IA.",
+      "fee": "gratis",
+      "eligibility": "Abierto a participantes de todo el mundo; condiciones particulares de premios no verificadas",
+      "career_value": "Los premios de formación y la comunidad internacional están confirmados; un informe de calidad puede servir como portfolio, sin oferta laboral anunciada.",
+      "start": "2026-11-18T17:00:00.000Z",
+      "end": "2027-01-06T11:59:00.000Z",
+      "tags": [
+        "rev",
+        "web",
+        "network",
+        "AI",
+        "misc"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "sans-holiday-hack-challenge-2026",
+      "sources": [
+        "2026-12-22.md"
+      ],
+      "added": "2026-12-22",
+      "last_seen": "2026-12-22"
     },
     {
       "name": "RAN Tour 2026 Buenos Aires (networking)",
@@ -2603,6 +2635,43 @@
       ]
     },
     {
+      "name": "YSecCyber Beginner CTF — 20 Challenges, One Night",
+      "url": "https://api.unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
+      "format": "jeopardy",
+      "location": "online",
+      "difficulty": "principiante",
+      "organizer": "YSecCyber Institute",
+      "prizes": "Recargas gratuitas de 12, 6 y 3 meses para los tres primeros; tipo y disponibilidad en Argentina no verificados.",
+      "description": "Convocatoria publicada por el organizador en Unstop: 20 retos introductorios en ocho horas, con inscripción hasta el comienzo. La ficha de la serie aparece en CTFtime con cero eventos publicados; no se localizó una ficha individual de esta edición ni se atribuye rating. El acceso internacional no está confirmado.",
+      "why": "Formato individual de pocas horas para repasar reversing y fundamentos de redes y web.",
+      "fee": "gratis",
+      "eligibility": "Estudiantes de grado, posgrado, ingeniería y principiantes/freshers; no se especifica admisión internacional ni condiciones geográficas para Argentina · para vos: dudoso",
+      "team_size": "individual",
+      "career_value": "Práctica inicial y reconocimiento de los finalistas; no se anuncian oportunidades laborales.",
+      "start": "2026-12-24T12:30:00.000Z",
+      "end": "2026-12-24T20:30:00.000Z",
+      "tags": [
+        "web",
+        "crypto",
+        "forensics",
+        "OSINT",
+        "network",
+        "rev",
+        "misc"
+      ],
+      "recommended": false,
+      "verified_by": [
+        "oficial"
+      ],
+      "registration_deadline": "2026-12-24T12:30:00.000Z",
+      "id": "yseccyber-beginner-ctf-2026",
+      "sources": [
+        "2026-12-22.md"
+      ],
+      "added": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
       "name": "Operación Carbón 2026",
       "url": "https://operacioncarbon.elhackeretico.com/",
       "ctftime_url": "https://ctftime.org/event/3540",
@@ -2644,16 +2713,16 @@
     },
     {
       "name": "idktheCTF 2026",
-      "url": "https://ctf.idktheflag.sh/",
+      "url": "https://ctftime.org/event/3429",
       "ctftime_url": "https://ctftime.org/event/3429",
       "format": "jeopardy",
       "location": "online",
       "organizer": "idktheflag",
       "prizes": "Más de $39.800 de valor equivalente estimado; 78 premios para Top 5. Agrega 2 licencias Vulners por puesto: 12/6/3/1/1 meses. Continúan premios previos y certificados; sin efectivo garantizado y sujetos a restricciones de patrocinadores.",
-      "description": "La nueva página /prizes anuncia más de $39.800 de valor equivalente estimado y 78 premios confirmados para los cinco mejores equipos, frente a más de $12.200 documentados el 16/12. Agrega dos Vulners Research Licenses a cada puesto del primero al quinto, por 12, 6, 3, 1 y 1 meses respectivamente. Cada licencia incluye 100.000 créditos API mensuales, solo uso no comercial, cumplimiento de EULA y restricciones de sanciones aplicables. Continúan dominios .xyz, SkillBit, Campfire, Knight Squad, No Starch Press, Scrimba, 010 Editor y White Knight Labs. Las condiciones precisan Campfire desde 15 años y White Knight Labs desde 18; la edad confirmada del perfil cumple esos umbrales, sin acreditar los demás requisitos. Los vouchers de examen Knight Squad son válidos dos meses. Todos los premios dependen de requisitos, restricciones geográficas y términos de cada patrocinador y se distribuyen entre integrantes elegibles; no se confirma admisión del usuario a todos los premios ni se generalizan esas edades a la competencia. La valoración no representa efectivo ni reventa garantizada. Se mantienen certificados por equipos Top 10 y Top 50 y más premios por anunciar. La portada conserva asistencia de IA dirigida por una persona, sin acceso autónomo a instancias, API, endpoints o sitio ni resolución o envío de flags autónomos. Registro público sin costo, cierre ni elegibilidad general precisa publicados. Las fechas visibles carecen de zona rotulada; se conserva exactamente el start existente y no se propone corregir end ni sus segundos.",
+      "description": "CTFtime ahora explicita participación internacional y sin límite de integrantes, y confirma el calendario y los 78 premios anunciados (valor estimado, no efectivo). La portada oficial https://ctf.idktheflag.sh/ no fue accesible en esta revisión: oficial sin confirmar; se utiliza la ficha de CTFtime como URL de respaldo. Se distingue acceso general de las restricciones de edad y geografía de cada premio; no se reconfirman costo ni cierre de inscripción.",
       "why": "Su foco en reversing y pwn es especialmente pertinente para tu aprendizaje de bajo nivel y seguridad ofensiva.",
       "fee": "no verificado",
-      "eligibility": "no verificado",
+      "eligibility": "Competencia internacional online abierta a participantes de todos los niveles; premios sujetos a condiciones de cada patrocinador, incluidas edad y residencia. Acceso general confirmado, acceso a todos los premios no verificado · para vos: sí",
       "team_size": "sin límite",
       "career_value": "Valor estimado: competencia técnica y posibles writeups para portfolio; no hay contratación ni networking laboral verificados.",
       "start": "2026-12-26T01:00:00.000Z",
@@ -2669,8 +2738,7 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "ctftime"
       ],
       "id": "idkthectf-2026",
       "sources": [
@@ -2694,14 +2762,15 @@
         "2026-12-14.md",
         "enriquecimiento-2026-12-15.md",
         "enriquecimiento-2026-12-16.md",
-        "enriquecimiento-2026-12-18.md"
+        "enriquecimiento-2026-12-18.md",
+        "2026-12-22.md"
       ],
       "added": "2026-11-18",
-      "last_seen": "2026-12-18",
-      "changed": "2026-12-15T15:01:26.431Z",
+      "last_seen": "2026-12-22",
+      "changed": "2026-12-22T12:07:11.620Z",
       "changed_fields": [
-        "end",
-        "url"
+        "url",
+        "eligibility"
       ]
     },
     {
@@ -3226,6 +3295,44 @@
         "end",
         "url"
       ]
+    },
+    {
+      "name": "DEAD NOCTIS CTF 2027 — Online Qualifier",
+      "url": "https://api.unstop.com/hackathons/dead-noctis-ctf-koneru-lakshmaiah-education-foundation-kl-university-guntur-1866684",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "White Hat Hackers y GDG / KL University",
+      "prizes": "INR 100.000 en premios del evento completo; certificados.",
+      "description": "Primera edición universitaria con clasificatoria de 12 horas y retos de explotación, reversing, IA e IoT. Los 50 mejores equipos, sujetos a evaluación de writeups, pasan a la final presencial del 30–31/1 en India. Las restricciones de país y edad excluyen tu perfil; se registra por el criterio amplio solicitado.",
+      "why": "Los temas técnicos coinciden con tus intereses, pero las restricciones impiden recomendar la participación.",
+      "fee": "gratis según convocatoria; costo de la final no verificado",
+      "eligibility": "Clasificatoria para equipos de India, estudiantes de grado/ingeniería y edad de 16 a 27 años. Residís en Argentina y tenés 28 años · para vos: no",
+      "team_size": "1–3",
+      "career_value": "El organizador anuncia reconocimiento y premios, no una oportunidad laboral aplicable al usuario.",
+      "start": "2027-01-17T03:30:00.000Z",
+      "end": "2027-01-17T15:30:00.000Z",
+      "tags": [
+        "web",
+        "crypto",
+        "forensics",
+        "rev",
+        "OSINT",
+        "pwn",
+        "IoT",
+        "AI",
+        "misc"
+      ],
+      "recommended": false,
+      "verified_by": [
+        "oficial"
+      ],
+      "registration_deadline": "2027-01-15T18:29:00.000Z",
+      "id": "dead-noctis-ctf-2027-quals",
+      "sources": [
+        "2026-12-22.md"
+      ],
+      "added": "2026-12-22",
+      "last_seen": "2026-12-22"
     },
     {
       "name": "2027 Embedded Capture the Flag",
