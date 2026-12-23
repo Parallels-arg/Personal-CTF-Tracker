@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:03:49.821Z",
+  "updated": "2026-12-23T12:01:16.914Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3217,6 +3217,36 @@
       "team_size": "Hasta 4 según la portada; detalle del briefing por anunciar"
     },
     {
+      "name": "Frontier Security Hackathon 2027",
+      "url": "https://luma.com/jdrcdows",
+      "format": "otro",
+      "location": "online",
+      "organizer": "December Labs / Julian Schoen",
+      "prizes": "Más de USD 3.000 anunciados; premio principal USD 1.000; ganadores de tracks USD 400 cada uno; Best Break USD 400; certificado para quienes entreguen un proyecto",
+      "description": "Hackathon competitivo de seguridad de agentes de IA, con tracks de ataque, defensa, agentes para seguridad y cadena de suministro de herramientas. Requiere desarrollar un proyecto nuevo durante el evento, publicar un repositorio con licencia MIT o Apache-2.0 y un video de demostración; la actividad ofensiva se limita a objetivos autorizados por el reglamento. Las entregas cierran el 17/01 a las 08:00 ART, seguidas de una fase opcional de evaluación ofensiva hasta las 12:00 y jurado hasta las 14:00 ART; el end corresponde al fin del jurado. Registro anunciado en Luma, sin cierre ni precio verificados.",
+      "why": "Se alinea directamente con tu investigación sobre seguridad de agentes de IA e ingeniería inversa y permite aprovechar tu experiencia como desarrollador para crear un proyecto original.",
+      "fee": "no verificado",
+      "eligibility": "Mayores de 18 años, abierto internacionalmente excepto países donde no sea legal pagar premios; edad cumplida, pero no se verificó expresamente la disponibilidad de pagos para Argentina · para vos: dudoso",
+      "team_size": "1–4",
+      "career_value": "Valor estimado: proyecto público y contacto con otros participantes mediante Discord; no se anuncia contratación.",
+      "start": "2027-01-15T17:00:00.000Z",
+      "end": "2027-01-17T17:00:00.000Z",
+      "tags": [
+        "misc",
+        "ai"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "frontier-security-hackathon-2027",
+      "sources": [
+        "2026-12-23.md"
+      ],
+      "added": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
       "name": "Entropy CTF 2027",
       "url": "https://ctf.rarebytehub.com/events/entropy",
       "ctftime_url": "https://ctftime.org/event/3544",
@@ -3587,6 +3617,40 @@
       "last_seen": "2026-12-08"
     },
     {
+      "name": "B3alth Cyber Warfare 2027",
+      "url": "https://ctftime.org/event/3560",
+      "ctftime_url": "https://ctftime.org/event/3560",
+      "format": "attack-defense",
+      "location": "online",
+      "organizer": "B3alth S3ciety y Cyber Chief Circle; plataforma G24Sec",
+      "prizes": "Por anunciar",
+      "description": "CTF internacional de 12 horas en modalidad attack-defense, con puntuación que combina ataque, defensa y disponibilidad de servicios del laboratorio. Requiere exactamente cinco integrantes, cuenta G24Sec y registro antes del 04/02 a las 17:59 ART; los equipos aprobados reciben instrucciones de acceso. Oficial sin confirmar por fallo de acceso durante la consulta: registro https://warfare.b3alth.space/ y reglas https://warfare.b3alth.space/rules; CTFtime confirma calendario y condiciones.",
+      "why": "Es una buena oportunidad para combinar seguridad ofensiva y operación de sistemas, aprovechando tu experiencia de desarrollo e infraestructura. Requiere conseguir cuatro compañeros.",
+      "fee": "gratis",
+      "eligibility": "Abierto internacionalmente; requiere equipo de cinco y aprobación para acceder al entorno",
+      "team_size": "exactamente 5 integrantes",
+      "career_value": "Valor estimado: práctica colaborativa de ataque y defensa bajo presión y contacto con otros equipos; contratación no anunciada.",
+      "start": "2027-02-05T19:00:00.000Z",
+      "end": "2027-02-06T07:00:00.000Z",
+      "weight": 0,
+      "tags": [
+        "network",
+        "misc"
+      ],
+      "recommended": true,
+      "ctftime_rated": null,
+      "verified_by": [
+        "ctftime"
+      ],
+      "registration_deadline": "2027-02-04T20:59:00.000Z",
+      "id": "b3alth-cyber-warfare-2027",
+      "sources": [
+        "2026-12-23.md"
+      ],
+      "added": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
       "name": "LA CTF 2027",
       "url": "https://lac.tf/",
       "ctftime_url": "https://ctftime.org/event/3515",
@@ -3629,6 +3693,39 @@
       "changed_fields": [
         "end"
       ]
+    },
+    {
+      "name": "FluffyOtterCTF 2027",
+      "url": "https://ctftime.org/event/3561",
+      "ctftime_url": "https://ctftime.org/event/3561",
+      "format": "jeopardy",
+      "location": "online",
+      "difficulty": "principiante",
+      "organizer": "fluffyotters",
+      "description": "Primera edición de un CTF online orientado especialmente a principiantes, con reversing y pwn mencionados en la convocatoria. La ficha invita a participantes de todos los niveles; no publica cierre de inscripción, costo ni tamaño de equipo. Oficial sin confirmar: http://fluffyotterc.tf/ no resultó accesible; el peso actual 0 figura en el calendario https://ctftime.org/event/list/?format=0&online=-1&restrictions=-1&upcoming=true&year=2027 y el rating futuro sigue pendiente.",
+      "why": "Los desafíos de reversing y pwn para principiantes coinciden con tu práctica de crackmes y explotación binaria.",
+      "fee": "no verificado",
+      "eligibility": "El anuncio invita a participantes de todos los perfiles y niveles; no especifica restricciones geográficas",
+      "career_value": "Valor estimado: práctica y posibles writeups para portfolio; no se anuncian empleadores ni contratación.",
+      "start": "2027-02-26T04:00:00.000Z",
+      "end": "2027-02-28T16:00:00.000Z",
+      "weight": 0,
+      "tags": [
+        "rev",
+        "pwn",
+        "misc"
+      ],
+      "recommended": true,
+      "ctftime_rated": null,
+      "verified_by": [
+        "ctftime"
+      ],
+      "id": "fluffyotterctf-2027",
+      "sources": [
+        "2026-12-23.md"
+      ],
+      "added": "2026-12-23",
+      "last_seen": "2026-12-23"
     },
     {
       "name": "NullOrigin CTF Qualifier 2027: Space Edition",
