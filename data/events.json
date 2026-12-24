@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:01:16.914Z",
+  "updated": "2026-12-24T12:02:27.517Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3444,6 +3444,41 @@
       ]
     },
     {
+      "name": "LNMHacks 9.0: CTF 4.O",
+      "url": "https://www.lnmhacks.com/",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "Cipher, LNMIIT Jaipur",
+      "prizes": "CRTP para primer puesto; vouchers de formación y certificaciones para segundo y tercero según portada oficial",
+      "description": "El CTF internacional de 48 horas se anuncia en la portada y FAQ https://www.lnmhacks.com/faq, independientemente del hackathon presencial. El calendario del organizador https://www.lnmhacks.com/blog/lnmhacks-9-complete-guide fija el arranque a las 12:00 IST del 22/01; con las 48 horas anunciadas se obtiene el fin del 24/01 a las 12:00 IST. La convocatoria de Unstop https://api.unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952 difiere (18:00 IST de inicio, fin tentativo 06:00 IST, 1–4 integrantes y alcance nacional); se priorizan portada, FAQ y calendario propios, pero conviene reconfirmar horario y cupo antes de competir. No se verificó un cierre exacto de inscripción ni ficha individual en CTFtime.",
+      "why": "Pwn, seguridad de IA y el premio CRTP se alinean con tu práctica técnica y objetivo de Red Team.",
+      "fee": "gratis según FAQ del evento",
+      "eligibility": "CTF online abierto a participantes de todo el mundo según portada y FAQ; separado del hackathon presencial",
+      "team_size": "1–2 según portada y FAQ; Unstop indica 1–4, reconfirmar",
+      "career_value": "La certificación anunciada para el ganador y el ranking global ofrecen valor potencial para el portfolio; no se confirma contratación.",
+      "start": "2027-01-22T06:30:00.000Z",
+      "end": "2027-01-24T06:30:00.000Z",
+      "tags": [
+        "web",
+        "pwn",
+        "crypto",
+        "forensics",
+        "OSINT",
+        "misc",
+        "AI"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "lnmhacks-9-ctf-2027",
+      "sources": [
+        "2026-12-24.md"
+      ],
+      "added": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
       "name": "QUESTCON CTF 2027",
       "url": "https://questcon.ctf7.com/",
       "format": "jeopardy",
@@ -3538,6 +3573,41 @@
       "changed_fields": [
         "url"
       ]
+    },
+    {
+      "name": "XYRON FLAGFALL 2027",
+      "url": "https://api.unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "Xyron.one",
+      "prizes": "INR 230.000 anunciados en total: 100.000, 80.000 y 50.000 para los tres primeros puestos, además de certificados.",
+      "description": "La convocatoria oficial publicada por Xyron.one en Unstop anuncia un CTF de cuatro horas con aproximadamente 15–20 retos en CTFd y registro desde el 22/12/2026. Incluye seguridad de LLM y prompt injection como temas, pero prohíbe usar IA para resolver los desafíos. El organizador anuncia una oportunidad de pasantía para los diez mejores participantes, sin verificar condiciones laborales, acceso desde Argentina o entrega efectiva. En CTFtime se encontró solo la serie sin eventos individuales publicados, por lo que se omiten los campos de rating y ficha.",
+      "why": "Permite practicar seguridad web e IA sin asistencia automatizada y se relaciona con tu investigación sobre prompt injection.",
+      "fee": "gratis",
+      "eligibility": "Abierto a participantes de todo el mundo según convocatoria del organizador",
+      "team_size": "1–2",
+      "career_value": "La convocatoria anuncia oportunidades de pasantía para los diez mejores, pero no confirma contratación ni elegibilidad laboral desde Argentina.",
+      "start": "2027-01-26T16:30:00.000Z",
+      "end": "2027-01-26T20:30:00.000Z",
+      "tags": [
+        "web",
+        "crypto",
+        "forensics",
+        "OSINT",
+        "misc",
+        "AI"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "registration_deadline": "2027-01-25T18:29:00.000Z",
+      "id": "xyron-flagfall-2027",
+      "sources": [
+        "2026-12-24.md"
+      ],
+      "added": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "name": "HackDay 2027 - Qualifications",
