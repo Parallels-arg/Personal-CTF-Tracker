@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:02:27.517Z",
+  "updated": "2026-12-24T15:12:33.411Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2680,7 +2680,7 @@
       "location": "online",
       "organizer": "El Hacker Ético AI Labs",
       "prizes": "1.º AI Labs PRO durante 12 meses; 2.º 6 meses; 3.º 3 meses. Cada puesto recibe además un libro de 0xWord.",
-      "description": "Cambio oficial confirmado por portada y nueva página de reglas: el cierre pasa del 27/12/2026 a las 23:59 CET previamente cargado a las 21:00 de Madrid (20:00 UTC, 17:00 ART). Se corrige end de 22:59 UTC a 20:00 UTC; start no cambia y el torneo queda en 60 horas. Las reglas confirman juego individual y una cuenta por persona, flags personales, prohibición de compartir soluciones antes del fin y de atacar infraestructura. Se publican tres retos fáciles de 80 puntos, cinco medios de 120 y cuatro difíciles de 150; primer resolutor suma cinco. Hay cuatro ajustes cada doce horas de un 10 % del valor inicial, entre 60 % y 140 %, y tres pistas por reto con penalización personal de 10 % cada una. Los puntos quedan fijados al resolver; desempata quien alcanzó antes la puntuación. Límite de veinte envíos de flag por reto cada quince minutos. Registro abierto sin cierre o costo publicados; no se infiere gratuidad ni una ampliación de elegibilidad geográfica.",
+      "description": "Las reglas oficiales cambian la distribución de los doce retos: ahora hay uno fácil de 80 puntos, siete medios de 120 y cuatro difíciles de 150, frente a tres fáciles, cinco medios y cuatro difíciles registrados. Se mantienen primer resolutor +5, cuatro ajustes cada doce horas del 10 % inicial entre 60 % y 140 %, tres pistas de penalización personal del 10 % inicial, puntos fijados al resolver, desempate por alcanzar antes la puntuación y veinte envíos por reto cada quince minutos. Portada y reglas siguen coincidiendo en 25/12 a las 09:00 hasta 27/12 a las 21:00 CET, 60 horas; no se cambian fechas. Registro abierto sin costo ni cierre publicados. No hay confirmación oficial de ampliación geográfica.",
       "why": "Los retos de seguridad de agentes y LLM se relacionan directamente con tu investigación sobre prompt injection, pero la restricción geográfica impide recomendarlo como oportunidad de participación.",
       "fee": "gratis según anuncio de difusión; oficial sin confirmar",
       "eligibility": "CTFtime indica participación abierta a jugadores de España; no se anuncia acceso desde Argentina · para vos: no",
@@ -2704,10 +2704,11 @@
       "sources": [
         "2026-12-19.md",
         "enriquecimiento-2026-12-19.md",
-        "enriquecimiento-2026-12-22.md"
+        "enriquecimiento-2026-12-22.md",
+        "enriquecimiento-2026-12-24.md"
       ],
       "added": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
       "changed": "2026-12-22T15:03:49.815Z",
       "changed_fields": [
         "end"
@@ -2903,12 +2904,12 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "Auto Reply",
-      "prizes": "Top 3 individual: Vulners Professional por 12/6/3 meses; HackerDNA Pro por 4 meses cada uno; CyberDefenders Pro por 3/2/1 meses. Sujetos a requisitos de canje.",
-      "description": "La portada sustituye el anuncio genérico anterior de dominios XYZ y vouchers de SkillBit/CyberDefenders por un reparto concreto para los tres mejores jugadores individuales: Vulners Professional de doce, seis y tres meses; HackerDNA Pro de cuatro meses para cada puesto; CyberDefenders Pro de tres, dos y un mes. Todos dependen de los requisitos de canje de los patrocinadores, que no acreditan acceso del usuario a cada premio. XYZ y SkillBit siguen como patrocinadores, pero su presencia no demuestra premios adicionales concretos. Rules mantiene participación individual y prohibición de toda asistencia de IA durante el concurso. Se conserva el calendario explícito del 28–29/12 a las 12:00 GMT+3, 24 horas, aunque la introducción continúa diciendo seis horas. El registro público no publica costo ni cierre; no se inventan.",
+      "prizes": "Top 3 equipos: Vulners Professional por 12/6/3 meses; HackerDNA Pro por 4 meses cada uno; CyberDefenders Pro por 3/2/1 meses. Sujetos a requisitos de canje de patrocinadores.",
+      "description": "Cambio oficial de participación: la portada indica Team size Unlimited y las reglas permiten equipos de cualquier tamaño, con un único equipo por jugador. Se reemplaza la modalidad individual registrada; los premios ya conocidos pasan a describirse para los tres mejores equipos. Las reglas mantienen prohibición de toda asistencia de IA, de fuerza bruta y de compartir flags, pistas o writeups entre equipos antes del cierre; solo se permite una instancia activa por vez. El calendario detallado conserva 28–29/12 a las 12:00 GMT+3 (09:00 UTC), 24 horas, pero el contador muestra inicio el 28/12 a las 14:00 UTC. Esta contradicción oficial no permite establecer una corrección inequívoca: se preservan exactamente start y end existentes y queda pendiente aclaración del organizador. El registro público no publica costo ni cierre de inscripción.",
       "why": "El formato individual permite evaluar tu progreso en reversing y pentesting sin depender de un equipo.",
       "fee": "no verificado",
-      "eligibility": "Participación individual; restricciones geográficas no verificadas.",
-      "team_size": "individual",
+      "eligibility": "Participación en equipos de cualquier tamaño; cada jugador pertenece a un único equipo",
+      "team_size": "sin límite de integrantes; un único equipo por jugador",
       "career_value": "Puede servir como práctica técnica y eventual material de portafolio, sin networking ni contratación confirmados.",
       "start": "2026-12-28T09:00:00.000Z",
       "end": "2026-12-29T09:00:00.000Z",
@@ -2932,13 +2933,15 @@
       "sources": [
         "2026-12-20.md",
         "enriquecimiento-2026-12-20.md",
-        "enriquecimiento-2026-12-22.md"
+        "enriquecimiento-2026-12-22.md",
+        "enriquecimiento-2026-12-24.md"
       ],
       "added": "2026-12-20",
-      "last_seen": "2026-12-22",
-      "changed": "2026-12-20T15:07:10.939Z",
+      "last_seen": "2026-12-24",
+      "changed": "2026-12-24T15:12:33.402Z",
       "changed_fields": [
-        "url"
+        "eligibility",
+        "team_size"
       ]
     },
     {
@@ -2995,7 +2998,7 @@
       "location": "online",
       "difficulty": "intermedio",
       "organizer": "GaianSpace",
-      "description": "La portada oficial confirma el cierre el 3/01 a las 18:00 UTC y la inscripción hasta el 30/12 a las 18:00 UTC. CTF de seguridad espacial con reversing, radio y sistemas embebidos; se corrige end igual a start. Se conservan las condiciones y datos CTFtime previamente registrados.",
+      "description": "Se amplían las condiciones oficiales de herramientas: portada y reglas permiten expresamente asistentes y agentes de IA, incluso para conducir la consola; sus acciones son responsabilidad del equipo y el alcance se limita a sus propios satélites mediante el ground link. La colaboración o asistencia externa al equipo y la fuerza bruta de envíos siguen prohibidas. Los términos de uso mantienen que las flags se envían manualmente y prohíben automatizar su envío, por lo que la autorización de agentes no se interpreta como autorización de envío automático. Se describe una flota de satélites simulados con software de vuelo abierto, misiones encadenadas por categoría y puntos fijos. Inicio y fin, cierre de inscripción del 30/12 a las 18:00 UTC, equipos de uno a tres, elegibilidad y premios ya constaban: se reconfirman sin duplicarlos como novedad. No se publica costo.",
       "why": "Buen encaje con la práctica de reversing y explotación y el interés en IoT, protocolos y hardware; permite participar solo.",
       "eligibility": "Internacional, sujeto a normativa local; 18 años o consentimiento parental. Argentina figura en el registro y cumplís el requisito de edad · para vos: sí",
       "team_size": "1–3",
@@ -3027,10 +3030,11 @@
         "enriquecimiento-2026-11-26.md",
         "2026-11-28.md",
         "enriquecimiento-2026-12-02.md",
-        "2026-12-03.md"
+        "2026-12-03.md",
+        "enriquecimiento-2026-12-24.md"
       ],
       "added": "2026-10-25",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-24",
       "ctftime_rated": null,
       "prizes": "1.º 10.000 SATS; 2.º 5.000; 3.º 2.500; mejor writeup de categoría 5.000 SATS. Mención de ganadores en web/redes; premios sujetos a cambios.",
       "changed": "2026-12-03T12:04:47.656Z",
