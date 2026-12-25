@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:12:33.411Z",
+  "updated": "2026-12-25T12:03:34.413Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2228,6 +2228,37 @@
       "last_seen": "2026-12-16"
     },
     {
+      "name": "Skill or be skilled — Agent Security Lab 2026",
+      "url": "https://ctf.adversa.ai/",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "Adversa AI, con apoyo del proyecto OWASP Agentic Skills Top 10",
+      "prizes": "USD 1.337 por ronda (537, 450 y 350); premio general USD 3.137; entrega digital sujeta a elegibilidad.",
+      "description": "CTF educativo de 15 desafíos en cinco áreas de seguridad de agentes de IA, con tres niveles y cuatro rondas semanales; está en curso y se juega en navegador sin registro por correo. La ronda 3 termina el 31/12 a las 09:00 ART y la ronda 4 va del 31/12 al 07/01 a las 09:00 ART; el primer desafío puntuado asigna la ronda. Los premios se reclaman individualmente; las reglas están en https://ctf.adversa.ai/rules y el anuncio de OWASP en https://owasp.github.io/www-project-agentic-skills-top-10/public-statement.html. No encontré ficha individual CTFtime.",
+      "why": "Encaja directamente con tu interés en prompt injection y agentes de ingeniería inversa; podés estudiar riesgos de instrucciones maliciosas y de la cadena de suministro.",
+      "fee": "gratis",
+      "eligibility": "Cualquier persona puede jugar; premios para mayores de 18 años o mayoría de edad local si es superior, sujetos a legalidad de entrega, sanciones y exclusiones por vinculación con la organización. Podés jugar desde Argentina; entrega de premios no verificada específicamente · para vos: sí",
+      "team_size": "una cuenta por persona para clasificación y premios; colaboración con amigos permitida",
+      "career_value": "La colaboración de un proyecto OWASP está confirmada y los aprendizajes pueden fortalecer tu portfolio; no se anuncia contratación.",
+      "start": "2026-12-10T12:00:00.000Z",
+      "end": "2027-01-07T12:00:00.000Z",
+      "tags": [
+        "ai",
+        "misc",
+        "web"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "skill-or-be-skilled-ctf-2026",
+      "sources": [
+        "2026-12-25.md"
+      ],
+      "added": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    {
       "name": "niteCTF 2026",
       "url": "https://nitectf.cryptonitemit.in/",
       "ctftime_url": "https://ctftime.org/event/3367/",
@@ -2713,6 +2744,43 @@
       "changed_fields": [
         "end"
       ]
+    },
+    {
+      "name": "RE:UN10N CTF - Expedition Version",
+      "url": "https://ctftime.org/event/3554",
+      "ctftime_url": "https://ctftime.org/event/3554",
+      "format": "mixed",
+      "location": "online",
+      "organizer": "RE:UN10N",
+      "prizes": "Premios globales: acceso Boxcompute.ai Starter por un mes y vouchers HTB para los tres primeros equipos; premios locales adicionales en Malasia.",
+      "description": "Competencia con retos tipo Jeopardy y una mecánica de recursos para desbloquear desafíos; CTFtime la clasifica como Hack quest casual no puntuable. Hay tres categorías según el uso de IA: Human, Humanoid y Cyborg; solamente las dos primeras pueden obtener premios. Publicada el 24/12; oficial sin confirmar (https://reun10n.2026.ctf.onl/); costo y cierre de inscripción no verificados. Comienza a las 10:00 ART del 25/12.",
+      "why": "Combina reversing, explotación binaria y distintos niveles de asistencia de IA, con una mecánica de estrategia que puede ser útil para tu práctica.",
+      "eligibility": "Convocatoria online; premios globales y otros exclusivos de Malasia, limitados a las categorías Human y Humanoid; admisión y acceso a premios globales desde Argentina no confirmados expresamente · para vos: dudoso",
+      "team_size": "hasta 3 integrantes",
+      "career_value": "Puede aportar experiencia técnica y material de portfolio, sin contratación confirmada.",
+      "start": "2026-12-25T13:00:00.000Z",
+      "end": "2026-12-26T13:00:00.000Z",
+      "weight": 0,
+      "tags": [
+        "web",
+        "pwn",
+        "re",
+        "crypto",
+        "forensics",
+        "misc",
+        "ai"
+      ],
+      "recommended": true,
+      "ctftime_rated": false,
+      "verified_by": [
+        "ctftime"
+      ],
+      "id": "reun10n-ctf-expedition-2026",
+      "sources": [
+        "2026-12-25.md"
+      ],
+      "added": "2026-12-25",
+      "last_seen": "2026-12-25"
     },
     {
       "name": "idktheCTF 2026",
@@ -3371,6 +3439,39 @@
       ],
       "added": "2026-12-22",
       "last_seen": "2026-12-22"
+    },
+    {
+      "name": "KnightCTF 2027",
+      "url": "https://ctftime.org/event/3562",
+      "ctftime_url": "https://ctftime.org/event/3562",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "Knight Squad",
+      "description": "Competencia internacional de 24 horas con categorías clásicas, orientada a distintos niveles de experiencia. Publicada en CTFtime el 24/12; oficial sin confirmar (https://2027.knightctf.com/). Tamaño de equipo, costo, inscripción y premios aún no verificados; el rating futuro no está definido.",
+      "why": "Ofrece práctica en reversing, pwn y seguridad web, relevante para tu transición a pentesting.",
+      "eligibility": "Convocatoria internacional para aficionados, estudiantes y profesionales de todos los niveles",
+      "career_value": "El peso histórico de CTFtime permite contextualizar la competencia; el reconocimiento depende del desempeño y no hay contratación anunciada.",
+      "start": "2027-01-20T15:00:00.000Z",
+      "end": "2027-01-21T15:00:00.000Z",
+      "weight": 27.68,
+      "tags": [
+        "web",
+        "crypto",
+        "re",
+        "pwn",
+        "forensics"
+      ],
+      "recommended": true,
+      "ctftime_rated": null,
+      "verified_by": [
+        "ctftime"
+      ],
+      "id": "knightctf-2027",
+      "sources": [
+        "2026-12-25.md"
+      ],
+      "added": "2026-12-25",
+      "last_seen": "2026-12-25"
     },
     {
       "name": "2027 Embedded Capture the Flag",
