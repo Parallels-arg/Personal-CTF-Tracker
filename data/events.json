@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:03:34.413Z",
+  "updated": "2026-12-25T15:02:56.749Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2234,7 +2234,7 @@
       "location": "online",
       "organizer": "Adversa AI, con apoyo del proyecto OWASP Agentic Skills Top 10",
       "prizes": "USD 1.337 por ronda (537, 450 y 350); premio general USD 3.137; entrega digital sujeta a elegibilidad.",
-      "description": "CTF educativo de 15 desafíos en cinco áreas de seguridad de agentes de IA, con tres niveles y cuatro rondas semanales; está en curso y se juega en navegador sin registro por correo. La ronda 3 termina el 31/12 a las 09:00 ART y la ronda 4 va del 31/12 al 07/01 a las 09:00 ART; el primer desafío puntuado asigna la ronda. Los premios se reclaman individualmente; las reglas están en https://ctf.adversa.ai/rules y el anuncio de OWASP en https://owasp.github.io/www-project-agentic-skills-top-10/public-statement.html. No encontré ficha individual CTFtime.",
+      "description": "Se completan las reglas oficiales de la edición: cada desafío entrega 500 puntos por completarlo y hasta 500 por velocidad, máximo 15.000; desempate por puntos, desafíos completados, tiempo total y última finalización, con sorteo documentado si persiste igualdad exacta. Se permiten herramientas, asistentes de IA y colaboración con amigos, pero se prohíbe automatizar envíos y publicar soluciones antes del cierre. Un único handle por persona para competir y reclamar; cada persona puede obtener un premio de ronda y, además, el general. Los reclamos de ronda 2 cierran el 07/01/2027 a las 12:00 UTC; rondas 3, 4 y general el 14/01 a las 12:00 UTC. Reclamar requiere identidad, país, correo, declaraciones de elegibilidad y explicar dos desafíos resueltos elegidos por la organización. La entrega suele ser mediante tarjeta de regalo y depende de disponibilidad y legalidad local; no se garantiza entrega en Argentina. No se requiere nombre ni correo para jugar, y no se publica un cierre separado de inscripción. Estos plazos de reclamo no se convierten en registration_deadline. Se mantienen las fechas existentes y los importes ya registrados.",
       "why": "Encaja directamente con tu interés en prompt injection y agentes de ingeniería inversa; podés estudiar riesgos de instrucciones maliciosas y de la cadena de suministro.",
       "fee": "gratis",
       "eligibility": "Cualquier persona puede jugar; premios para mayores de 18 años o mayoría de edad local si es superior, sujetos a legalidad de entrega, sanciones y exclusiones por vinculación con la organización. Podés jugar desde Argentina; entrega de premios no verificada específicamente · para vos: sí",
@@ -2253,7 +2253,8 @@
       ],
       "id": "skill-or-be-skilled-ctf-2026",
       "sources": [
-        "2026-12-25.md"
+        "2026-12-25.md",
+        "enriquecimiento-2026-12-25.md"
       ],
       "added": "2026-12-25",
       "last_seen": "2026-12-25"
@@ -2747,13 +2748,13 @@
     },
     {
       "name": "RE:UN10N CTF - Expedition Version",
-      "url": "https://ctftime.org/event/3554",
+      "url": "https://reun10n.2026.ctf.onl/",
       "ctftime_url": "https://ctftime.org/event/3554",
       "format": "mixed",
       "location": "online",
       "organizer": "RE:UN10N",
       "prizes": "Premios globales: acceso Boxcompute.ai Starter por un mes y vouchers HTB para los tres primeros equipos; premios locales adicionales en Malasia.",
-      "description": "Competencia con retos tipo Jeopardy y una mecánica de recursos para desbloquear desafíos; CTFtime la clasifica como Hack quest casual no puntuable. Hay tres categorías según el uso de IA: Human, Humanoid y Cyborg; solamente las dos primeras pueden obtener premios. Publicada el 24/12; oficial sin confirmar (https://reun10n.2026.ctf.onl/); costo y cierre de inscripción no verificados. Comienza a las 10:00 ART del 25/12.",
+      "description": "Se confirma el portal oficial en navegador y se reemplaza la URL de CTFtime. Las reglas públicas de Conquest permiten tres asedios simultáneos; el reloj comienza solo al iniciar un asedio, abrir un área es permanente, el equipo recupera 25 de energía cada diez minutos y un asedio exitoso devuelve el 50 % del costo. Fallar o retirarse consume la energía y agrega un 15 % del costo original al próximo intento. La página institucional y su sitemap no fueron accesibles en navegador (HTTP 403); su lectura textual sí confirmó la convocatoria. La publicación oficial de RE:HACK en LinkedIn fija cierre de inscripción el 25/12 a las 18:00 GMT+8, equivalente a 10:00 UTC y 07:00 ART, ya pasado al revisar; la página institucional todavía dice registro abierto. No se presupone admisión tardía. La misma publicación distingue Human sin IA, Humanoid con asistencia conversacional solo DeepSeek y Cyborg con agentes únicamente durante las últimas cuatro horas. Se preserva el calendario existente, coincidente con 25–26/12 de 21:00 a 21:00 GMT+8. No se confirma costo ni acceso del usuario a premios. Referencia oficial de cierre y política de IA: https://my.linkedin.com/company/rehack-xyz .",
       "why": "Combina reversing, explotación binaria y distintos niveles de asistencia de IA, con una mecánica de estrategia que puede ser útil para tu práctica.",
       "eligibility": "Convocatoria online; premios globales y otros exclusivos de Malasia, limitados a las categorías Human y Humanoid; admisión y acceso a premios globales desde Argentina no confirmados expresamente · para vos: dudoso",
       "team_size": "hasta 3 integrantes",
@@ -2773,14 +2774,22 @@
       "recommended": true,
       "ctftime_rated": false,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "reun10n-ctf-expedition-2026",
       "sources": [
-        "2026-12-25.md"
+        "2026-12-25.md",
+        "enriquecimiento-2026-12-25.md"
       ],
       "added": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-25",
+      "registration_deadline": "2026-12-25T10:00:00.000Z",
+      "changed": "2026-12-25T15:02:56.744Z",
+      "changed_fields": [
+        "url",
+        "registration_deadline"
+      ]
     },
     {
       "name": "idktheCTF 2026",
@@ -2789,12 +2798,12 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "idktheflag",
-      "prizes": "Más de $39.800 de valor equivalente estimado; 78 premios para Top 5. Agrega 2 licencias Vulners por puesto: 12/6/3/1/1 meses. Continúan premios previos y certificados; sin efectivo garantizado y sujetos a restricciones de patrocinadores.",
-      "description": "Se restituye la URL del sitio oficial y la verificación oficial, reemplazadas por CTFtime en la carga diaria de hoy tras un fallo de acceso. Portada, reglas, registro y premios ahora son legibles en navegador; es una corrección de fuente, no un cambio de condiciones. Se mantienen los 78 premios y más de $39.800 de valor equivalente estimado ya registrados, con restricciones propias de patrocinadores y sin efectivo garantizado. El registro agrega protección reCAPTCHA visible; no se interactuó con ella. No publica cierre ni costo, por lo que no se completan esos campos por suposición. Continúan la asistencia de IA dirigida por una persona y la prohibición de resolución o acceso autónomos. Se conserva la elegibilidad general incorporada por CTFtime esta mañana sin reconfirmar admisión a todos los premios. Las fechas visibles carecen de zona rotulada: se preservan exactamente start, end y sus segundos.",
+      "prizes": "86 premios: Top 5 equipos y Top 3 individuales; valor equivalente estimado superior a USD 39.800. Añade 5 pases CyberWave de una semana al equipo ganador y CyberDefenders Pro de 3/2/1 meses a los mejores individuos. Sujetos a condiciones de patrocinadores.",
+      "description": "La portada oficial confirma por primera vez gratuidad y máximo de diez integrantes, reemplazando el tamaño sin límite y el costo no verificado cargados. Premios sube de 78 a 86: cinco pases CyberWave Legacy Red Team Lab de una semana para el primer equipo y CyberDefenders Pro por tres, dos y un mes para los tres mejores competidores individuales según sus propias resoluciones verificadas, independientemente del puesto de su equipo. CyberWave vence el 31/03/2027 y no impone restricciones propias de edad o geografía; CyberDefenders exige cuenta y condiciones aplicables. Campfire requiere canje en treinta días y mantiene restricciones geográficas y edad mínima de quince; White Knight Labs mantiene dieciocho. No se garantiza elegibilidad del usuario a todos los premios. Se conservan los restantes premios y restricciones ya registrados. El nuevo calendario visible rotula UTC y coincide exactamente con start y end cargados; no se cambian fechas. Continúan la asistencia de IA dirigida por una persona y la prohibición de resolución o acceso autónomos. El registro público no publica cierre de inscripción.",
       "why": "Su foco en reversing y pwn es especialmente pertinente para tu aprendizaje de bajo nivel y seguridad ofensiva.",
-      "fee": "no verificado",
+      "fee": "gratis",
       "eligibility": "Competencia internacional online abierta a participantes de todos los niveles; premios sujetos a condiciones de cada patrocinador, incluidas edad y residencia. Acceso general confirmado, acceso a todos los premios no verificado · para vos: sí",
-      "team_size": "sin límite",
+      "team_size": "hasta 10 integrantes; un equipo por participante",
       "career_value": "Valor estimado: competencia técnica y posibles writeups para portfolio; no hay contratación ni networking laboral verificados.",
       "start": "2026-12-26T01:00:00.000Z",
       "end": "2026-12-28T04:59:00.000Z",
@@ -2836,13 +2845,15 @@
         "enriquecimiento-2026-12-16.md",
         "enriquecimiento-2026-12-18.md",
         "2026-12-22.md",
-        "enriquecimiento-2026-12-22.md"
+        "enriquecimiento-2026-12-22.md",
+        "enriquecimiento-2026-12-25.md"
       ],
       "added": "2026-11-18",
-      "last_seen": "2026-12-22",
-      "changed": "2026-12-22T15:03:49.815Z",
+      "last_seen": "2026-12-25",
+      "changed": "2026-12-25T15:02:56.744Z",
       "changed_fields": [
-        "url"
+        "fee",
+        "team_size"
       ]
     },
     {
