@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:02:56.749Z",
+  "updated": "2026-12-26T11:59:17.411Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2864,10 +2864,10 @@
       "location": "online",
       "organizer": "ISDF AIT / Army Institute of Technology, Pune",
       "prizes": "INR 250.000 en premios y beneficios del evento completo, incluyendo premios de la final presencial.",
-      "description": "La convocatoria oficial publicada por AIT Pune en Unstop muestra Free en su versión textual accesible en navegador; se confirma la gratuidad que faltaba. Mantiene cierre el 25/12/2026 a las 23:30 IST (18:00 UTC, 15:00 ART), inicio el 26/12 a las 10:30 IST y clasificatoria online de 36 horas: no se cambian start ni end. Continúan equipos de uno o dos y acceso mundial, con reglas generales para estudiantes universitarios, de posgrado o diploma e identificación académica válida; no se modifica la elegibilidad dudosa existente. El sitio principal y su sitemap permanecieron en verificación de Cloudflare tras esperar y una recarga. La ficha pública de Unstop permite leer las reglas, pero exige login para descargar BYPASS_CTF_2026_Rulebook.pdf. No se afirma inscripción del usuario.",
+      "description": "La convocatoria oficial https://api.unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647 indica cierre el 25/12 a las 23:59 IST (18:29 UTC, 15:29 ART), frente a 23:30 IST (15:00 ART) en CTFtime; se prioriza el plazo oficial. La clasificatoria de 36 horas sigue en curso al momento de revisión, con equipos de 1–2 y final presencial en Pune para los 30 primeros. La convocatoria oficial combina acceso general con pautas académicas, incluida posible comprobación de credenciales para equipos destacados; no se asume inscripción ni acceso tardío.",
       "why": "Permite competir solo y combinar conocimientos de desarrollo y reversing en un evento universitario.",
       "fee": "gratis",
-      "eligibility": "Clasificatoria anunciada como mundial y abierta a todos; las reglas generales requieren ser estudiante universitario, de posgrado o diploma y presentar identificación académica válida. Estudiás en UNLaM, pero no se verificó que dispongas de la identificación exigida · para vos: dudoso",
+      "eligibility": "Clasificatoria mundial y abierta a todos según convocatoria; las pautas de equipo mencionan estudiantes de grado, posgrado o diploma y posible verificación académica para equipos mejor clasificados antes de premios. Estudiás en UNLaM, pero la exigencia concreta de documentación no está resuelta · para vos: dudoso",
       "team_size": "1–2",
       "career_value": "La final anuncia talleres y networking; la clasificatoria permite practicar y medir habilidades, sin oportunidades de contratación confirmadas.",
       "start": "2026-12-26T05:00:00.000Z",
@@ -2887,18 +2887,19 @@
         "oficial",
         "ctftime"
       ],
-      "registration_deadline": "2026-12-25T18:00:00.000Z",
+      "registration_deadline": "2026-12-25T18:29:00.000Z",
       "id": "bypass-ctf-2026-27-qualifiers",
       "sources": [
         "2026-12-20.md",
-        "enriquecimiento-2026-12-20.md"
+        "enriquecimiento-2026-12-20.md",
+        "2026-12-26.md"
       ],
       "added": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "changed": "2026-12-20T15:07:10.939Z",
+      "last_seen": "2026-12-26",
+      "changed": "2026-12-26T11:59:17.405Z",
       "changed_fields": [
-        "url",
-        "fee"
+        "registration_deadline",
+        "eligibility"
       ]
     },
     {
@@ -3566,7 +3567,7 @@
       "location": "online",
       "organizer": "Cipher, LNMIIT Jaipur",
       "prizes": "CRTP para primer puesto; vouchers de formación y certificaciones para segundo y tercero según portada oficial",
-      "description": "El CTF internacional de 48 horas se anuncia en la portada y FAQ https://www.lnmhacks.com/faq, independientemente del hackathon presencial. El calendario del organizador https://www.lnmhacks.com/blog/lnmhacks-9-complete-guide fija el arranque a las 12:00 IST del 22/01; con las 48 horas anunciadas se obtiene el fin del 24/01 a las 12:00 IST. La convocatoria de Unstop https://api.unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952 difiere (18:00 IST de inicio, fin tentativo 06:00 IST, 1–4 integrantes y alcance nacional); se priorizan portada, FAQ y calendario propios, pero conviene reconfirmar horario y cupo antes de competir. No se verificó un cierre exacto de inscripción ni ficha individual en CTFtime.",
+      "description": "CTFtime publicó la ficha individual el 25/12/2026: indica 22–24 de enero a las 00:00 UTC y enlaza https://lnmhacks.live/ (no accesible), con peso actual 0 en el calendario y peso futuro pendiente. Se mantienen las 06:30 UTC de inicio y fin según el calendario oficial https://www.lnmhacks.com/blog/lnmhacks-9-complete-guide (12:00 IST, 48 horas); portada y https://www.lnmhacks.com/faq confirman acceso mundial y 1–2 integrantes. Unstop https://api.unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952 discrepa en horarios, alcance nacional y tamaño 1–4; se prioriza la web propia y se recomienda reconfirmar. Cierre exacto de inscripción no verificado.",
       "why": "Pwn, seguridad de IA y el premio CRTP se alinean con tu práctica técnica y objetivo de Red Team.",
       "fee": "gratis según FAQ del evento",
       "eligibility": "CTF online abierto a participantes de todo el mundo según portada y FAQ; separado del hackathon presencial",
@@ -3585,14 +3586,19 @@
       ],
       "recommended": true,
       "verified_by": [
-        "oficial"
+        "oficial",
+        "ctftime"
       ],
       "id": "lnmhacks-9-ctf-2027",
       "sources": [
-        "2026-12-24.md"
+        "2026-12-24.md",
+        "2026-12-26.md"
       ],
       "added": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26",
+      "ctftime_url": "https://ctftime.org/event/3496",
+      "weight": 0,
+      "ctftime_rated": null
     },
     {
       "name": "QUESTCON CTF 2027",
@@ -3835,6 +3841,44 @@
       ],
       "added": "2026-12-23",
       "last_seen": "2026-12-23"
+    },
+    {
+      "name": "HackYCTF 2027 — DESCENT",
+      "url": "https://ctf.hackyc.cc/",
+      "ctftime_url": "https://ctftime.org/event/3563",
+      "format": "jeopardy",
+      "location": "online",
+      "difficulty": "avanzado",
+      "organizer": "HackYC / HackYCTF",
+      "prizes": "Sin premios; certificados verificables según CTFtime.",
+      "description": "Competencia individual de 24 horas con 30 retos, principalmente de dificultad media a muy alta; prohíbe la resolución asistida por IA. Las reglas oficiales https://ctf.hackyc.cc/rules confirman las fechas y divisiones; el formulario está disponible en https://ctf.hackyc.cc/register. Costo y cierre exacto no verificados.",
+      "why": "Sirve para practicar reversing sin depender de asistentes de IA, aunque predomina la dificultad avanzada y se superpone con LA CTF.",
+      "eligibility": "División High School reservada a estudiantes secundarios de Australia y Nueva Zelanda con correo escolar; división Open disponible para todos los demás, sin restricción geográfica anunciada · para vos: sí",
+      "team_size": "individual; una cuenta por persona",
+      "career_value": "Valor estimado: práctica individual y posibles writeups; no se anuncian oportunidades laborales.",
+      "start": "2027-02-20T01:00:00.000Z",
+      "end": "2027-02-21T01:00:00.000Z",
+      "weight": 0,
+      "tags": [
+        "web",
+        "crypto",
+        "forensics",
+        "RE",
+        "OSINT",
+        "misc"
+      ],
+      "recommended": false,
+      "ctftime_rated": false,
+      "verified_by": [
+        "oficial",
+        "ctftime"
+      ],
+      "id": "hackyctf-2027",
+      "sources": [
+        "2026-12-26.md"
+      ],
+      "added": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     {
       "name": "LA CTF 2027",
@@ -4084,6 +4128,32 @@
       "changed_fields": [
         "team_size"
       ]
+    },
+    {
+      "name": "VolgaCTF 2027 Qualifier",
+      "url": "https://ctftime.org/event/3565",
+      "ctftime_url": "https://ctftime.org/event/3565",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "VolgaCTF.org / colaboración con Samara University",
+      "description": "Clasificatoria internacional de 24 horas; los mejores equipos serán invitados a una final presencial en Samara, Rusia, del 13 al 17 de septiembre. CTFtime anuncia apertura de inscripciones el 1 de marzo de 2027, sin hora ni cierre confirmados; peso actual 0 según https://ctftime.org/event/list/upcoming?format=0&online=1&restrictions=0&upcoming=true&year=2027. La página de edición https://volgactf.ru/en/volgactf-2027/qualifier/ no fue accesible: oficial sin confirmar; costo y tamaño de equipo no verificados.",
+      "why": "La clasificatoria puede servir para medir tu nivel técnico en una competencia interuniversitaria internacional; falta comprobar sus condiciones de acceso.",
+      "eligibility": "Competencia internacional interuniversitaria; no se verificaron las reglas de matrícula, composición de equipos ni condiciones específicas de acceso desde Argentina para 2027 · para vos: dudoso",
+      "career_value": "La serie ofrece exposición a una comunidad internacional de seguridad; no se anuncian empleos.",
+      "start": "2027-03-27T13:00:00.000Z",
+      "end": "2027-03-28T13:00:00.000Z",
+      "weight": 0,
+      "recommended": false,
+      "ctftime_rated": null,
+      "verified_by": [
+        "ctftime"
+      ],
+      "id": "volgactf-2027-qualifier",
+      "sources": [
+        "2026-12-26.md"
+      ],
+      "added": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     {
       "name": "OmniCTF 2027 Quals",
