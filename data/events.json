@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:59:17.411Z",
+  "updated": "2026-12-26T15:07:55.922Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3078,7 +3078,7 @@
       "location": "online",
       "difficulty": "intermedio",
       "organizer": "GaianSpace",
-      "description": "Se amplían las condiciones oficiales de herramientas: portada y reglas permiten expresamente asistentes y agentes de IA, incluso para conducir la consola; sus acciones son responsabilidad del equipo y el alcance se limita a sus propios satélites mediante el ground link. La colaboración o asistencia externa al equipo y la fuerza bruta de envíos siguen prohibidas. Los términos de uso mantienen que las flags se envían manualmente y prohíben automatizar su envío, por lo que la autorización de agentes no se interpreta como autorización de envío automático. Se describe una flota de satélites simulados con software de vuelo abierto, misiones encadenadas por categoría y puntos fijos. Inicio y fin, cierre de inscripción del 30/12 a las 18:00 UTC, equipos de uno a tres, elegibilidad y premios ya constaban: se reconfirman sin duplicarlos como novedad. No se publica costo.",
+      "description": "Cambios oficiales leídos el 26/12: las reglas y el formulario precisan que cada jugador se registra individualmente y luego crea o se une al equipo en el scoreboard; se mantienen uno a tres integrantes y el cierre del 30/12 a las 18:00 UTC. Se agrega Discord oficial https://discord.gg/P838EdGd4m para consultas, cuya invitación identifica GaianSpace CTF pero requiere cuenta para leer canales. Los términos sustituyen la confidencialidad general por mantener flags, soluciones y writeups dentro del equipo hasta cerrar el scoreboard; después se pueden publicar writeups propios. Se conserva la obligación de envío manual de flags. El aviso de privacidad, actualizado el 26/12/2026, informa uso de datos de registro, puntuaciones, conexiones y juego para operar el evento, seguridad, investigación y desarrollo comercial. Establece eliminación de datos de cuenta y logs treinta días después del evento y de registros de juego a los cinco años, con excepciones legales para premios y contabilidad; contempla acceso, corrección, supresión, restricción, copia y oposición. El formulario ahora pide reconocer lectura de reglas y privacidad, sin la anterior declaración específica de consentimiento al uso de registros de juego. No se enviaron datos ni se aceptaron términos. Se conservan exactamente las fechas de concurso y cierre ya cargadas; no se publica costo.",
       "why": "Buen encaje con la práctica de reversing y explotación y el interés en IoT, protocolos y hardware; permite participar solo.",
       "eligibility": "Internacional, sujeto a normativa local; 18 años o consentimiento parental. Argentina figura en el registro y cumplís el requisito de edad · para vos: sí",
       "team_size": "1–3",
@@ -3111,10 +3111,11 @@
         "2026-11-28.md",
         "enriquecimiento-2026-12-02.md",
         "2026-12-03.md",
-        "enriquecimiento-2026-12-24.md"
+        "enriquecimiento-2026-12-24.md",
+        "enriquecimiento-2026-12-26.md"
       ],
       "added": "2026-10-25",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
       "ctftime_rated": null,
       "prizes": "1.º 10.000 SATS; 2.º 5.000; 3.º 2.500; mejor writeup de categoría 5.000 SATS. Mención de ganadores en web/redes; premios sujetos a cambios.",
       "changed": "2026-12-03T12:04:47.656Z",
