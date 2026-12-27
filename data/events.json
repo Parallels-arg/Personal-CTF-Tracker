@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:02:33.054Z",
+  "updated": "2026-12-27T15:01:49.514Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2903,7 +2903,7 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "pothloe cft",
-      "description": "Se restituyen URL y verificación oficiales frente a la ficha de CTFtime de la carga actual; no es un nuevo descubrimiento ni una modificación de condiciones. El sitio conserva 27–29/12/2026 de 20:00 a 20:00 UTC (17:00 ART), acceso online abierto a todos, equipos de cualquier tamaño y prohibición de IA. Premios por anunciar solo para equipos presenciales en 40C3 y ubicación de la assembly pendiente. Sin costo ni cierre de inscripción publicados; Discord requiere cuenta para leer anuncios. Se preservan inicio y fin de data/events.json, coincidentes con el oficial y CTFtime; el peso futuro sigue pendiente.",
+      "description": "La portada oficial incorpora el portal de juego https://yalp.eolh.top/, con registro público que pide usuario, correo para verificación y contraseña. El nuevo reglamento detalla requisitos para clasificación final y puntos de rating: contacto accesible por Discord, writeups cortos o código de solución de todos los retos resueltos y, si se solicita, explicaciones ampliadas. No se interpreta esta mención como confirmación de rating CTFtime. La prohibición de IA admite solo traducción exclusiva de textos y OCR; abarca también resúmenes de buscadores. Las herramientas automatizadas de explotación solo se permiten cuando el reto lo autoriza expresamente. Una persona no puede integrar varios equipos y cada equipo tiene una sola inscripción. Premios solo para equipos presenciales, que deben demostrar al menos un miembro en el congreso; si todos se retiran, deben pasar a categoría remota para continuar, con posible descuento de retos presenciales. El reglamento usa la frase Only model citizens sin definir un criterio de admisión; se conserva esta salvedad sin transformarla en una exigencia de nacionalidad. Se almacenan capturas de red durante el congreso y hasta un mes después. No se publican costo ni cierre de inscripción. Se preservan fechas y URL informativa oficiales existentes; el portal confirma inicio a las 20:00 UTC del 27/12.",
       "why": "Puede aportar práctica general de CTF, aunque todavía no se conocen categorías que permitan priorizarlo para reversing o pentesting.",
       "career_value": "Valor estimado: práctica y posibles writeups; no hay networking ni contratación verificados.",
       "start": "2026-12-27T20:00:00.000Z",
@@ -2928,16 +2928,17 @@
         "2026-12-03.md",
         "enriquecimiento-2026-12-04.md",
         "2026-12-05.md",
-        "enriquecimiento-2026-12-06.md"
+        "enriquecimiento-2026-12-06.md",
+        "enriquecimiento-2026-12-27.md"
       ],
       "added": "2026-11-23",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-27",
       "prizes": "Por anunciar; reservados a equipos que participen presencialmente en el congreso.",
       "eligibility": "Participación online abierta a todos",
-      "team_size": "sin límite de integrantes",
-      "changed": "2026-12-06T15:06:22.083Z",
+      "team_size": "sin límite de integrantes; un equipo por persona y una inscripción por equipo",
+      "changed": "2026-12-27T15:01:49.507Z",
       "changed_fields": [
-        "url"
+        "team_size"
       ]
     },
     {
@@ -3217,9 +3218,9 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "Airbus Defence and Space, SeCoSys y RI CODE (Universität der Bundeswehr München)",
-      "description": "Primera edición internacional en inglés, con desafíos de distintos niveles en el Cyber Range de Airbus. El anuncio oficial del 18/12 confirma los horarios de la clasificatoria: https://www.unibw.de/secosys-en/upcoming-events/capture-the-flag-2027-qualification. Inscripciones del 20/12/2026 al 25/01/2027 (sin hora de cierre confirmada) en https://events.unibw.de/code/ctf/; cada equipo usa un correo central. Los 15 mejores equipos serán invitados a la final presencial del 2–3 de abril en Alemania, con condiciones en https://www.unibw.de/secosys-en/ctf/registration.",
+      "description": "Se confirma gratuidad del ticket Registration to the CTF Qualifying en el contenido indexado del portal oficial https://events.unibw.de/code/ctf/, contrastado con dos motores de búsqueda. La navegación directa devolvió HTTP 403 Forbidden también tras una recarga y la apertura textual directa no pudo recuperar la página; la confirmación del precio proviene de la versión indexada oficial, rastreada cuatro días antes, no de una reserva realizada. La convocatoria universitaria mantiene registro del 20/12 al 25/01 sin hora ni zona exactas de cierre; no se inventa registration_deadline. Mantiene máximo cuatro, cualquier nacionalidad para la clasificatoria, correo central y mismo nombre/correo de equipo en el Cyber Range. El anuncio específico conserva 11/01 a las 12:00 CET hasta 31/01 a las 23:59 CET, coincidentes con start/end cargados. Se mantienen las restricciones de nacionalidad y clasificación de la final presencial; no se infiere la nacionalidad del usuario ni admisión a esa fase. No se enviaron datos ni se creó reserva.",
       "why": "El reversing y la explotación web se ajustan a tu transición hacia seguridad ofensiva; la ventana de tres semanas facilita compatibilizar la competencia con trabajo y estudio.",
-      "fee": "no verificado",
+      "fee": "gratis",
       "eligibility": "Clasificatoria abierta a todos sin distinción de nacionalidad; final presencial reservada a los 15 equipos clasificados y sujeta a restricciones de nacionalidad de la Staatenliste alemana. Elegible para la clasificatoria online · para vos: sí",
       "team_size": "hasta 4 integrantes",
       "career_value": "La participación de Airbus y la universidad está confirmada; el contacto con industria y academia es un beneficio potencial, no una oferta laboral.",
@@ -3237,10 +3238,15 @@
       ],
       "id": "secosys-ctf-2027",
       "sources": [
-        "2026-12-19.md"
+        "2026-12-19.md",
+        "enriquecimiento-2026-12-27.md"
       ],
       "added": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-27",
+      "changed": "2026-12-27T15:01:49.507Z",
+      "changed_fields": [
+        "fee"
+      ]
     },
     {
       "name": "Microsoft x WiCyS Capture the Flag 2027",
