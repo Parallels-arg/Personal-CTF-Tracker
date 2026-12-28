@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:59:37.672Z",
+  "updated": "2026-12-28T15:04:34.578Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3356,7 +3356,7 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "Rare Byte Hub",
-      "description": "El portal oficial, inaccesible durante la carga diaria, ahora pudo leerse en navegador con JavaScript. Overview y Rules & Prizes confirman 16–17/01/2027 de 12:00 a 12:00 UTC, coincidente con las fechas existentes, sin modificarlas. Las reglas fijan máximo de cuatro integrantes por equipo, un solo equipo y una cuenta por persona. Desempate por quien llegó primero al puntaje; prohibido compartir flags o pistas fuera del equipo, colaborar entre equipos, forzar envíos de flags o publicar writeups antes del fin. Solo se atacan los objetivos de los retos: no DoS/DDoS ni ataques a plataforma; reportar bugs al organizador sin explotarlos. Premios por anunciar. No se publican cierre de inscripción, costo ni admisión geográfica precisa. Register lleva al alta de Rare Byte Hub con correo y contraseña; unirse al evento requiere login. El Telegram oficial enlazado no pudo abrirse: Site Unavailable, HTTP 403 en el navegador; no se accedió a anuncios. CTFtime mantiene Future weight: to be determined, por lo que ctftime_rated queda null.",
+      "description": "Rules & Prizes ya publica premios concretos, reemplazando el anuncio pendiente: TrainSec, CyberDefenders Pro, exámenes de Knight Squad Academy y licencias Caido para los tres primeros puestos. Caido se entrega a cada integrante; los demás premios corresponden al equipo completo y su líder decide la distribución. Los vouchers TrainSec duran seis meses y los de Knight Squad Academy dos meses; nombres y correos de ganadores se comparten con patrocinadores para la entrega. Se mantienen 16–17/01/2027 de 12:00 a 12:00 UTC, máximo cuatro integrantes, una cuenta y un equipo por persona y las reglas de juego limpio. El registro redirige al alta general de Rare Byte Hub y unirse exige login; no se publican costo, cierre exacto de inscripción ni elegibilidad geográfica precisa. No se enviaron formularios.",
       "why": "Incluye ingeniería inversa y explotación web con dificultad progresiva, pertinente para la transición a pentesting.",
       "career_value": "Valor estimado: práctica y writeups para portfolio; contratación no anunciada.",
       "start": "2027-01-16T12:00:00.000Z",
@@ -3378,16 +3378,18 @@
       "id": "entropy-ctf-2027",
       "sources": [
         "2026-12-17.md",
-        "enriquecimiento-2026-12-17.md"
+        "enriquecimiento-2026-12-17.md",
+        "enriquecimiento-2026-12-28.md"
       ],
       "added": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
       "team_size": "hasta 4 integrantes; un solo equipo por persona",
       "changed": "2026-12-17T15:03:31.092Z",
       "changed_fields": [
         "url",
         "team_size"
-      ]
+      ],
+      "prizes": "1.º: voucher TrainSec USD 250, CyberDefenders Pro 3 meses, 2 kWAPTA + 2 kMAPTA y Caido 3 meses por integrante; 2.º: USD 150, Pro 2 meses, 1 kWAPTA + 2 kMAPTA y Caido 2 meses; 3.º: USD 100, Pro 1 mes, 1 kMAPTA y Caido 1 mes."
     },
     {
       "name": "Whoami-Labs Electro Station CTF 2026",
@@ -3439,8 +3441,8 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "White Hat Hackers y GDG / KL University",
-      "prizes": "INR 100.000 en premios del evento completo; certificados.",
-      "description": "Primera edición universitaria con clasificatoria de 12 horas y retos de explotación, reversing, IA e IoT. Los 50 mejores equipos, sujetos a evaluación de writeups, pasan a la final presencial del 30–31/1 en India. Las restricciones de país y edad excluyen tu perfil; se registra por el criterio amplio solicitado.",
+      "prizes": "Evento completo: INR 100.000; 1.º 50.000, 2.º 30.000 y 3.º 20.000, con certificados. First Blood y Best Write-Up: certificados; participación: certificado.",
+      "description": "La convocatoria oficial de KL University en Unstop detalla el reparto del fondo del evento completo: INR 50.000, 30.000 y 20.000 para los tres primeros puestos; certificados para First Blood, Best Write-Up y participación. No se atribuye ese dinero exclusivamente a la clasificatoria online. Se mantienen la clasificatoria del 17/01/2027 de 09:00 a 21:00 IST y el cierre de registro del 15/01 a las 23:59 IST. Los 50 finalistas se seleccionan por ranking y evaluación de writeups; su anuncio figura el 18/01 y la final presencial en KL University el 30–31/01. La convocatoria conserva equipos de India, estudiantes de grado/ingeniería y edad 16–27; no cambió la exclusión del perfil del usuario. Se conservan las fechas y requisitos ya cargados.",
       "why": "Los temas técnicos coinciden con tus intereses, pero las restricciones impiden recomendar la participación.",
       "fee": "gratis según convocatoria; costo de la final no verificado",
       "eligibility": "Clasificatoria para equipos de India, estudiantes de grado/ingeniería y edad de 16 a 27 años. Residís en Argentina y tenés 28 años · para vos: no",
@@ -3466,10 +3468,11 @@
       "registration_deadline": "2027-01-15T18:29:00.000Z",
       "id": "dead-noctis-ctf-2027-quals",
       "sources": [
-        "2026-12-22.md"
+        "2026-12-22.md",
+        "enriquecimiento-2026-12-28.md"
       ],
       "added": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-28"
     },
     {
       "name": "KnightCTF 2027",
@@ -3585,8 +3588,8 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "Cipher, LNMIIT Jaipur",
-      "prizes": "CRTP para primer puesto; vouchers de formación y certificaciones para segundo y tercero según portada oficial",
-      "description": "CTFtime publicó la ficha individual el 25/12/2026: indica 22–24 de enero a las 00:00 UTC y enlaza https://lnmhacks.live/ (no accesible), con peso actual 0 en el calendario y peso futuro pendiente. Se mantienen las 06:30 UTC de inicio y fin según el calendario oficial https://www.lnmhacks.com/blog/lnmhacks-9-complete-guide (12:00 IST, 48 horas); portada y https://www.lnmhacks.com/faq confirman acceso mundial y 1–2 integrantes. Unstop https://api.unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952 discrepa en horarios, alcance nacional y tamaño 1–4; se prioriza la web propia y se recomienda reconfirmar. Cierre exacto de inscripción no verificado.",
+      "prizes": "1.º: certificación CRTP; 2.º y 3.º: vouchers de certificación/formación. Los primeros 500 participantes del CTF reciben una suscripción de n8n por un mes.",
+      "description": "La sección específica de CTF 4.O y la FAQ oficial agregan suscripciones de n8n de un mes para los primeros 500 participantes del CTF, además de CRTP para el primer puesto y vouchers para segundo y tercero. La portada y FAQ mantienen 48 horas online del 22 al 24/01/2027, acceso mundial y equipos de uno o dos; no se trasladan al CTF la selección por perfiles en DoraHacks, el tamaño 1–4 ni los USD 15.000+ del hackathon presencial. La FAQ conserva una cuenta y un equipo por participante, prohibición de compartir flags/writeups durante el evento y ataques limitados a objetivos autorizados. No se encuentra un cierre de inscripción específico del CTF. Se conservan start y end existentes; esta revisión no aporta un horario oficial distinto que justifique modificarlos.",
       "why": "Pwn, seguridad de IA y el premio CRTP se alinean con tu práctica técnica y objetivo de Red Team.",
       "fee": "gratis según FAQ del evento",
       "eligibility": "CTF online abierto a participantes de todo el mundo según portada y FAQ; separado del hackathon presencial",
@@ -3611,10 +3614,11 @@
       "id": "lnmhacks-9-ctf-2027",
       "sources": [
         "2026-12-24.md",
-        "2026-12-26.md"
+        "2026-12-26.md",
+        "enriquecimiento-2026-12-28.md"
       ],
       "added": "2026-12-24",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "ctftime_url": "https://ctftime.org/event/3496",
       "weight": 0,
       "ctftime_rated": null
