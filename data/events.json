@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:01:49.514Z",
+  "updated": "2026-12-28T11:59:37.672Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2995,7 +2995,7 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "0xV01D",
-      "description": "Cambio de reglas confirmado por la portada oficial y el reglamento textual: el máximo baja de cinco a cuatro integrantes y la final presencial en Amán pasa a 70 equipos. Distribución: 30 International (23 Open y 7 Women), 18 universidades de Jordania, 11 escuelas de Jordania y 11 Jordan Women. Esta última división exige ser estudiante de escuela o universidad en Jordania. International admite equipos fuera de Jordania. Los finalistas pueden tener que presentar writeups, entrevistas y verificación de identidad o matrícula dentro de las 48 horas posteriores al clasificatorio. Se mantienen prohibición de agentes autónomos y uso de chatbots solo para conceptos, sintaxis e ideas con ejecución humana. La portada conserva inicio el 29/12/2026 a las 12:00 UTC y duración de 48 horas; no se cambian fechas. El navegador permaneció en verificación; la lectura textual oficial permitió verificar estas novedades. Sin costo ni cierre exacto de inscripción publicados.",
+      "description": "La ficha CTFtime confirma que la inscripción a la clasificatoria online es gratuita, dato antes no registrado; la portada oficial confirma las fechas, máximo de cuatro integrantes y 70 plazas para la final presencial en Amán. El registro y las reglas están en https://ctf.voidteamjo.com/; la portada pide cerrar el equipo antes del inicio, sin una hora de cierre independiente publicada. Los premios anunciados son principalmente vouchers, licencias y formación sujetos a elegibilidad, disponibilidad y aprobación; no equivalen a dinero en efectivo garantizado. Se mantienen las restricciones de cada división y la prohibición de agentes autónomos de IA.",
       "why": "Es especialmente relevante para practicar explotación binaria, reversing y análisis de malware con desafíos competitivos en equipo.",
       "eligibility": "International: equipos fuera de Jordania; Women solo mujeres. Universidades y escuelas: estudiantes en Jordania; Women Jordania: solo estudiantes mujeres de escuelas o universidades del país. Final sujeta a clasificación y verificación · para vos: sí",
       "career_value": "Valor estimado: clasificación y writeups para portfolio; no hay contratación ni networking garantizados.",
@@ -3013,8 +3013,8 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime",
-        "oficial"
+        "oficial",
+        "ctftime"
       ],
       "id": "the-final-exploit-ctf-2026-quals",
       "sources": [
@@ -3023,16 +3023,18 @@
         "2026-11-28.md",
         "enriquecimiento-2026-11-29.md",
         "2026-11-30.md",
-        "enriquecimiento-2026-12-07.md"
+        "enriquecimiento-2026-12-07.md",
+        "2026-12-28.md"
       ],
       "added": "2026-11-15",
-      "last_seen": "2026-12-07",
-      "changed": "2026-12-07T15:11:59.008Z",
+      "last_seen": "2026-12-28",
+      "changed": "2026-12-28T11:59:37.664Z",
       "changed_fields": [
-        "eligibility",
-        "team_size"
+        "fee"
       ],
-      "team_size": "hasta 4 integrantes; una sola plantilla por persona"
+      "team_size": "hasta 4 integrantes; una sola plantilla por persona",
+      "prizes": "Vouchers, certificaciones, formación y licencias; premios específicos de reversing y malware, sujetos a condiciones de patrocinadores.",
+      "fee": "gratis para la clasificatoria online; gastos de la final presencial no verificados"
     },
     {
       "name": "GaianSpace Perihelion CTF 2027",
@@ -3796,6 +3798,34 @@
         "eligibility",
         "team_size"
       ]
+    },
+    {
+      "name": "MNA Live CTF Challenge 2027",
+      "url": "https://www.mnatech.in/blog/mna-live-ctf-challenge-2027-guide",
+      "location": "online",
+      "organizer": "MNA Tech Academy",
+      "prizes": "Los cinco primeros reciben dos meses de acceso a labs, certificado, buzo, hasta 50% de beca y apoyo profesional anunciado.",
+      "description": "CTF de dos horas con diez retos de aplicaciones web, APIs, autenticación y control de acceso, con clasificación transmitida en YouTube. Inscripción en https://labs.mnatech.in/ctf-auth.php; no se publica hora de cierre. No encontré ficha individual de CTFtime. La convocatoria está publicada en el sitio del organizador desde el 24/12/2026.",
+      "why": "Los retos de APIs y aplicaciones web aprovechan tu experiencia en desarrollo y sistemas; el pago UPI sin alternativa confirmada reduce su conveniencia.",
+      "fee": "INR 199 mediante UPI y verificación del UTR",
+      "eligibility": "No se publica restricción de nacionalidad, pero se exige una cuenta Google, perfil completo, consentimiento para aparecer en la transmisión y pago UPI; acceso y medio de pago desde Argentina no confirmados · para vos: dudoso",
+      "career_value": "El organizador anuncia certificado y apoyo de inserción profesional para los cinco primeros, pero no confirma contratación ni disponibilidad desde Argentina.",
+      "start": "2027-01-31T05:30:00.000Z",
+      "end": "2027-01-31T07:30:00.000Z",
+      "tags": [
+        "web",
+        "api"
+      ],
+      "recommended": false,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "mna-live-ctf-challenge-2027",
+      "sources": [
+        "2026-12-28.md"
+      ],
+      "added": "2026-12-28",
+      "last_seen": "2026-12-28"
     },
     {
       "name": "BITSCTF 2027",
