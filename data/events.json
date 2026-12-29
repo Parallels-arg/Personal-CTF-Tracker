@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:58:35.591Z",
+  "updated": "2026-12-29T15:03:49.160Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2995,7 +2995,7 @@
       "location": "online",
       "difficulty": "principiante",
       "organizer": "NexaCTF",
-      "description": "CTF de fin de año de 48 horas con retos para principiantes y algunos más difíciles, incluyendo reversing, explotación binaria, bases de datos y seguridad de IA. La página de eventos https://www.nexactf.tech/events confirma que está en curso y anuncia registro abierto, gratuito y sin clave; la ficha individual todavía aparece como próxima en una versión indexada anterior. Los términos vigentes están en https://www.nexactf.tech/terms-of-service; no se verificó cierre de inscripción independiente ni premios.",
+      "description": "La ficha oficial ya muestra el evento en curso con 54 retos, incluido Windows, Database Security, DevSecOps, Mobile, reversing y pwn; confirma 29/12/2026 a las 09:00 EAT hasta 31/12 a las 09:00 EAT, coincidentes con los ISO existentes. Registro abierto, gratuito, individual y sin clave, sin cierre independiente publicado. Los términos vigentes desde el 11/12 precisan una cuenta por persona, correo verificado, resolución individual para este evento, prohibición de compartir flags, soluciones o pistas y de publicar writeups de eventos activos salvo autorización. Prohíben bots, scripts y fuerza bruta contra envíos, login y otras funciones de plataforma; un bug que otorgue puntos o acceso indebidos debe reportarse sin explotarlo. El alta pública acepta correo o Google y exige aceptar términos; no se creó cuenta ni se verificó acceso personal. Se conservan los requisitos de edad y elegibilidad ya registrados y no se anuncian premios.",
       "why": "Permite practicar solo reversing, pwn y seguridad web y de bases de datos, conectando con tu experiencia en SQL Server y desarrollo.",
       "fee": "gratis, sin clave de acceso",
       "eligibility": "Registro abierto; términos generales: mínimo 13 años, correo verificado, una cuenta por persona y consentimiento/conocimiento de adulto o escuela para menores de 18. Cumplís la edad; no hay exclusiones geográficas publicadas y la inscripción es abierta · para vos: sí",
@@ -3018,7 +3018,8 @@
       ],
       "id": "the-last-flag-2026",
       "sources": [
-        "2026-12-29.md"
+        "2026-12-29.md",
+        "enriquecimiento-2026-12-29.md"
       ],
       "added": "2026-12-29",
       "last_seen": "2026-12-29"
@@ -3844,7 +3845,7 @@
       "location": "online",
       "organizer": "MNA Tech Academy",
       "prizes": "Los cinco primeros reciben dos meses de acceso a labs, certificado, buzo, hasta 50% de beca y apoyo profesional anunciado.",
-      "description": "CTF de dos horas con diez retos de aplicaciones web, APIs, autenticación y control de acceso, con clasificación transmitida en YouTube. Inscripción en https://labs.mnatech.in/ctf-auth.php; no se publica hora de cierre. No encontré ficha individual de CTFtime. La convocatoria está publicada en el sitio del organizador desde el 24/12/2026.",
+      "description": "La guía oficial detalla reglas de clasificación no registradas previamente: cada First Blood suma 2.000 XP; en empate de XP y cantidad de retos resueltos queda antes quien logró su última resolución más temprano. El ranking se congela de 12:45 a 13:00 IST el 31/01/2027 (04:15–04:30 ART), sin modificar la ventana del concurso de 11:00 a 13:00 IST. Los puestos 1–5 reciben el mismo paquete anunciado: dos meses de labs, buzo, certificado, hasta 50% de beca, mentoría/apoyo de inserción y nombre/foto permanentes en el Hall of Fame del sitio; no implica contratación garantizada. El registro público exige Google y perfil completo con nombre, teléfono/WhatsApp, foto y consentimiento para mostrarse en YouTube; la guía mantiene INR 199 mediante UPI y UTR de doce dígitos. No se publica cierre de inscripción, límite de equipo explícito ni alternativa de pago desde Argentina. No se inició sesión ni se pagó; se conservan fechas y evaluación de elegibilidad existentes.",
       "why": "Los retos de APIs y aplicaciones web aprovechan tu experiencia en desarrollo y sistemas; el pago UPI sin alternativa confirmada reduce su conveniencia.",
       "fee": "INR 199 mediante UPI y verificación del UTR",
       "eligibility": "No se publica restricción de nacionalidad, pero se exige una cuenta Google, perfil completo, consentimiento para aparecer en la transmisión y pago UPI; acceso y medio de pago desde Argentina no confirmados · para vos: dudoso",
@@ -3861,10 +3862,11 @@
       ],
       "id": "mna-live-ctf-challenge-2027",
       "sources": [
-        "2026-12-28.md"
+        "2026-12-28.md",
+        "enriquecimiento-2026-12-29.md"
       ],
       "added": "2026-12-28",
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     {
       "name": "BITSCTF 2027",
