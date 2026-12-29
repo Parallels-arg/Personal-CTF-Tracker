@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:04:34.578Z",
+  "updated": "2026-12-29T11:58:35.591Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -2989,6 +2989,41 @@
       ]
     },
     {
+      "name": "The Last Flag 2026 — NexaCTF",
+      "url": "https://www.nexactf.tech/events/27",
+      "format": "jeopardy",
+      "location": "online",
+      "difficulty": "principiante",
+      "organizer": "NexaCTF",
+      "description": "CTF de fin de año de 48 horas con retos para principiantes y algunos más difíciles, incluyendo reversing, explotación binaria, bases de datos y seguridad de IA. La página de eventos https://www.nexactf.tech/events confirma que está en curso y anuncia registro abierto, gratuito y sin clave; la ficha individual todavía aparece como próxima en una versión indexada anterior. Los términos vigentes están en https://www.nexactf.tech/terms-of-service; no se verificó cierre de inscripción independiente ni premios.",
+      "why": "Permite practicar solo reversing, pwn y seguridad web y de bases de datos, conectando con tu experiencia en SQL Server y desarrollo.",
+      "fee": "gratis, sin clave de acceso",
+      "eligibility": "Registro abierto; términos generales: mínimo 13 años, correo verificado, una cuenta por persona y consentimiento/conocimiento de adulto o escuela para menores de 18. Cumplís la edad; no hay exclusiones geográficas publicadas y la inscripción es abierta · para vos: sí",
+      "team_size": "individual",
+      "career_value": "Valor estimado: práctica variada y resultados para portfolio; no se anuncian empleadores ni oportunidades de contratación.",
+      "start": "2026-12-29T06:00:00.000Z",
+      "end": "2026-12-31T06:00:00.000Z",
+      "tags": [
+        "re",
+        "pwn",
+        "web",
+        "crypto",
+        "forensics",
+        "osint",
+        "misc"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "the-last-flag-2026",
+      "sources": [
+        "2026-12-29.md"
+      ],
+      "added": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    {
       "name": "THE FINAL EXPLOIT CTF 2026 — Qualifiers",
       "url": "https://voidteamjo.com/",
       "ctftime_url": "https://ctftime.org/event/3511",
@@ -3892,6 +3927,38 @@
       ],
       "added": "2026-12-23",
       "last_seen": "2026-12-23"
+    },
+    {
+      "name": "Magnet Virtual Summit 2027 CTF — Powered by Hexordia",
+      "url": "https://magnetvirtualsummit.com/capture-the-flag/",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "Magnet Forensics y Hexordia",
+      "prizes": "Formación de Magnet Forensics, monedas conmemorativas, merchandising y tarjetas regalo; condiciones particulares no verificadas",
+      "description": "CTF de tres horas de investigación forense digital para distintos niveles, con clasificaciones separadas para participantes con y sin IA. Los seis cifrados semanales iniciados el 28/12/2026 aportan puntos al resultado final; su horario inicial exacto no está publicado, por lo que start/end corresponden al evento principal del 11/02. El taller preparatorio es el 08/02 a las 14:00 ART y las imágenes forenses se distribuyen hasta el 09/02; se requiere registro del CTF y del tablero con el mismo correo (https://magnetvirtualsummit.com/ctf-registration/ y https://mvs2027.ctfd.io/). Fuentes adicionales: https://www.hexordia.com/blog/weekly-cipher-challenges-mvs-ctf-2027 y https://magnetvirtualsummit.com/faq/; tamaño de equipo no verificado.",
+      "why": "Los cifrados y la investigación de artefactos complementan tu práctica de reversing y permiten comparar metodologías con y sin IA en un entorno competitivo.",
+      "fee": "gratis",
+      "eligibility": "Abierto mundialmente a asistentes registrados del Magnet Virtual Summit; orientado a clientes de Magnet Forensics y a la comunidad de investigaciones digitales, con admisión a discreción del organizador. Argentina no está excluida; la admisión individual no está confirmada · para vos: dudoso",
+      "career_value": "El encuentro confirma sesiones con expertos de Magnet Forensics y Hexordia; la exposición a la comunidad DFIR es un beneficio potencial, no una oferta de trabajo.",
+      "start": "2027-02-11T16:00:00.000Z",
+      "end": "2027-02-11T19:00:00.000Z",
+      "tags": [
+        "forensics",
+        "crypto",
+        "re",
+        "misc"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "registration_deadline": "2027-02-08T21:00:00.000Z",
+      "id": "magnet-virtual-summit-ctf-2027",
+      "sources": [
+        "2026-12-29.md"
+      ],
+      "added": "2026-12-29",
+      "last_seen": "2026-12-29"
     },
     {
       "name": "HackYCTF 2027 — DESCENT",
