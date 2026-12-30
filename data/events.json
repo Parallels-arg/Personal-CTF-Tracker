@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:03:49.160Z",
+  "updated": "2026-12-30T15:02:29.930Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3392,7 +3392,7 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "Rare Byte Hub",
-      "description": "Rules & Prizes ya publica premios concretos, reemplazando el anuncio pendiente: TrainSec, CyberDefenders Pro, exámenes de Knight Squad Academy y licencias Caido para los tres primeros puestos. Caido se entrega a cada integrante; los demás premios corresponden al equipo completo y su líder decide la distribución. Los vouchers TrainSec duran seis meses y los de Knight Squad Academy dos meses; nombres y correos de ganadores se comparten con patrocinadores para la entrega. Se mantienen 16–17/01/2027 de 12:00 a 12:00 UTC, máximo cuatro integrantes, una cuenta y un equipo por persona y las reglas de juego limpio. El registro redirige al alta general de Rare Byte Hub y unirse exige login; no se publican costo, cierre exacto de inscripción ni elegibilidad geográfica precisa. No se enviaron formularios.",
+      "description": "El alta de Rare Byte Hub ahora enlaza Terms and Conditions, actualizados el 30/12/2026: para crear cuenta se requieren al menos 13 años y los menores de 18 deben consultar a un progenitor o tutor antes de pagar. Se incorpora este requisito general de cuenta sin inferir admisión geográfica al CTF. El Supporter Pass mencionado en esos términos es un producto general y no confirma costo ni requisito de compra para Entropy. Se mantienen 16–17/01/2027 de 12:00 a 12:00 UTC, máximo cuatro, una cuenta y un equipo por persona y los premios/condiciones ya cargados. No se publican cierre exacto de inscripción ni costo del evento; unirse exige login. No se creó cuenta ni se aceptaron términos.",
       "why": "Incluye ingeniería inversa y explotación web con dificultad progresiva, pertinente para la transición a pentesting.",
       "career_value": "Valor estimado: práctica y writeups para portfolio; contratación no anunciada.",
       "start": "2027-01-16T12:00:00.000Z",
@@ -3415,17 +3415,18 @@
       "sources": [
         "2026-12-17.md",
         "enriquecimiento-2026-12-17.md",
-        "enriquecimiento-2026-12-28.md"
+        "enriquecimiento-2026-12-28.md",
+        "enriquecimiento-2026-12-30.md"
       ],
       "added": "2026-12-17",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
       "team_size": "hasta 4 integrantes; un solo equipo por persona",
-      "changed": "2026-12-17T15:03:31.092Z",
+      "changed": "2026-12-30T15:02:29.922Z",
       "changed_fields": [
-        "url",
-        "team_size"
+        "eligibility"
       ],
-      "prizes": "1.º: voucher TrainSec USD 250, CyberDefenders Pro 3 meses, 2 kWAPTA + 2 kMAPTA y Caido 3 meses por integrante; 2.º: USD 150, Pro 2 meses, 1 kWAPTA + 2 kMAPTA y Caido 2 meses; 3.º: USD 100, Pro 1 mes, 1 kMAPTA y Caido 1 mes."
+      "prizes": "1.º: voucher TrainSec USD 250, CyberDefenders Pro 3 meses, 2 kWAPTA + 2 kMAPTA y Caido 3 meses por integrante; 2.º: USD 150, Pro 2 meses, 1 kWAPTA + 2 kMAPTA y Caido 2 meses; 3.º: USD 100, Pro 1 mes, 1 kMAPTA y Caido 1 mes.",
+      "eligibility": "Cuenta Rare Byte Hub desde 13 años; menores de 18 deben consultar a un adulto antes de pagar. Admisión geográfica al CTF no explicitada · para vos: dudoso"
     },
     {
       "name": "Whoami-Labs Electro Station CTF 2026",
@@ -3898,17 +3899,17 @@
     },
     {
       "name": "B3alth Cyber Warfare 2027",
-      "url": "https://ctftime.org/event/3560",
+      "url": "https://warfare.b3alth.space/",
       "ctftime_url": "https://ctftime.org/event/3560",
       "format": "attack-defense",
       "location": "online",
       "organizer": "B3alth S3ciety y Cyber Chief Circle; plataforma G24Sec",
       "prizes": "Por anunciar",
-      "description": "CTF internacional de 12 horas en modalidad attack-defense, con puntuación que combina ataque, defensa y disponibilidad de servicios del laboratorio. Requiere exactamente cinco integrantes, cuenta G24Sec y registro antes del 04/02 a las 17:59 ART; los equipos aprobados reciben instrucciones de acceso. Oficial sin confirmar por fallo de acceso durante la consulta: registro https://warfare.b3alth.space/ y reglas https://warfare.b3alth.space/rules; CTFtime confirma calendario y condiciones.",
+      "description": "El sitio oficial ya es legible con JavaScript y confirma calendario, gratuidad, cierre 04/02/2027 a las 23:59 EAT (20:59 UTC) y exactamente cinco integrantes al check-in. Se sustituye la ficha CTFtime por la URL oficial y se agrega verificación oficial. Las reglas no admiten equipos con menos de cinco ni suplentes después del bloqueo de plantilla; antes del bloqueo el organizador puede aprobar reemplazos por emergencia documentada, sin publicar hora de ese bloqueo. Cada jugador debe tener una cuenta G24Sec y pertenecer a un solo equipo. El alta pública incluye Argentina; no se infiere aprobación del equipo. Cada equipo defiende tres servicios; ataque limitado a servicios/puertos declarados, con controlador, checker, VPN, plataforma y redes de gestión fuera de alcance. Acceso tras aprobación y check-in. Se conservan start y end existentes, coincidentes con 05/02 a las 19:00 UTC hasta 06/02 a las 07:00 UTC; no se creó cuenta.",
       "why": "Es una buena oportunidad para combinar seguridad ofensiva y operación de sistemas, aprovechando tu experiencia de desarrollo e infraestructura. Requiere conseguir cuatro compañeros.",
       "fee": "gratis",
       "eligibility": "Abierto internacionalmente; requiere equipo de cinco y aprobación para acceder al entorno",
-      "team_size": "exactamente 5 integrantes",
+      "team_size": "exactamente 5 integrantes al check-in; un equipo por persona",
       "career_value": "Valor estimado: práctica colaborativa de ataque y defensa bajo presión y contacto con otros equipos; contratación no anunciada.",
       "start": "2027-02-05T19:00:00.000Z",
       "end": "2027-02-06T07:00:00.000Z",
@@ -3920,15 +3921,22 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "registration_deadline": "2027-02-04T20:59:00.000Z",
       "id": "b3alth-cyber-warfare-2027",
       "sources": [
-        "2026-12-23.md"
+        "2026-12-23.md",
+        "enriquecimiento-2026-12-30.md"
       ],
       "added": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-30",
+      "changed": "2026-12-30T15:02:29.922Z",
+      "changed_fields": [
+        "url",
+        "team_size"
+      ]
     },
     {
       "name": "Magnet Virtual Summit 2027 CTF — Powered by Hexordia",
@@ -3936,8 +3944,8 @@
       "format": "jeopardy",
       "location": "online",
       "organizer": "Magnet Forensics y Hexordia",
-      "prizes": "Formación de Magnet Forensics, monedas conmemorativas, merchandising y tarjetas regalo; condiciones particulares no verificadas",
-      "description": "CTF de tres horas de investigación forense digital para distintos niveles, con clasificaciones separadas para participantes con y sin IA. Los seis cifrados semanales iniciados el 28/12/2026 aportan puntos al resultado final; su horario inicial exacto no está publicado, por lo que start/end corresponden al evento principal del 11/02. El taller preparatorio es el 08/02 a las 14:00 ART y las imágenes forenses se distribuyen hasta el 09/02; se requiere registro del CTF y del tablero con el mismo correo (https://magnetvirtualsummit.com/ctf-registration/ y https://mvs2027.ctfd.io/). Fuentes adicionales: https://www.hexordia.com/blog/weekly-cipher-challenges-mvs-ctf-2027 y https://magnetvirtualsummit.com/faq/; tamaño de equipo no verificado.",
+      "prizes": "Un año de formación de Magnet Forensics, monedas conmemorativas, merchandising y tarjetas Amazon, entre otros; podio 1.º–3.º sin IA y premio al 1.º con IA; reparto específico no publicado.",
+      "description": "La portada precisa un año completo de formación de Magnet Forensics entre los premios, además de monedas, merchandising y tarjetas Amazon, sin asignar cada artículo a un puesto. El blog oficial de 2027 aclara podio 1.º–3.º en Unassisted y premio al 1.º en AI-Assisted. La categoría con IA se habilita solo durante las tres horas del evento principal; los cifrados previos se publican en Unassisted, permanecen disponibles si se pierde una semana y aparecen en ambos tableros durante el evento principal. No se resuelven cifrados en esta revisión. Se conservan 11/02 de 11:00 a 14:00 ET, cierre 08/02 a las 16:00 ET y registro del CTF y del tablero con el mismo correo. El tablero público permite alta con usuario, correo y contraseña, pero no explicita tamaño de equipo. La FAQ mantiene admisión discrecional de Magnet Forensics; no se confirma admisión personal ni se cambia la evaluación de elegibilidad.",
       "why": "Los cifrados y la investigación de artefactos complementan tu práctica de reversing y permiten comparar metodologías con y sin IA en un entorno competitivo.",
       "fee": "gratis",
       "eligibility": "Abierto mundialmente a asistentes registrados del Magnet Virtual Summit; orientado a clientes de Magnet Forensics y a la comunidad de investigaciones digitales, con admisión a discreción del organizador. Argentina no está excluida; la admisión individual no está confirmada · para vos: dudoso",
@@ -3957,10 +3965,11 @@
       "registration_deadline": "2027-02-08T21:00:00.000Z",
       "id": "magnet-virtual-summit-ctf-2027",
       "sources": [
-        "2026-12-29.md"
+        "2026-12-29.md",
+        "enriquecimiento-2026-12-30.md"
       ],
       "added": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "name": "HackYCTF 2027 — DESCENT",
@@ -3970,8 +3979,8 @@
       "location": "online",
       "difficulty": "avanzado",
       "organizer": "HackYC / HackYCTF",
-      "prizes": "Sin premios; certificados verificables según CTFtime.",
-      "description": "Competencia individual de 24 horas con 30 retos, principalmente de dificultad media a muy alta; prohíbe la resolución asistida por IA. Las reglas oficiales https://ctf.hackyc.cc/rules confirman las fechas y divisiones; el formulario está disponible en https://ctf.hackyc.cc/register. Costo y cierre exacto no verificados.",
+      "prizes": "Certificado PDF firmado para participantes con más de 0 puntos netos, sin ban y con ZIP de trabajo entregado a tiempo; publicación 28/02/2027 a las 14:00 NZDT.",
+      "description": "Las reglas oficiales ahora detallan 31 retos, incluido Feedback en las últimas dos horas; algunos textos de portada/pie todavía dicen 30. Se mantienen 20–21/02/2027 a las 14:00 NZDT, individual y divisiones existentes. Requisito adicional importante: conservar scripts, comandos, notas o secuencia de trabajo y subir un único ZIP en https://ctf.hackyc.cc/workings del 21/02/2027 a las 01:00 a 01:10 UTC (20/02, 22:00–22:10 ART), exclusivamente después del cierre. Máximo 50 MB comprimidos y 100 MB extraídos, sin contraseña ni archivos comprimidos anidados, incluidos documentos Office; usar PDF/texto. No se puede reemplazar ni borrar la entrega; correcciones requieren ticket Discord. Se prohíbe IA también para redactar, resumir u ordenar el trabajo y ZIP. Sin entrega puntual no hay certificado y puede haber sanción manual; certificados requieren más de cero puntos netos y ausencia de ban, y se publican una semana después. Los ZIP se retienen indefinidamente para revisión de juego limpio y elegibilidad del certificado. El ranking no se congela; las apelaciones cierran dos horas después del evento. Registro público sin cierre ni costo explícitos; no se infiere gratuidad ni se modifica el calendario.",
       "why": "Sirve para practicar reversing sin depender de asistentes de IA, aunque predomina la dificultad avanzada y se superpone con LA CTF.",
       "eligibility": "División High School reservada a estudiantes secundarios de Australia y Nueva Zelanda con correo escolar; división Open disponible para todos los demás, sin restricción geográfica anunciada · para vos: sí",
       "team_size": "individual; una cuenta por persona",
@@ -3995,10 +4004,11 @@
       ],
       "id": "hackyctf-2027",
       "sources": [
-        "2026-12-26.md"
+        "2026-12-26.md",
+        "enriquecimiento-2026-12-30.md"
       ],
       "added": "2026-12-26",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-30"
     },
     {
       "name": "LA CTF 2027",
