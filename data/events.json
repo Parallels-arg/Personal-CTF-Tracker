@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T12:03:19.374Z",
+  "updated": "2026-12-31T15:03:24.749Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3080,7 +3080,7 @@
       "location": "online",
       "difficulty": "intermedio",
       "organizer": "GaianSpace",
-      "description": "Cambios oficiales leídos el 26/12: las reglas y el formulario precisan que cada jugador se registra individualmente y luego crea o se une al equipo en el scoreboard; se mantienen uno a tres integrantes y el cierre del 30/12 a las 18:00 UTC. Se agrega Discord oficial https://discord.gg/P838EdGd4m para consultas, cuya invitación identifica GaianSpace CTF pero requiere cuenta para leer canales. Los términos sustituyen la confidencialidad general por mantener flags, soluciones y writeups dentro del equipo hasta cerrar el scoreboard; después se pueden publicar writeups propios. Se conserva la obligación de envío manual de flags. El aviso de privacidad, actualizado el 26/12/2026, informa uso de datos de registro, puntuaciones, conexiones y juego para operar el evento, seguridad, investigación y desarrollo comercial. Establece eliminación de datos de cuenta y logs treinta días después del evento y de registros de juego a los cinco años, con excepciones legales para premios y contabilidad; contempla acceso, corrección, supresión, restricción, copia y oposición. El formulario ahora pide reconocer lectura de reglas y privacidad, sin la anterior declaración específica de consentimiento al uso de registros de juego. No se enviaron datos ni se aceptaron términos. Se conservan exactamente las fechas de concurso y cierre ya cargadas; no se publica costo.",
+      "description": "La portada y Rules ahora confirman que la inscripción cerró el 30/12/2026 a las 18:00 UTC y sustituyen Sign Up por el enlace al portal de juego https://ctf.gaian.space. No se modifica registration_deadline: coincide con el valor ya cargado. El portal y su sitemap devolvieron 403 Forbidden de nginx; la invitación Discord identifica GaianSpace CTF, pero requiere cuenta para leer canales. La portada y reglas siguen confirmando 02–03/01/2027 de 18:00 a 18:00 UTC y equipos 1–3; no se cambia el calendario ni se infiere acceso del usuario. Las reglas oficiales conservan premios de 10.000/5.000/2.500 SATS y 5.000 al writeup de categoría, mientras la ficha CTFtime muestra importes mayores; se priorizan las reglas propias y no se reemplaza prizes. Costo no publicado. Se conserva la URL informativa oficial; no se intenta eludir el bloqueo del portal.",
       "why": "Buen encaje con la práctica de reversing y explotación y el interés en IoT, protocolos y hardware; permite participar solo.",
       "eligibility": "Internacional, sujeto a normativa local; 18 años o consentimiento parental. Argentina figura en el registro y cumplís el requisito de edad · para vos: sí",
       "team_size": "1–3",
@@ -3114,10 +3114,11 @@
         "enriquecimiento-2026-12-02.md",
         "2026-12-03.md",
         "enriquecimiento-2026-12-24.md",
-        "enriquecimiento-2026-12-26.md"
+        "enriquecimiento-2026-12-26.md",
+        "enriquecimiento-2026-12-31.md"
       ],
       "added": "2026-10-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-31",
       "ctftime_rated": null,
       "prizes": "1.º 10.000 SATS; 2.º 5.000; 3.º 2.500; mejor writeup de categoría 5.000 SATS. Mención de ganadores en web/redes; premios sujetos a cambios.",
       "changed": "2026-12-03T12:04:47.656Z",
@@ -3180,7 +3181,7 @@
       "location": "online",
       "organizer": "UofTCTF",
       "prizes": "Por anunciar",
-      "description": "Competencia anual online de 48 horas, del 8 al 10 de enero a las 21:00 ART. CTFtime confirma la edición 2027; oficial sin confirmar, porque https://ctf.uoftctf.org/ todavía muestra la edición 2026 finalizada. Inscripción, costo, elegibilidad y tamaño de equipo de 2027 no verificados; Discord anunciado en https://discord.gg/4mQP8Tk3JE.",
+      "description": "El anuncio de la edición 2027 publicado por el organizador en CTFtime indica expresamente que no se permitirá asistencia de LLM, regla no registrada en la descripción existente. Se agrega con atribución a ese anuncio; no se presenta como reglamento completo revisado en el sitio propio. CTFtime mantiene 09–11/01/2027 de 00:00 a 00:00 UTC y peso futuro pendiente, sin cambiar start/end ni ctftime_rated. El sitio propio sigue mostrando UofTCTF 2026 finalizado: no se trasladan sus divisiones, equipo ilimitado, premios ni registro a 2027. La invitación específica identifica UofTCTF 2027, pero exige cuenta para acceder a anuncios. Siguen sin costo, cierre exacto, tamaño de equipo o elegibilidad específica 2027 confirmados. Se conserva la URL CTFtime y verified_by sin agregar oficial, porque el portal propio todavía es de la edición anterior.",
       "why": "Reversing, pwn y web encajan con tu práctica de bajo nivel y transición a pentesting.",
       "career_value": "Valor estimado: experiencia competitiva y writeups para portfolio; contratación no confirmada.",
       "start": "2027-01-09T00:00:00.000Z",
@@ -3201,10 +3202,11 @@
       ],
       "id": "uoftctf-2027",
       "sources": [
-        "2026-11-29.md"
+        "2026-11-29.md",
+        "enriquecimiento-2026-12-31.md"
       ],
       "added": "2026-11-29",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-31"
     },
     {
       "name": "0xTi 2.0 — HACTIVATE 2027 Online Qualifier",
@@ -3249,7 +3251,7 @@
       "difficulty": "principiante",
       "organizer": "Exorvio",
       "prizes": "Certificado verificable al resolver al menos 5 retos por equipo, insignias y reconocimiento; sin premios monetarios.",
-      "description": "Primera edición de Exorvio, con 20 retos de nivel introductorio a fácil-intermedio, pistas y soluciones publicadas al cierre. Se juega en el navegador, con inscripción gratuita anunciada y sin fecha de cierre exacta verificada. La página oficial indexada confirma el horario IST y las reglas; la apertura directa falló. No se encontró ficha individual en CTFtime; es un evento distinto del First Flag CTF de CyberLearner.",
+      "description": "La convocatoria completa ya es legible en navegador y precisa reglas adicionales: el equipo queda bloqueado al resolver su primera flag o abrir una pista; hasta entonces se permite cambiar integrantes. Puntos fijos de 50 para la primera flag, 100 para fáciles y 200 para fácil-intermedio; primera pista gratuita y segunda con costo de un cuarto del valor solo si el equipo resuelve el reto. El ranking público se congela durante la última hora, desde el 10/01/2027 a las 05:30 UTC; resultados y certificados se anuncian una hora después del cierre, a las 07:30 UTC. Se mantienen 09–10/01 de 06:30 a 06:30 UTC, 20 retos, gratuidad, equipos 1–3, edad mínima 18 y división Open para jugadores experimentados. El certificado exige cinco resoluciones del equipo y se ofrece en PNG/PDF con enlace de verificación. El alta pública se detiene primero en una pregunta de edad; no se ingresó dato alguno ni se creó cuenta. Sin cierre de inscripción independiente publicado.",
       "why": "Permite consolidar fundamentos web y reversing de JavaScript con ejercicios breves; por tu experiencia corresponde la división Open.",
       "fee": "gratis",
       "eligibility": "Mayores de 18 años que acepten el compromiso ético; quienes ya tienen experiencia real en CTF o puntos CTFtime compiten en división Open. El reglamento permite jugadores experimentados y no anuncia restricciones geográficas · para vos: sí",
@@ -3272,7 +3274,8 @@
       ],
       "id": "exorvio-first-flag-ctf-2027",
       "sources": [
-        "2026-12-31.md"
+        "2026-12-31.md",
+        "enriquecimiento-2026-12-31.md"
       ],
       "added": "2026-12-31",
       "last_seen": "2026-12-31"
@@ -4127,19 +4130,19 @@
     },
     {
       "name": "FluffyOtterCTF 2027",
-      "url": "https://ctftime.org/event/3561",
+      "url": "http://fluffyotterc.tf/",
       "ctftime_url": "https://ctftime.org/event/3561",
       "format": "jeopardy",
       "location": "online",
       "difficulty": "principiante",
       "organizer": "fluffyotters",
-      "description": "Primera edición de un CTF online orientado especialmente a principiantes, con reversing y pwn mencionados en la convocatoria. La ficha invita a participantes de todos los niveles; no publica cierre de inscripción, costo ni tamaño de equipo. Oficial sin confirmar: http://fluffyotterc.tf/ no resultó accesible; el peso actual 0 figura en el calendario https://ctftime.org/event/list/?format=0&online=-1&restrictions=-1&upcoming=true&year=2027 y el rating futuro sigue pendiente.",
+      "description": "El sitio oficial ya es legible en navegador. La portada confirma inicio 26/02/2027 a las 04:00 UTC y fin 28/02/2027 a las 15:59:59 UTC; se corrige end, que en data/events.json era 16:00:00 UTC, un segundo después. Se conserva exactamente start y se reemplaza la ficha CTFtime por la URL oficial, agregando oficial a verified_by. About confirma primera edición especialmente orientada a principiantes e invita a todos los perfiles y niveles, con crypto, stego, reversing, pwn, web y misc. Aunque la portada dice Register now, /ctf informa literalmente Sorry! We have not opened registrations yet. No se anuncia fecha de apertura, cierre, costo ni tamaño de equipo; la licencia de dominio público del sitio no confirma gratuidad del concurso. No se enviaron datos.",
       "why": "Los desafíos de reversing y pwn para principiantes coinciden con tu práctica de crackmes y explotación binaria.",
       "fee": "no verificado",
       "eligibility": "El anuncio invita a participantes de todos los perfiles y niveles; no especifica restricciones geográficas",
       "career_value": "Valor estimado: práctica y posibles writeups para portfolio; no se anuncian empleadores ni contratación.",
       "start": "2027-02-26T04:00:00.000Z",
-      "end": "2027-02-28T16:00:00.000Z",
+      "end": "2027-02-28T15:59:59.000Z",
       "weight": 0,
       "tags": [
         "rev",
@@ -4149,14 +4152,21 @@
       "recommended": true,
       "ctftime_rated": null,
       "verified_by": [
-        "ctftime"
+        "ctftime",
+        "oficial"
       ],
       "id": "fluffyotterctf-2027",
       "sources": [
-        "2026-12-23.md"
+        "2026-12-23.md",
+        "enriquecimiento-2026-12-31.md"
       ],
       "added": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-31",
+      "changed": "2026-12-31T15:03:24.744Z",
+      "changed_fields": [
+        "end",
+        "url"
+      ]
     },
     {
       "name": "NullOrigin CTF Qualifier 2027: Space Edition",
