@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:02:29.930Z",
+  "updated": "2026-12-31T12:03:19.374Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3205,6 +3205,77 @@
       ],
       "added": "2026-11-29",
       "last_seen": "2026-11-29"
+    },
+    {
+      "name": "0xTi 2.0 — HACTIVATE 2027 Online Qualifier",
+      "url": "https://titaniumfest.com/pre-titanium",
+      "format": "jeopardy",
+      "location": "online",
+      "organizer": "Rajalakshmi Engineering College — HACTIVATE / Titanium 2027",
+      "prizes": "INR 300.000 en premios para la final presencial, no para la clasificatoria online.",
+      "description": "Clasificatoria online de 24 horas con 50 equipos que avanzan a una final presencial en Chennai los días 30 y 31 de enero. El cronograma del festival indica de 10:00 a 10:00 el 9–10 de enero; se interpreta como hora local de India (IST, UTC+05:30), coherente con la zona explícita del cierre en https://api.unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373. Es obligatorio registrarse en el sitio oficial Titanium; CTFtime tiene ficha de serie sin eventos publicados, no una ficha individual confirmada.",
+      "why": "Reversing, pwn y web encajan con tu transición, pero exige equipo de al menos tres y la elegibilidad internacional sigue sin confirmarse.",
+      "fee": "gratis para la clasificatoria",
+      "eligibility": "Competencia interuniversitaria para estudiantes de otras instituciones; excluye estudiantes de Rajalakshmi Engineering College. Se permiten equipos de distintas instituciones; no se confirma expresamente la admisión de estudiantes de Argentina · para vos: dudoso",
+      "team_size": "3–4",
+      "career_value": "Valor estimado: práctica colaborativa y reconocimiento académico; no se verificaron oportunidades de contratación.",
+      "start": "2027-01-09T04:30:00.000Z",
+      "end": "2027-01-10T04:30:00.000Z",
+      "tags": [
+        "web",
+        "re",
+        "osint",
+        "forensics",
+        "pwn",
+        "misc"
+      ],
+      "recommended": false,
+      "verified_by": [
+        "oficial"
+      ],
+      "registration_deadline": "2027-01-07T18:29:00.000Z",
+      "id": "0xti-2-ctf-2027-quals",
+      "sources": [
+        "2026-12-31.md"
+      ],
+      "added": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "name": "Exorvio First Flag CTF 2027",
+      "url": "https://exorvio.com/events/first-flag-ctf-2027",
+      "format": "jeopardy",
+      "location": "online",
+      "difficulty": "principiante",
+      "organizer": "Exorvio",
+      "prizes": "Certificado verificable al resolver al menos 5 retos por equipo, insignias y reconocimiento; sin premios monetarios.",
+      "description": "Primera edición de Exorvio, con 20 retos de nivel introductorio a fácil-intermedio, pistas y soluciones publicadas al cierre. Se juega en el navegador, con inscripción gratuita anunciada y sin fecha de cierre exacta verificada. La página oficial indexada confirma el horario IST y las reglas; la apertura directa falló. No se encontró ficha individual en CTFtime; es un evento distinto del First Flag CTF de CyberLearner.",
+      "why": "Permite consolidar fundamentos web y reversing de JavaScript con ejercicios breves; por tu experiencia corresponde la división Open.",
+      "fee": "gratis",
+      "eligibility": "Mayores de 18 años que acepten el compromiso ético; quienes ya tienen experiencia real en CTF o puntos CTFtime compiten en división Open. El reglamento permite jugadores experimentados y no anuncia restricciones geográficas · para vos: sí",
+      "team_size": "1–3",
+      "career_value": "Los certificados verificables y la posible publicación de writeups son beneficios anunciados; su valor para el portfolio es estimado.",
+      "start": "2027-01-09T06:30:00.000Z",
+      "end": "2027-01-10T06:30:00.000Z",
+      "tags": [
+        "web",
+        "crypto",
+        "forensics",
+        "osint",
+        "re",
+        "network",
+        "misc"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "exorvio-first-flag-ctf-2027",
+      "sources": [
+        "2026-12-31.md"
+      ],
+      "added": "2026-12-31",
+      "last_seen": "2026-12-31"
     },
     {
       "name": "New Year CTF 2027",
