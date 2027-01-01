@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:03:24.749Z",
+  "updated": "2027-01-01T11:59:09.595Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3400,11 +3400,11 @@
       "location": "online",
       "difficulty": "avanzado",
       "organizer": "JordanSec",
-      "description": "El portal oficial de JordanSec CTF 2027 ya carga y publica una guía de registro en RSEC LABS. La portada anuncia 24 horas online, participación mundial y equipos de hasta cuatro; el briefing todavía marca Team size, Eligibility, Entry fee y Registration como To be announced, por lo que se conserva explícitamente esa falta de detalle y no se infiere costo ni cierre. La guía explica crear una cuenta, confirmar correo y crear o unirse a un equipo en el evento. El enlace directo del evento en RSEC exige login: no se comprobó inscripción ni admisión del usuario. El portal no fija aún inicio o fin; la agenda del organizador conserva 15–16/01/2027 a las 15:00 de Amán (UTC+3), coincidente con start y end existentes, que se mantienen. La final sigue presencial en Jordania para clasificados. No se interpreta el calendario por anunciar del nuevo portal como aplazamiento confirmado.",
-      "why": "Práctica de seguridad ofensiva avanzada.",
-      "eligibility": "Convocatoria internacional; final presencial en Jordania para clasificados",
-      "career_value": "Valor estimado: experiencia competitiva.",
-      "start": "2027-01-15T12:00:00.000Z",
+      "description": "El briefing y la cuenta regresiva oficiales de https://ctf.jordansec.org/ ahora fijan el inicio el 15/01 a las 12:05 UTC (09:05 ART) y la finalización el 16/01 a las 12:00 UTC, mientras CTFtime y la agenda https://jordansec.org/events/ctftime-3514/ mantienen el inicio a las 12:00 UTC; se prioriza el briefing específico, aunque también anuncia 24 horas de duración. El briefing confirma equipos de hasta cuatro de cualquier país, registro del 17/11/2026 al 15/01/2027 sin hora de cierre publicada y costo pendiente; no se inventa registration_deadline. CTFtime indica Jeopardy, pero el formato sigue por anunciar en el briefing oficial; la final es presencial en Jordania. El acceso directo a https://labs.rsec.uk/events/jordansec-ctf no pudo verificarse, y los premios específicos todavía no se publicaron.",
+      "why": "Reversing, pwn, seguridad de hardware y web encajan con tu transición hacia pentesting y Red Team; la dificultad anunciada es avanzada.",
+      "eligibility": "Clasificatoria internacional abierta a equipos de todo el mundo; final presencial en Jordania reservada a los clasificados · para vos: sí",
+      "career_value": "El ranking y el contacto con otros equipos ofrecen valor potencial para el portfolio; no hay contratación anunciada.",
+      "start": "2027-01-15T12:05:00.000Z",
       "end": "2027-01-16T12:00:00.000Z",
       "recommended": false,
       "verified_by": [
@@ -3416,18 +3416,35 @@
         "2026-12-14.md",
         "2026-12-16.md",
         "2026-12-18.md",
-        "enriquecimiento-2026-12-21.md"
+        "enriquecimiento-2026-12-21.md",
+        "2027-01-01.md"
       ],
       "added": "2026-12-14",
-      "last_seen": "2026-12-21",
+      "last_seen": "2027-01-01",
       "ctftime_rated": null,
-      "changed": "2026-12-21T15:10:13.510Z",
+      "changed": "2027-01-01T11:59:09.588Z",
       "changed_fields": [
-        "url",
+        "start",
+        "fee",
+        "eligibility",
         "team_size"
       ],
       "weight": 0,
-      "team_size": "Hasta 4 según la portada; detalle del briefing por anunciar"
+      "team_size": "hasta 4 integrantes",
+      "fee": "no verificado; por anunciar",
+      "tags": [
+        "web",
+        "pwn",
+        "re",
+        "crypto",
+        "forensics",
+        "OSINT",
+        "mobile",
+        "hardware",
+        "cloud",
+        "AI",
+        "misc"
+      ]
     },
     {
       "name": "Frontier Security Hackathon 2027",
