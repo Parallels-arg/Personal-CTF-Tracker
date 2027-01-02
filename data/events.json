@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:12:09.586Z",
+  "updated": "2027-01-02T12:01:28.310Z",
   "events": [
     {
       "name": "Pointer Overflow CTF 2026",
@@ -3565,6 +3565,37 @@
       ]
     },
     {
+      "name": "QuillCTF January 2027",
+      "url": "https://shield.quillaudits.com/ctf/",
+      "format": "otro",
+      "location": "online",
+      "organizer": "QuillAudits",
+      "prizes": "USD 250 repartidos entre los cuatro primeros en stablecoins; entrevista para pasantía remunerada para los cinco primeros; certificado por resolver al menos un contrato.",
+      "description": "Competencia de auditoría de diez contratos Solidity, con dos tandas y dificultad creciente; permite IA y ofrece un reto de práctica previo. El sitio principal fija inicio el 16/01 a las 11:00 ART y final el 28/01 a las 16:00 ART; la convocatoria del organizador en Unstop publica 05:30 UTC y 18:29 UTC respectivamente, por lo que se prioriza la plataforma principal: https://api.unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017. Inscripción gratuita en la plataforma; no se confirmó un cierre de inscripción distinto del fin del concurso.",
+      "why": "Tu experiencia en desarrollo ayuda a analizar lógica y controles de acceso; requiere aprender fundamentos de Solidity. Es una oportunidad gratuita con una vía concreta a entrevistas, aunque no es pentesting tradicional.",
+      "fee": "gratis",
+      "eligibility": "Abierto mundialmente con cuenta gratuita de QuillShield; empleados de QuillAudits no pueden puntuar ni ganar; premios sujetos a legalidad local. Entrevistas abiertas a todos los países.",
+      "team_size": "individual",
+      "career_value": "El organizador confirma entrevistas para los cinco primeros y hasta tres pasantías remotas de tres meses remuneradas hasta USD 300 mensuales, sujetas a entrevista; no garantiza contratación.",
+      "start": "2027-01-16T14:00:00.000Z",
+      "end": "2027-01-28T19:00:00.000Z",
+      "tags": [
+        "misc",
+        "web3",
+        "smart-contracts"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "quillctf-january-2027",
+      "sources": [
+        "2027-01-02.md"
+      ],
+      "added": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    {
       "name": "DEAD NOCTIS CTF 2027 — Online Qualifier",
       "url": "https://api.unstop.com/hackathons/dead-noctis-ctf-koneru-lakshmaiah-education-foundation-kl-university-guntur-1866684",
       "format": "jeopardy",
@@ -4029,6 +4060,43 @@
         "url",
         "team_size"
       ]
+    },
+    {
+      "name": "XPLOITX 2.0 — International CTF 2027 (3rd Edition)",
+      "url": "https://www.xploitxctf.me/",
+      "format": "jeopardy",
+      "location": "híbrido (Chennai, India)",
+      "organizer": "Departamento de Ciberseguridad, Prathyusha Engineering College",
+      "prizes": "Sitio principal anuncia USD 500 para el podio internacional, sujetos a revisión de writeups; Unstop afirma que la división internacional no tiene premios monetarios, reconfirmar.",
+      "description": "CTF de 24 horas con división internacional remota, retos simultáneos de dificultad variada y equipos de hasta cuatro; el sitio principal anuncia 720 desafíos. La convocatoria en Unstop indica cierre el 5 de febrero sin hora exacta, 48 retos propuestos y ausencia de premios monetarios internacionales; se prioriza el sitio principal, que confirma gratuidad internacional y USD 500 de premios, con condiciones por reconfirmar: https://unstop.com/college-fests/xploitx-20-international-ctf-2027-prathyusha-engineering-college-574312/amp. Reglas de elegibilidad y horarios: https://www.xploitxctf.me/faq.html y https://www.xploitxctf.me/schedule.html. CTFtime muestra la serie rechazada por pago, pero sin ficha individual aprobada; la FAQ vigente indica que el acceso online internacional es gratuito.",
+      "why": "Los retos de reversing, pwn, redes y web encajan directamente con tu transición hacia seguridad ofensiva. Podés participar solo si acreditás la condición académica exigida.",
+      "fee": "gratis para la división internacional online según FAQ oficial; presencial nacional INR 150 por persona",
+      "eligibility": "Estudiantes secundarios superiores o universitarios de cualquier país; exige identificación estudiantil vigente o certificado institucional. La división internacional admite participantes fuera de India; estudiás en UNLaM, pero no se verificó tu documentación exigida · para vos: dudoso",
+      "team_size": "1–4 integrantes",
+      "career_value": "Los patrocinadores de formación y la competencia internacional pueden aportar práctica y reconocimiento; no se anuncia contratación.",
+      "start": "2027-02-10T04:30:00.000Z",
+      "end": "2027-02-11T04:30:00.000Z",
+      "tags": [
+        "web",
+        "pwn",
+        "re",
+        "crypto",
+        "forensics",
+        "osint",
+        "network",
+        "misc",
+        "ai"
+      ],
+      "recommended": true,
+      "verified_by": [
+        "oficial"
+      ],
+      "id": "xploitx-ctf-2027",
+      "sources": [
+        "2027-01-02.md"
+      ],
+      "added": "2027-01-02",
+      "last_seen": "2027-01-02"
     },
     {
       "name": "Magnet Virtual Summit 2027 CTF — Powered by Hexordia",
